@@ -1,0 +1,919 @@
+Transcript: were-in-heated-agreement-over-here-connectomics-part-i.mp3
+Generated: 2025-11-04 00:35:53
+================================================================================
+
+[00:00 -> 00:07] Welcome back to NurtikPub. Today we're going to be talking about connectomics and the science and ethics of brain preservation.
+[00:07 -> 00:19] Connectomics has a broad definition, but when we use the word we're going to be specifically referring to the study of the wiring diagrams of the neurons in the brain.
+[00:19 -> 00:31] And we're going to be talking about electron microscopy as a tool to reconstruct the wiring between all of the different neurons in the human brain, which is sometimes called the connectome.
+[00:31 -> 00:46] We recorded this episode in two parts. In the first episode we're going to discuss the ethics of brain preservation and make some assumptions about the quality of brain preservation that's available now or will be available in the future.
+[00:46 -> 00:58] And also make some assumptions about the types of technologies that might be available to recover a connectome or maybe even recover a stored personality or consciousness from a preserved brain.
+[00:58 -> 01:14] In the second episode we're going to discuss some of the assumptions that we made in the first episode and we're going to talk about the state of brain preservation technology and the outlook for recovering connectomes from human brains.
+[01:14 -> 01:30] And the tests in this first episode include Nita Farani, a law professor and bioethicist at Duke University, Kenneth Hayworth, a scientist at the Howard Hughes Medical Institute, Genelia Farm Research Campus, and Robert McIntyre, the CEO of Nectome.
+[01:30 -> 01:39] As a warning to listeners, this episode discusses human brain preservation and contains a brief mention of assisted suicide in a medical setting.
+[01:39 -> 01:57] And if you're listening to this episode as a podcast, be sure to check out the Neurotech Pub website where you can find show notes and references from the episode.
+[01:57 -> 02:17] And if you're looking for coming, I'm really excited to be talking about connectomics and brain preservation and what this means in the context of not only understanding the brain but also some people's interest in whether they can preserve their own memories and their own thoughts for the future.
+[02:17 -> 02:23] They're often tied together, the uploading in the preservation, but technically they're not like the real question.
+[02:23 -> 02:27] Does the preservation lose something that like matters, right?
+[02:27 -> 02:39] And I would argue Neuroscience says it doesn't. So Neuroscience is either wrong about that or works. And then there's a question of, okay, like 80 years from now, what would you actually do to recreate someone?
+[02:39 -> 02:50] And by preservation, I mean freezing the brain, like the cryo preservation of the brain, which doesn't necessarily allow you to reboot EEG neural connections, et cetera.
+[02:50 -> 03:01] So by preservation, I'm talking about aldehyde stabilized car preservation, which is gluing all the proteins together with gluter aldehyde and then vitrification.
+[03:01 -> 03:11] So you've got like a gel network of proteins and then you turn that whole gel into a glass. And then when you look at it under an electron microscope, it's like nano anatomically complete.
+[03:11 -> 03:22] And you could trace everything. And from a chemical point of view, essentially all of the proteins in essentially the same place they were when the animals alive are still retained in place because of the fixing.
+[03:22 -> 03:24] Because we don't know that it'll reboot.
+[03:24 -> 03:29] It definitely won't reboot because it's glued with fixatives.
+[03:29 -> 03:34] There's a 100% no reboot on this.
+[03:34 -> 03:40] Yeah, short of like some ridiculous nanotechnology or some nonsense, like you're not getting that back. It's glued shut.
+[03:40 -> 03:47] I mean, I know, I know about Robert's company. And kind of they know about the foundation. Do you guys work together at all?
+[03:47 -> 03:58] I mean, we're connected on brain preservation, but there is a firewall between, you know, the brain preservation foundation is a nonprofit foundation.
+[03:58 -> 04:08] That does science advocacy. So I'm not exactly sure what goes on day to day with Robert besides what he's willing to tell me.
+[04:08 -> 04:12] How are the two connected the brain preservation foundation and necktome?
+[04:12 -> 04:20] Well, I mean, the brain preservation foundation put forward a this is probably something you should ask me on the call as well.
+[04:20 -> 04:29] I put forward a brain preservation prize that was a challenge to the chronic's community and the general scientific community that went on for several years.
+[04:29 -> 04:36] Robert won that prize and that was that's how we met.
+[04:36 -> 04:45] And then he took that winning technique and started a company research company as far as I understand.
+[04:45 -> 04:51] And full disclosure, I actually volunteered for the brain preservation foundation like forever ago when I was in grad school.
+[04:51 -> 04:55] But then I quit because I thought I could just win the competition instead.
+[04:55 -> 05:02] And since then we've been separate. I mean, like, there's not that many people in the space. So, you know, we appear together a lot.
+[05:02 -> 05:06] The necktome is just research, but does is not actually offering.
+[05:06 -> 05:12] The necktome is a for profit company that's ultimate goal is to develop this into something that would be applicable to humans.
+[05:12 -> 05:19] And I did not get a new that's right. We're not yet doing on humans pure research. And I tend to follow.
+[05:19 -> 05:21] Hey, worse.
+[05:21 -> 05:28] Hey, worse written up this document that says like what are the standards that are reasonable actual legitimate offering to people should meet.
+[05:28 -> 05:32] And I follow those. That's kind of my guiding light on this stuff.
+[05:32 -> 05:37] Eventually the brain preservation foundation might judge these things, but that's still be decided.
+[05:37 -> 05:40] Yeah, Nita, can you quickly introduce yourself?
+[05:40 -> 05:42] So I'm Nita.
+[05:42 -> 05:49] And I'm a professor of law and philosophy at Duke, where I focus on neuroethics.
+[05:49 -> 05:56] And I my research focuses on neur ethics. I was the immediate past president of the international neuroethics society.
+[05:56 -> 06:04] I do bioethics, neuroethics of emerging technology. Also from a legal perspective to think about the legal and regulatory and practical issues that arise from it.
+[06:04 -> 06:13] So I'd say I'm kind of a pragmatic philosopher and ethicist who looks at how do we enable the responsible progress of technology.
+[06:13 -> 06:17] I say my bent is generally on technology is coming.
+[06:17 -> 06:23] And the question is how do we enable the responsible progress of it, not the kind of precautionary.
+[06:23 -> 06:26] Yeah, don't allow it to come forward kind of.
+[06:26 -> 06:35] So maybe Ken, could you kick things off by quickly telling us a little bit about the state of connectomics today.
+[06:35 -> 06:44] And also how people envision that some of this science could be used for preserving people's memories.
+[06:44 -> 06:54] Sure. So the state of connectomics today, we should start by saying there's several different definitions of connectomics.
+[06:54 -> 07:13] The connectomics that we're talking about today, I believe, is the really mostly electron microscopy at a resolution that is able to see every single synapse and trace those synapses back to the
+[07:13 -> 07:18] to their neurons, the pre and post synaptic neurons.
+[07:18 -> 07:31] And so that technology has been the technology to do that level of resolution has existed since the 1950s and 60s.
+[07:31 -> 07:44] But the level of automation really took off about 15 years ago, and it's been a whole bunch of different techniques.
+[07:44 -> 07:55] But it is still very, very daunting. So the idea is that some of the large scale things that have been done, large scale is in quote.
+[07:55 -> 08:02] So there is the largest that anybody has imaged to date is a cubic millimeter.
+[08:02 -> 08:10] So that mouse cortex that puts it in perspective. So that was a incredibly difficult project.
+[08:10 -> 08:24] Alan Institute did that recently. And to my knowledge, they are still probably a few years away from tracing all of that.
+[08:24 -> 08:40] Maybe Jeremy can say more about that. But there are smaller scale projects that are getting real data, real biologically interesting stuff.
+[08:40 -> 08:53] One of the ones that I have had a little tiny involvement in is a, a kind of atomic reconstruction of the central complex of the fruit flybrain.
+[08:53 -> 09:01] This is also relatively small, probably 300 by 300 by 300 micron type of a scale.
+[09:01 -> 09:27] Again, this is a many, many, many year effort. So, and, and even though the data is there, and the neurons and connectivity has been traced out in these small systems, the neuroscience understanding of how to read off that data is incredibly lacking.
+[09:27 -> 09:47] So, so the, the best summary is that connectomics, EM scale connectomics synapse level connectomics is a relatively new technique that neuroscience that allows neuroscientists to look at the, at the synaptic connectivity of small pieces of brain.
+[09:47 -> 10:01] But it is, it is in its infancy in terms of being able to get to larger volumes. And it's actually the data is, it has a tremendous amount of promise.
+[10:01 -> 10:20] But it really takes the rest of neuroscience just as a whole, all the optical techniques and, and electrophysiology and genetic techniques, all of that come together with the connectomics to actually understand how individual circuits work.
+[10:20 -> 10:33] So, if I may, could I add a timeline here real fast just to give some perspective so, so, so the, the very first like whole connect home was the CLEAN connect home in the 80s. And that's about 300 neurons total.
+[10:33 -> 10:43] And then kind of the next complete animal that I know of is the fruit fly that's got about 40,000 neurons total and it has ish about a cubic millimeter.
+[10:43 -> 11:01] And there's about a million cubic millimeters in a human brain. And the next biggest project that's, and, and to do a cubic millimeter takes about a year and about a million dollars last time I checked just to do the scanning. And so the next big project is to do an entire mouse connect home mouse has about a hundred million neurons.
+[11:01 -> 11:22] And it's entire volume is about a third of a cubic centimeter. And so, you know, that's about a thousand fold more would be what you need to get to a human brain. And it's thought that the mouse connect home will be completed in five to 10 years at a cost of about maybe $200 million.
+[11:22 -> 11:36] So that's kind of where we're where we're right now. Suppose you had everything you wanted. Suppose you had a human level connect home reconstruction with the same granularity that you have.
+[11:36 -> 11:52] And then we have a cluster of the other fruit fly today. What happens. Explain to us why, you know, some, you know, for people who don't work in dense electron microscopy and kind of neural circuit reconstruction.
+[11:52 -> 11:55] and it may seem to have no immediate connection
+[11:55 -> 11:59] to immortality or living in a simulation.
+[11:59 -> 12:02] And yet there's a lot of interest even within
+[12:02 -> 12:05] the kind of Thomas community about the possibility
+[12:05 -> 12:09] of turning this sort of data into something
+[12:09 -> 12:11] really transhumanist.
+[12:11 -> 12:16] Can you explain what that ambition is?
+[12:16 -> 12:21] Well, I mean, I think we need to right up front
+[12:22 -> 12:26] make it clear that there is synapse level
+[12:27 -> 12:30] kind of Tomics that is very interesting
+[12:30 -> 12:32] from a neuroscience perspective.
+[12:32 -> 12:36] And then there is some level of detail
+[12:36 -> 12:40] that may be 200 years from now.
+[12:40 -> 12:43] Okay, if I had to put a timeline,
+[12:43 -> 12:45] it would be 100 to 200 years.
+[12:45 -> 12:48] Okay, that's my rough estimate
+[12:49 -> 12:54] that we might be able to read off a whole human brain
+[12:57 -> 13:00] at the level that would be required for
+[13:02 -> 13:05] for a whole brain simulation
+[13:05 -> 13:08] that could bring back memories and personality
+[13:08 -> 13:09] and consciousness, et cetera.
+[13:09 -> 13:14] Okay, so does that technology require
+[13:14 -> 13:18] 200 years from now technology?
+[13:18 -> 13:22] Does that require only mapping the connectome?
+[13:22 -> 13:26] The vast majority of neuroscientists would say no,
+[13:26 -> 13:28] it would require much more than the connectome.
+[13:28 -> 13:31] I think that the verdict is still out on that,
+[13:31 -> 13:35] but even if I had to guess, I would say yes,
+[13:35 -> 13:38] it would probably require more.
+[13:38 -> 13:43] The connectome is more thought of as a bare minimum.
+[13:43 -> 13:46] There is no way without the connectome,
+[13:46 -> 13:48] without knowing what cells connect
+[13:48 -> 13:50] to what other cells through synapses
+[13:50 -> 13:54] that you're ever going to get memories
+[13:54 -> 13:56] and function of the brain.
+[13:56 -> 13:59] But once you have that, you probably need much more.
+[13:59 -> 14:03] And we can go into great detail on what might be more,
+[14:03 -> 14:06] in general, we're talking about a,
+[14:06 -> 14:08] you know, there are certain molecules
+[14:08 -> 14:11] that would probably also need to be imaged
+[14:11 -> 14:12] at the same time.
+[14:12 -> 14:16] So I just want to make sure that, you know,
+[14:16 -> 14:21] because it is very easy to have somebody run off with a,
+[14:23 -> 14:28] oh, connectomics is promising mind uploading tomorrow.
+[14:32 -> 14:36] And that's nothing could be farther from the truth.
+[14:36 -> 14:39] What connectomics is, is it's a really, really cool
+[14:39 -> 14:42] new technique in neuroscience
+[14:42 -> 14:44] that is really showing,
+[14:45 -> 14:48] it's another level on a path
+[14:48 -> 14:52] toward what could in, you know, a few hundred years
+[14:52 -> 14:53] amount to mind uploading,
+[14:53 -> 14:58] which I think is the end goal of neuroscience.
+[14:58 -> 15:01] But today people are signing up to have their brains frozen
+[15:01 -> 15:05] with the promise that the science that you've just described.
+[15:05 -> 15:09] So we have to be very careful with language, okay?
+[15:09 -> 15:11] First of all, first of all, frozen,
+[15:13 -> 15:16] frozen is, you know,
+[15:16 -> 15:19] the neuroscience community preserves brains,
+[15:19 -> 15:22] fent of animals, fantastically well.
+[15:22 -> 15:26] And they don't use, they don't freeze the brains, okay?
+[15:26 -> 15:27] Would you be?
+[15:27 -> 15:29] Yeah, let me be clear, I think.
+[15:29 -> 15:31] For the conceptual purposes,
+[15:31 -> 15:33] like al-da-hot, gluter al-da-hot,
+[15:33 -> 15:35] or per from al-da-hot based fixation,
+[15:35 -> 15:37] and freezing the brain,
+[15:37 -> 15:40] or not like that conceptually different.
+[15:40 -> 15:42] I mean, what I'm trying to get at is the idea
+[15:42 -> 15:44] that there are currently people signing up,
+[15:44 -> 15:46] you know, four services right now
+[15:46 -> 15:48] to have their brain preserved.
+[15:48 -> 15:51] On the idea that it would be preserved
+[15:51 -> 15:53] for a timeline of a hundred to 200 years.
+[15:53 -> 15:58] Okay, so let's, so I know that there are
+[15:58 -> 16:02] chronics organizations where people sign up for chronics.
+[16:02 -> 16:07] I don't, first of all, I don't think they promise anything.
+[16:08 -> 16:13] Okay, I used to be, I used to be signed up for chronics
+[16:13 -> 16:15] with the company Alcourt,
+[16:15 -> 16:21] and I was so frustrated that they could not show
+[16:21 -> 16:24] the minimum preservation that I put forward
+[16:24 -> 16:26] this brain preservation prize and challenge them
+[16:26 -> 16:30] to show that their methods preserve
+[16:30 -> 16:31] at least the bare minimum,
+[16:31 -> 16:33] which is the connectivity of the brain.
+[16:33 -> 16:35] And they failed at that.
+[16:35 -> 16:38] Maybe they will succeed at some point in the future,
+[16:38 -> 16:40] but they failed at that.
+[16:40 -> 16:43] And so therefore, I withdrew my membership
+[16:43 -> 16:44] because I didn't know what the heck
+[16:44 -> 16:46] that they were selling in the first place.
+[16:46 -> 16:49] But even them, they were not promising anything.
+[16:49 -> 16:51] They were basically saying, look,
+[16:51 -> 16:54] this is the best we can do, and it ain't so great,
+[16:54 -> 16:56] and we don't even know how good it is,
+[16:56 -> 16:58] but what else is there?
+[16:58 -> 17:01] There's the grave and this.
+[17:01 -> 17:06] So I take issue if you're saying that somebody is promising
+[17:07 -> 17:10] that this new technique and selling it to people
+[17:10 -> 17:12] because I don't think that that's true.
+[17:12 -> 17:13] I don't think that, Robert,
+[17:13 -> 17:15] are you selling this to anybody?
+[17:15 -> 17:18] No, are you promising that they're going to be uploaded
+[17:18 -> 17:21] in the future?
+[17:21 -> 17:22] No.
+[17:22 -> 17:23] No, exactly.
+[17:23 -> 17:25] So let's be very careful.
+[17:25 -> 17:29] Because look, I get hit all the time on this.
+[17:29 -> 17:33] I want to have a very serious scientific discussion
+[17:33 -> 17:34] about what is possible.
+[17:34 -> 17:40] I mean, the fact of the matter is, look, we are all going to,
+[17:42 -> 17:44] modern medicine is not saving any of us.
+[17:44 -> 17:48] We are all on a slow decline to death.
+[17:48 -> 17:53] And there is no solution out there.
+[17:53 -> 17:56] And what is being proposed here is the saying, look,
+[17:56 -> 18:01] neuroscience thinks that the best hypothesis of neuroscience
+[18:01 -> 18:06] is that we are the sum total of the computations
+[18:07 -> 18:08] in our brain.
+[18:08 -> 18:12] That's encoded in the synaptic conductivity of the brain
+[18:12 -> 18:17] in our memories and our techniques are really good
+[18:19 -> 18:22] at preserving brains nowadays.
+[18:22 -> 18:25] And we should definitely go into great detail.
+[18:25 -> 18:28] And our techniques of imaging brains at the kind of
+[18:28 -> 18:31] atomic level, but also at the molecular level
+[18:31 -> 18:33] are getting very, very good.
+[18:33 -> 18:37] And so if you look at the, we're all going to die,
+[18:37 -> 18:42] what is a slim hope at avoiding that fate?
+[18:44 -> 18:47] The only slim hope of avoiding that fate is,
+[18:48 -> 18:52] is taking the best brain preservation we have today
+[18:52 -> 18:56] and hoping that neuroscience eventually succeeds
+[18:56 -> 18:58] in the future and can bring people back.
+[18:58 -> 19:00] That's my opinion on it.
+[19:00 -> 19:02] I'd like to bring you in here for a minute.
+[19:02 -> 19:07] What happens, let's think from a legal perspective,
+[19:07 -> 19:12] what happens if you have a brain that is fixed
+[19:12 -> 19:17] with chemical fixatives embedded in epoxy?
+[19:17 -> 19:21] And we all believe, let's just say from a starting point,
+[19:21 -> 19:24] that we all believe that the fixation,
+[19:24 -> 19:27] the preservation and the storage are done correctly,
+[19:27 -> 19:30] so that in fact, all of the information is preserved
+[19:30 -> 19:33] in this brain that would be required at a later date
+[19:33 -> 19:35] to turn a person back on.
+[19:35 -> 19:37] How do we treat that kind of data?
+[19:37 -> 19:39] Like how do we even think about that?
+[19:39 -> 19:42] And for just to avoid a common problem here,
+[19:42 -> 19:45] let's assume it's the entire body of the person
+[19:45 -> 19:47] and not just a brain sitting around it.
+[19:47 -> 19:49] Why do we need to assume that, Robert?
+[19:49 -> 19:51] Because that's what it would practically be.
+[19:51 -> 19:54] And it's just, there's some non-interesting things here
+[19:54 -> 19:55] talking about the peripheral nervous system
+[19:55 -> 19:57] that is a distraction.
+[19:57 -> 19:59] Well, it's genuinely a waste of time.
+[19:59 -> 20:01] I think I'll answer how I want to answer it,
+[20:01 -> 20:04] but I will take that as a friendly suggestion
+[20:04 -> 20:07] that you want to think about, whole body preservation.
+[20:07 -> 20:10] Let me say, Matt, that because, you know,
+[20:10 -> 20:14] as can and Robert, what all could
+[20:14 -> 20:21] be the possibility of full reanimation of a person, right?
+[20:21 -> 20:24] Full restoration of consciousness is a really long way
+[20:24 -> 20:26] off into the future.
+[20:26 -> 20:29] I would say a lot of the ethical study
+[20:29 -> 20:32] of what the implications would be are also just emerging.
+[20:32 -> 20:35] And my own thinking on this is evolving as well.
+[20:35 -> 20:39] And so I would say, I'm kind of in the early stages myself
+[20:39 -> 20:41] of trying to think about all of the possibilities,
+[20:41 -> 20:44] both legally as well as ethically as to what it would mean.
+[20:44 -> 20:46] A starting place is just kind of an interesting question
+[20:46 -> 20:50] for me is I'm currently serving as a reporter
+[20:50 -> 20:52] on something called the Uniform Law Commission,
+[20:52 -> 20:58] which proposes in the US uniform model legislation
+[20:58 -> 21:01] where uniformity would be valuable.
+[21:01 -> 21:03] In one area, where uniformity is quite valuable,
+[21:03 -> 21:05] is in the definition of death.
+[21:05 -> 21:09] And the UDDA, the Uniform Declaration of Death Act,
+[21:09 -> 21:13] is being revisited to try to determine
+[21:13 -> 21:17] in light of both changes in medicine and changes in law
+[21:17 -> 21:19] and changes in neuroscience.
+[21:19 -> 21:22] Do we need to update what the definition of death is?
+[21:22 -> 21:23] In one way in which we determine death
+[21:23 -> 21:27] is by brain death, death by neurologic criteria
+[21:27 -> 21:29] and death by neurologic criteria,
+[21:29 -> 21:34] presumes the irreversible loss of essential functions
+[21:34 -> 21:35] of the brain that's a kind of summary
+[21:35 -> 21:38] of what the UDDA currently requires.
+[21:38 -> 21:42] And how irreversible does it need to be?
+[21:42 -> 21:44] How permanent does it need to be if it is something
+[21:44 -> 21:46] that could come back 100 years from now
+[21:46 -> 21:48] or 200 years from now is the person not legally dead?
+[21:48 -> 21:53] Or do we say, you're good enough dead for legal purposes?
+[21:53 -> 21:56] And it turns out that whether or not you are declared dead
+[21:56 -> 21:58] based on neurological criteria,
+[21:58 -> 22:00] is really important for a whole host of things
+[22:00 -> 22:01] that we make choices about.
+[22:01 -> 22:04] Like obviously if you're choosing to be somebody
+[22:04 -> 22:06] who has your brain preserved,
+[22:06 -> 22:09] you're probably not an organ donor.
+[22:09 -> 22:13] But can you be an organ donor if there is the possibility
+[22:13 -> 22:17] of reversing the loss of consciousness
+[22:17 -> 22:20] or the irreversible loss of brain functions?
+[22:20 -> 22:23] Can you restate pass to other people?
+[22:23 -> 22:28] Can we consider all of the things that we kind of fix
+[22:29 -> 22:32] in law based on your passing and death?
+[22:32 -> 22:34] Are all of those things kind of up for grabs
+[22:34 -> 22:37] and in suspended animation as we think about it?
+[22:37 -> 22:39] And I think that there is a finality
+[22:39 -> 22:41] and a certainty to death that we need in law
+[22:41 -> 22:43] to make a whole host of choices.
+[22:43 -> 22:45] And this would throw those into question.
+[22:45 -> 22:49] So that's just one small area, right?
+[22:49 -> 22:53] It also raises all kinds of questions about the possibilities
+[22:53 -> 22:58] of asking a person after death what their wishes were.
+[22:58 -> 23:01] Right, so imagine we're 200 years into the future
+[23:01 -> 23:05] where you actually could have a restoration of consciousness
+[23:05 -> 23:07] or even some synthetic version of consciousness, right?
+[23:07 -> 23:10] So suppose what you have is you're able to
+[23:10 -> 23:14] through the fact that memories are fixed,
+[23:14 -> 23:17] you could reconstitute what the person was like in the past
+[23:17 -> 23:20] and using AI that might help you predict
+[23:20 -> 23:22] how they would respond to novel situations.
+[23:22 -> 23:24] And they didn't leave a will.
+[23:24 -> 23:29] And you want to know, like do you really want to cut off
+[23:29 -> 23:32] your third kid from your will
+[23:32 -> 23:34] because they're not written into your will?
+[23:34 -> 23:38] And so do you query and ask the kind of synthetic
+[23:38 -> 23:40] consciousness or brain?
+[23:40 -> 23:42] Because or do you do what we currently do
+[23:42 -> 23:43] which is we try to make inferences,
+[23:43 -> 23:45] we try to decide what the person would have thought?
+[23:45 -> 23:47] Or do you make a much more direct inquiry?
+[23:47 -> 23:49] Like hey, what is it that you actually wanted to do?
+[23:49 -> 23:52] Does you really want to cut Billy out of your will
+[23:52 -> 23:54] or did you really want to leave everything
+[23:54 -> 23:56] to your new girlfriend that you just met
+[23:56 -> 23:57] two weeks before you died?
+[23:57 -> 24:00] Is that really what you hoped for?
+[24:00 -> 24:03] All kinds of things that we currently can't do
+[24:03 -> 24:05] would be open possibilities.
+[24:05 -> 24:07] And so, you know, this is just a starting place
+[24:07 -> 24:09] we could keep going, but as we imagine
+[24:09 -> 24:11] what the implications are,
+[24:11 -> 24:15] it throws into question a whole bunch of assumptions
+[24:15 -> 24:17] we have in law, assumptions we have
+[24:17 -> 24:20] about how we interact with people.
+[24:20 -> 24:23] And you know, raises all kinds of equity questions
+[24:23 -> 24:24] can only rich people do it.
+[24:24 -> 24:26] I mean, Altered Carbon was a great series.
+[24:26 -> 24:29] I'm sure you guys all watched it.
+[24:29 -> 24:30] I loved it.
+[24:30 -> 24:34] And you know, that really poses this future
+[24:34 -> 24:35] in which, you know, right now,
+[24:35 -> 24:39] the only people who could afford the brain preservation
+[24:39 -> 24:41] or whole body preservation to Robert's point
+[24:41 -> 24:43] would be people who could afford it,
+[24:43 -> 24:46] who have luxury of excess finances.
+[24:46 -> 24:49] And so, you know, do we end up with this like huge gap
+[24:49 -> 24:52] in the future that's even wider than today
+[24:52 -> 24:54] that only people with intergenerational wealth
+[24:54 -> 24:57] are really the people who many years into the future,
+[24:57 -> 24:59] you know, continue to have that wealth preservation
+[24:59 -> 25:01] through this kind of technology.
+[25:01 -> 25:03] So, that's a starting place,
+[25:03 -> 25:04] Matt, we can go in any direction.
+[25:04 -> 25:06] You know, I love this thread.
+[25:06 -> 25:08] And, you know, another aspect of this,
+[25:08 -> 25:10] I think is very interesting is obviously
+[25:10 -> 25:12] if someone goes to sleep and you kill them in your sleep,
+[25:12 -> 25:14] you've committed murder.
+[25:14 -> 25:18] If someone's brain dead and you unplug them, you haven't.
+[25:18 -> 25:22] But it would seem, I think we'd all kind of agree right now
+[25:22 -> 25:24] when it's sort of a long shot,
+[25:24 -> 25:29] that if someone signs up to have their brain preserved
+[25:30 -> 25:33] and put on a shelf and then like, you know,
+[25:33 -> 25:38] some drunk driver like crashes into Robert's shop
+[25:38 -> 25:41] and like destroys like a bunch of preserved brains,
+[25:41 -> 25:44] we would probably say that person did not commit
+[25:44 -> 25:45] like multiple homicides.
+[25:45 -> 25:47] Well, I mean, maybe Matt,
+[25:48 -> 25:50] there's this whole doctrine of loss of chance.
+[25:50 -> 25:51] Do you know about that?
+[25:51 -> 25:53] No, no, I'd be curious to hear about it.
+[25:53 -> 25:55] Okay, so, you know, what you've just described,
+[25:55 -> 26:00] which is like the person for all intents and purposes is dead,
+[26:00 -> 26:01] right?
+[26:01 -> 26:05] And then, but they've preserved the possibility
+[26:05 -> 26:08] of being undead will just be really unscientific
+[26:08 -> 26:09] about it here, right?
+[26:09 -> 26:11] So, I mean, like we're gonna call them legally dead,
+[26:11 -> 26:13] but there's possibility of reversing that in the future
+[26:13 -> 26:14] where they're restored to life.
+[26:14 -> 26:17] And maybe we have to come up with some new legal category
+[26:17 -> 26:18] as to what that is.
+[26:18 -> 26:22] And what they have, like the interests that they have
+[26:22 -> 26:26] once they are cryopreserved or I don't know what exact
+[26:26 -> 26:28] terminology for me want to use here,
+[26:28 -> 26:30] but let's assume they're preserved.
+[26:30 -> 26:32] Can we just use that and it's everybody happy
+[26:32 -> 26:33] with your suggestion?
+[26:33 -> 26:33] Yeah, okay.
+[26:33 -> 26:38] So, they're preserved and they have a chance of restoration
+[26:38 -> 26:41] or revival or whatever we want to call it.
+[26:42 -> 26:45] And the person who crashed into Robert's shop
+[26:45 -> 26:46] took away that chance.
+[26:46 -> 26:48] By the way, Robert, we know you don't have a shop
+[26:48 -> 26:50] and we know you're not like, we're imagining it.
+[26:50 -> 26:51] But we're just making a problem.
+[26:51 -> 26:53] We're not gonna have a hypothetical thing.
+[26:53 -> 26:57] So, in Robert's shop and kind of crashes into Robert's shop
+[26:57 -> 27:01] and he, you know, and as a result,
+[27:01 -> 27:06] all of the bodies are unable to be preserved any longer.
+[27:06 -> 27:08] Like any chance that they have is destroyed.
+[27:08 -> 27:13] There's a doctrine in US law called loss of chance doctrine.
+[27:13 -> 27:17] And it solves what the problem that you highlighted that is,
+[27:17 -> 27:19] which is, it solves the causation problem.
+[27:19 -> 27:22] Your conduct has to cause the person's death.
+[27:22 -> 27:24] Well, obviously your conduct didn't cause the person's death.
+[27:24 -> 27:26] You can't prove that beyond a reasonable doubt.
+[27:26 -> 27:29] But you could prove beyond a reasonable doubt
+[27:29 -> 27:33] that you took away, there are, it's a loss of chance.
+[27:33 -> 27:37] It's a hundred percent loss of chance of future survival.
+[27:37 -> 27:41] And that might not be murder, but it is nevertheless,
+[27:41 -> 27:43] you might have a tortuit, like a civil damages suit
+[27:43 -> 27:46] because you had some interest in future revival.
+[27:46 -> 27:48] And how we're gonna quantify that
+[27:48 -> 27:49] and what we're gonna figure out the damages are
+[27:49 -> 27:52] for your loss of chance of life.
+[27:52 -> 27:56] Maybe we would look to, this happens in IVF cases
+[27:56 -> 27:59] where clinics, they, you know,
+[27:59 -> 28:02] so embryos are preserved and then they totally mess it up.
+[28:02 -> 28:06] So they haven't frozen the embryo properly.
+[28:06 -> 28:08] The equipment fails.
+[28:08 -> 28:11] And so then several years later, you know,
+[28:11 -> 28:15] past the time at which the partners could, you know,
+[28:15 -> 28:20] meaningfully get eggs out of the female partner.
+[28:20 -> 28:23] They go back in to do a frozen embryo transfer
+[28:23 -> 28:26] and the embryo doesn't thaw because of a mishandling of it.
+[28:26 -> 28:30] And the claim there is a loss of chance, right?
+[28:30 -> 28:33] Of the possibility of having this child
+[28:33 -> 28:36] and denial of that loss of chance has led to millions
+[28:36 -> 28:39] of dollars and damages and suits that have happened
+[28:39 -> 28:44] when, you know, the freezers, whatever the cryopreserved tanks
+[28:44 -> 28:48] have malfunctioned or the embryologist has done something wrong
+[28:48 -> 28:50] or the equipment's like the tube
+[28:50 -> 28:52] that they put it in his, has malfunctioned.
+[28:52 -> 28:55] So there's a precedent for this.
+[28:55 -> 28:57] And I wonder if that precedent would be used
+[28:57 -> 28:59] in the case where it kind of crashed into Robert's shop.
+[28:59 -> 29:03] And what happens over time as the probability of revival
+[29:03 -> 29:08] goes from, I think we'd all admit small to like everybody's
+[29:08 -> 29:09] getting revived.
+[29:09 -> 29:12] Like, so you know, they are again, the IVF analogies
+[29:12 -> 29:14] are pretty good one, which is if you have a frozen embryo
+[29:14 -> 29:16] that has not been genetically tested, for example.
+[29:16 -> 29:21] And it's from, you know, when the person was 45 years old
+[29:21 -> 29:24] that they froze the eggs and so the likelihood of success
+[29:24 -> 29:27] is less than 15% because of the likelihood of genetic
+[29:27 -> 29:29] abnormality and failure to implant is quite high.
+[29:29 -> 29:32] The damages are quite, are much lower than,
+[29:33 -> 29:37] a genetically tested PGTA Upload Embryo,
+[29:37 -> 29:41] which has a, you know, 75% chance likelihood
+[29:41 -> 29:45] of having a, you know, successful implantation and live birth.
+[29:45 -> 29:47] And the result is quite different.
+[29:47 -> 29:49] I would think the same would be true here,
+[29:49 -> 29:52] which is the closer we get to the possibility of revival,
+[29:52 -> 29:55] the greater the damages are.
+[29:55 -> 29:58] Maybe your damages for crashing into the shop are,
+[29:58 -> 30:01] you know, low when we're 100 to 200 years off
+[30:01 -> 30:05] and the possibility of like fully restoring a body
+[30:05 -> 30:07] and brain and consciousness is really a remote possibility.
+[30:07 -> 30:10] But closer we get to that, the higher likelihood, I think,
+[30:10 -> 30:12] that kind of is in a lot of trouble
+[30:12 -> 30:13] for crashing into Robert shop.
+[30:13 -> 30:17] And, you know, we decided that like the lost society
+[30:17 -> 30:20] was quite profound because of the inventions
+[30:20 -> 30:23] and the scientific progress that you might have, you know,
+[30:23 -> 30:24] brought to society.
+[30:24 -> 30:27] Maybe we're able to bring a criminal suit against you.
+[30:27 -> 30:29] And the criminal suit standing applies
+[30:29 -> 30:31] when you're talking about a civil suit,
+[30:31 -> 30:33] a private party suing, right?
+[30:33 -> 30:36] So maybe you don't get like a wrongful death
+[30:36 -> 30:41] or in this instance, a wrongful failure to revive suit
+[30:41 -> 30:45] as the person because their dad, maybe the state has,
+[30:45 -> 30:47] or the errors have that standing.
+[30:47 -> 30:50] But criminal law is brought in the name of the public, right?
+[30:50 -> 30:54] And so it's the state is the one who prosecutes
+[30:54 -> 30:57] and they prosecute because of the harm to the public.
+[30:57 -> 30:59] And we could think that there's a harm to the public
+[30:59 -> 31:03] because of the irresponsible driving, the, you know,
+[31:03 -> 31:06] laws of lives, has there ever been a situation
+[31:06 -> 31:11] where someone was not resuscitated in a situation like
+[31:12 -> 31:14] where they could have been like, they're in a hospital,
+[31:14 -> 31:15] they don't have a job or...
+[31:15 -> 31:16] Yeah, that's where, yeah.
+[31:16 -> 31:18] That's where a loss of chance doctrine comes in,
+[31:18 -> 31:20] most often, is the medical negligence case
+[31:20 -> 31:24] where, you know, the failure to have done something
+[31:24 -> 31:28] by a doctor who had a duty to have done so, you know,
+[31:28 -> 31:33] their medical negligence can't be said to be the butt-four
+[31:33 -> 31:34] cause of the person's death,
+[31:34 -> 31:37] but they, the medical negligence was the loss
+[31:37 -> 31:39] of chance of survival that they had.
+[31:39 -> 31:41] And so, you know, they likely would have died anyway.
+[31:41 -> 31:43] Their chance of survival was quite low,
+[31:43 -> 31:46] but that chance of survival was lost
+[31:46 -> 31:50] because of the medical negligence of the party.
+[31:50 -> 31:52] Another way to think about this is the information
+[31:52 -> 31:54] that's contained in a preserved brain
+[31:54 -> 31:58] is itself of historical significance and valuable.
+[31:58 -> 32:00] And the destruction of that is somewhat
+[32:00 -> 32:03] to the laws that we have for destruction
+[32:03 -> 32:06] of historical artifacts or destruction of information.
+[32:06 -> 32:09] So, for example, if I own property, right?
+[32:09 -> 32:13] And I'd discover, let's say, some ancient Indian artifacts
+[32:13 -> 32:15] on the property, I can't just like smash them
+[32:15 -> 32:17] and destroy them, I need to, like,
+[32:17 -> 32:19] I'm actually responsible for the destruction
+[32:19 -> 32:22] of cultural heritage at that point.
+[32:22 -> 32:24] So, you could make an argument even if...
+[32:24 -> 32:27] Well, I mean, I'll just say that you're, you know,
+[32:27 -> 32:29] you're treating it like property then, right?
+[32:29 -> 32:32] And that's a question is, you're right,
+[32:32 -> 32:34] which is we have analogies in the loss of property
+[32:34 -> 32:36] or in destruction of property.
+[32:36 -> 32:38] But I think the real question is, you know,
+[32:38 -> 32:42] is preserved brain tissue and preserved bodies?
+[32:42 -> 32:46] Do we think of that as property and tissues?
+[32:46 -> 32:48] Or do we think of that as, you know,
+[32:48 -> 32:50] the potential living being?
+[32:50 -> 32:53] And that's why I liken it to an embryo
+[32:53 -> 32:55] because the question with an embryo
+[32:55 -> 32:57] is the potential for life.
+[32:57 -> 32:58] And here, we're looking at the potential
+[32:58 -> 33:00] for restoration of life.
+[33:00 -> 33:01] And there was this whole debate
+[33:01 -> 33:04] as to whether or not embryos are treated
+[33:04 -> 33:07] as a unique and special class distinct
+[33:07 -> 33:09] and different from property and regular tissue
+[33:09 -> 33:10] because of their potential.
+[33:10 -> 33:13] And I think that's the kind of analysis that we have to do
+[33:13 -> 33:15] when it comes to something like this,
+[33:15 -> 33:18] is do we treat it like brain tissue that's preserved,
+[33:18 -> 33:19] you know, for research purposes,
+[33:19 -> 33:21] or do we treat it as the potential
+[33:21 -> 33:23] for restoration of life?
+[33:23 -> 33:24] Yeah.
+[33:24 -> 33:25] It's a great way of thinking about it.
+[33:25 -> 33:29] But I'm just saying currently the law does treat it
+[33:29 -> 33:32] as property yet because now we would just treat it as tissue,
+[33:32 -> 33:33] right?
+[33:33 -> 33:34] But even under the definition of property,
+[33:34 -> 33:36] the information there is still of relevance.
+[33:36 -> 33:39] So, you know, you know, you can make out a damage case
+[33:39 -> 33:42] to say it's not just like it's not just regular brain tissue
+[33:42 -> 33:44] because of the way it's been preserved,
+[33:44 -> 33:46] it has preserved a lot more significance
+[33:46 -> 33:48] than traditional brain tissue.
+[33:48 -> 33:51] But I think the destruction of property,
+[33:51 -> 33:53] the destruction of property is kind of the boring issue, right?
+[33:53 -> 33:55] The more interesting issue is that people,
+[33:55 -> 33:58] it used to be they stopped breathing and they're dead.
+[33:58 -> 34:00] Then it was like, no, you should really wait for the heartbeat.
+[34:00 -> 34:02] And then it was like, no, you should do an EEG.
+[34:02 -> 34:04] But now we're saying like, you know what,
+[34:04 -> 34:07] even if the neurons aren't firing anymore,
+[34:07 -> 34:09] like it's really the data.
+[34:09 -> 34:12] And so like now it's just a very,
+[34:12 -> 34:15] like it's a very interesting thing because suddenly,
+[34:15 -> 34:16] like, yes, it's a good idea.
+[34:16 -> 34:17] All right, that is a past data matter.
+[34:17 -> 34:19] Is it also future data, right?
+[34:19 -> 34:21] That's part of it.
+[34:21 -> 34:23] And it just past data, I'm less worried about it.
+[34:23 -> 34:26] And I'm less worried about it from a death perspective.
+[34:26 -> 34:28] Unfortunately, everybody is talking about
+[34:29 -> 34:32] a legal question that does not exist.
+[34:32 -> 34:37] The current legal system
+[34:40 -> 34:44] is barring anybody that really needs a good preservation.
+[34:44 -> 34:47] Anybody that really thinks that this is a possibility.
+[34:47 -> 34:50] I mean, look, I know cancer patients
+[34:50 -> 34:53] that have been, you know, that they're terminal,
+[34:53 -> 34:54] they're dying.
+[34:54 -> 34:56] There is nothing that can be done for them.
+[34:56 -> 35:00] They want a good preservation and they can't get it
+[35:00 -> 35:02] because the legal system basically says,
+[35:04 -> 35:08] this doesn't make any sense whatsoever.
+[35:08 -> 35:11] This can't be treated as a medical technique
+[35:11 -> 35:16] until you actually show somebody coming off the table alive.
+[35:17 -> 35:20] That is the only criteria that they will say.
+[35:20 -> 35:24] And therefore, if you want a good preservation,
+[35:26 -> 35:28] if you want any preservation,
+[35:28 -> 35:33] you have to be legally dead and essentially tissue anyway.
+[35:34 -> 35:39] And then you can be brain dead.
+[35:39 -> 35:42] Now, maybe that actually is the problem for you,
+[35:42 -> 35:45] which is if you had brain death,
+[35:45 -> 35:49] then you have kind of quick problems
+[35:49 -> 35:53] with degradation of the brain tissue to begin with.
+[35:54 -> 35:57] There's also normothermic perfusion, right?
+[35:57 -> 35:59] That people are doing an organ donation
+[35:59 -> 36:03] and take it of circulatory death and then reprefusion
+[36:03 -> 36:07] and still have brain function
+[36:07 -> 36:10] that could be preserved in those instances.
+[36:10 -> 36:14] So I think it's a little bit blurrier than you're suggesting.
+[36:14 -> 36:15] That's what you're saying is like,
+[36:15 -> 36:17] you can't kill a terminally ill person
+[36:17 -> 36:18] in order to preserve them.
+[36:18 -> 36:18] Is that what you mean?
+[36:18 -> 36:19] Yeah.
+[36:19 -> 36:20] You're right.
+[36:20 -> 36:24] You can't engage right now in active euthanasia
+[36:24 -> 36:26] in order to preserve that is considered
+[36:26 -> 36:28] hastening their death, which is murder.
+[36:28 -> 36:33] The other thing though is that the scientific study
+[36:35 -> 36:40] of this is not considered part of regular medical science.
+[36:40 -> 36:43] So, I mean, look, my...
+[36:43 -> 36:45] You connect homeics as a part of...
+[36:45 -> 36:47] Well, again, again, I mean, all of nervous.
+[36:47 -> 36:49] Look, connect homeics, I...
+[36:49 -> 36:51] There is very little relationship
+[36:51 -> 36:53] to what we're talking about in connect homeics.
+[36:53 -> 36:54] Okay.
+[36:54 -> 36:55] Well, let's back up for minutes.
+[36:55 -> 36:56] You actually raised something really interesting,
+[36:56 -> 36:58] which is you can't get what you said
+[36:58 -> 37:01] as a good preservation because you can't...
+[37:01 -> 37:06] You can't engage in active euthanasia in the US
+[37:07 -> 37:11] and in most jurisdictions, right?
+[37:11 -> 37:15] So, there is some top of dignity movement in the US
+[37:15 -> 37:17] for terminally ill patients,
+[37:17 -> 37:22] but certainly moving up to well before you get to the point
+[37:22 -> 37:25] where you've had organ failure and everything else,
+[37:25 -> 37:27] like you have the diagnosis, that's the point
+[37:27 -> 37:30] at which you want to enter into preservation,
+[37:30 -> 37:32] because that's the point at which you're most likely
+[37:32 -> 37:34] to have a successful revival in the future.
+[37:34 -> 37:35] You can't do that.
+[37:35 -> 37:37] And, you know, active euthanasia,
+[37:37 -> 37:39] past euthanasia have been debated for a very long time,
+[37:39 -> 37:41] but there are a lot of really good reasons
+[37:41 -> 37:44] that we're worried about active euthanasia
+[37:44 -> 37:46] and that we haven't adopted active euthanasia
+[37:46 -> 37:48] because of the slippery slope,
+[37:48 -> 37:51] because who do we trust to actually perform that?
+[37:51 -> 37:54] Because what's the line between murder and active euthanasia?
+[37:54 -> 37:57] Like, how do we actually regulate that system
+[37:57 -> 38:01] to ensure that it is done in ways that are safeguarded?
+[38:01 -> 38:04] I'm somebody who strongly believes in death with dignity
+[38:04 -> 38:07] and strongly believes in the right to a person
+[38:07 -> 38:11] to die with dignity and to choose to die
+[38:11 -> 38:13] through active euthanasia,
+[38:13 -> 38:17] but I recognize that to implement it is incredibly challenging.
+[38:17 -> 38:19] The practicality of implementing a system like that
+[38:19 -> 38:21] to ensure that it's not abused
+[38:21 -> 38:25] and to maintain trust in the medical system is challenging.
+[38:25 -> 38:28] But that's true across the board.
+[38:28 -> 38:29] That's not just for preservation, right?
+[38:29 -> 38:32] This has been a debate that we've had for a very long time.
+[38:32 -> 38:35] This substantially ups the ante, though,
+[38:35 -> 38:45] because now you're saying we are not just going to either force you to, yeah, exactly.
+[38:45 -> 38:47] Yeah, no, I agree, which is like,
+[38:47 -> 38:49] if you could choose an early point of time,
+[38:49 -> 38:53] which is like, I shouldn't have to wait until my organs fail
+[38:53 -> 38:58] in order to choose to make an autonomous choice
+[38:58 -> 39:02] to have my body preserved, my brain and body preserved,
+[39:02 -> 39:05] because the best chance I have for revival
+[39:05 -> 39:08] is if I do that well before the terminal illness ravages my body.
+[39:08 -> 39:10] In the worst case here is Alzheimer's
+[39:10 -> 39:13] because you don't qualify for any death dignity
+[39:13 -> 39:14] if you have Alzheimer's.
+[39:14 -> 39:16] There's just simply no recourse whatsoever.
+[39:16 -> 39:19] Yeah, unfortunately, we're in heated agreement over here.
+[39:19 -> 39:22] This isn't going to be fun, because what, like, you know,
+[39:22 -> 39:27] but I'll just point out that while I agree it is problematic,
+[39:27 -> 39:29] I also, from a legal perspective,
+[39:29 -> 39:32] just understand how incredibly complex it is to implement a system
+[39:32 -> 39:37] that safeguards against abuse and misuse of active use in Asia.
+[39:37 -> 39:40] And so it's not anything that's going to be that to implement.
+[39:40 -> 39:43] Yeah, although you surely don't mean that as an actual argument for it,
+[39:43 -> 39:46] because anything that's important is often difficult to implement legally,
+[39:46 -> 39:49] like, League of Life in marijuana or any slavery
+[39:49 -> 39:50] or any of these things, like,
+[39:50 -> 39:52] our complex things to do.
+[39:52 -> 39:54] Yeah, this is a little more complex,
+[39:54 -> 39:59] which is what's the line between murder and, you know,
+[39:59 -> 40:01] active use in Asia, and then where would you draw it?
+[40:01 -> 40:02] Right? I mean, do I have to just,
+[40:02 -> 40:06] do I have to be terminally ill or can it be that I just,
+[40:06 -> 40:07] I'm just done.
+[40:07 -> 40:10] And I recognize that 18 years old,
+[40:10 -> 40:13] like my body is going to be as healthy and vigorous as it's going to get.
+[40:13 -> 40:16] And I'd rather come back, you know, 200 years from now.
+[40:16 -> 40:17] And I'd rather,
+[40:17 -> 40:19] I would challenge that.
+[40:19 -> 40:20] Yeah, I would challenge that.
+[40:20 -> 40:22] Why can't you just copy paste to the Netherlands laws?
+[40:22 -> 40:25] Those work and they've already been done for decades and they're fine.
+[40:25 -> 40:29] What's your moral argument for approaching that, you know,
+[40:29 -> 40:31] adopting the Netherlands approach versus like,
+[40:31 -> 40:35] if you believe that when you have your best chance at preservation,
+[40:35 -> 40:37] you ought to have the opportunity to do so,
+[40:37 -> 40:40] and you believe that you have an autonomous reason to be able to make those choices.
+[40:40 -> 40:42] So you're really favoring individual autonomy.
+[40:42 -> 40:45] Why wouldn't you allow the 18 year old,
+[40:45 -> 40:47] who is a legal adult,
+[40:47 -> 40:49] who has decided that like,
+[40:49 -> 40:51] they're in the best shape they're ever going to be in,
+[40:51 -> 40:56] their body is, you know, most likely to succeed for,
+[40:56 -> 40:58] you know, the 200 year preservation.
+[40:58 -> 41:00] And they'd rather live in that future because, you know,
+[41:00 -> 41:02] they want to come back if we have solved climate change,
+[41:02 -> 41:04] but they're not interested in living in this world.
+[41:04 -> 41:06] If we have in solved climate change,
+[41:06 -> 41:09] and you know, if climate change is such that, you know,
+[41:09 -> 41:11] the world isn't going to exist in 200 years.
+[41:11 -> 41:12] They're not going to worry about it.
+[41:12 -> 41:14] They're not going to be back, but like, they're just done.
+[41:14 -> 41:15] They're done with this world.
+[41:15 -> 41:16] They're done with this world.
+[41:16 -> 41:17] That doesn't care about climate change.
+[41:17 -> 41:18] They're done with like the Trump era.
+[41:18 -> 41:19] They're just done.
+[41:19 -> 41:21] And they want to come back in 200 years.
+[41:21 -> 41:22] So like, why can't, why can't they?
+[41:22 -> 41:24] It's a really interesting question.
+[41:24 -> 41:25] You know, the, the,
+[41:25 -> 41:28] it's one intuitive idea about this is,
+[41:28 -> 41:29] like originally,
+[41:29 -> 41:31] where I was hoping preservation might work is,
+[41:31 -> 41:33] it just be a thing you could jump in.
+[41:33 -> 41:34] And you'd go, like,
+[41:34 -> 41:35] let's say you were 60, okay?
+[41:35 -> 41:37] And you thought that the uploading technology
+[41:37 -> 41:39] would happen in 80 years, okay?
+[41:39 -> 41:41] And you're obviously not going to live long enough to make it.
+[41:41 -> 41:44] Okay. So you'd have this thing that you'd have to make it.
+[41:44 -> 41:45] And you know,
+[41:45 -> 41:47] you're going to have to live long enough to make it.
+[41:47 -> 41:49] Okay. So you'd have this thing that you jumped into.
+[41:49 -> 41:51] And you'd go in it for five weeks.
+[41:51 -> 41:52] And you come out for one week.
+[41:52 -> 41:53] Okay.
+[41:53 -> 41:54] And it would be robust and,
+[41:54 -> 41:55] and the Netherlands enough.
+[41:55 -> 41:56] And you know,
+[41:56 -> 41:58] the nine enough that you could just do that over and over again.
+[41:58 -> 42:01] That would be the ideal because then you could still be part of society.
+[42:01 -> 42:02] You could still vote.
+[42:02 -> 42:03] You could still manage your affairs.
+[42:03 -> 42:04] It's your grandkids.
+[42:04 -> 42:05] You know,
+[42:05 -> 42:06] and you're not around that often.
+[42:06 -> 42:11] But now suddenly the 20 years you have left between 60 and 80 has been multiplied to 100 years.
+[42:11 -> 42:12] And then you're fine.
+[42:12 -> 42:13] So I do think that.
+[42:13 -> 42:16] If we had a fully reversible technology that.
+[42:16 -> 42:19] It seems really clear that you can.
+[42:19 -> 42:21] Just do that.
+[42:21 -> 42:22] I mean,
+[42:22 -> 42:23] morally, at least to me,
+[42:23 -> 42:24] it seems,
+[42:24 -> 42:25] it seems fairly uncomplicated.
+[42:25 -> 42:26] Now.
+[42:26 -> 42:28] And who are you going to do anybody?
+[42:28 -> 42:29] I mean, so it.
+[42:29 -> 42:33] Again, like what if it really worked and if it was, you know,
+[42:33 -> 42:34] it was really on the horizon.
+[42:34 -> 42:36] Like, why do I have to wait until my,
+[42:36 -> 42:38] I have my 60 year old postman,
+[42:38 -> 42:39] a puzzle body.
+[42:39 -> 42:42] As opposed to like my vigorous 18 year old body.
+[42:42 -> 42:44] Yeah, it seems tough to say, you know,
+[42:44 -> 42:47] if it's really genuinely reversible, it feels like it's, you know,
+[42:47 -> 42:49] it's less one thing that is,
+[42:49 -> 42:51] is important is we're going to have to deal with this.
+[42:51 -> 42:53] Maybe a bit sooner than everyone realizes.
+[42:53 -> 42:57] Because in the next, say, you know, 20, 30 years or so,
+[42:57 -> 42:58] you know,
+[42:58 -> 43:02] essentially every decade neuroscience is progressing at a vast rate, right?
+[43:02 -> 43:03] So like right now,
+[43:03 -> 43:04] the evidence is.
+[43:04 -> 43:05] And then you know,
+[43:05 -> 43:08] like, I don't think I'm going to get to them because I think
+[43:08 -> 43:09] they're a little bit.
+[43:09 -> 43:11] So I think I'm working with the vast rate, right?
+[43:11 -> 43:14] So like right now, the evidence is clear to people like,
+[43:14 -> 43:17] Hey, worth me that you can do the presentations.
+[43:17 -> 43:19] But let's say 20 years from now,
+[43:19 -> 43:20] we've got an entire mouse brain.
+[43:20 -> 43:21] We're actually simulating parts.
+[43:21 -> 43:22] They're working really well.
+[43:22 -> 43:25] We've extracted like 500 bits of memory from various animal
+[43:25 -> 43:26] models, right?
+[43:26 -> 43:28] Like, well, then it's more likely.
+[43:28 -> 43:29] I think that.
+[43:29 -> 43:31] Even in the case where you have the first human upload.
+[43:31 -> 43:32] You know,
+[43:32 -> 43:34] and it's going to cost billions of dollars,
+[43:34 -> 43:39] it'll take 10 years, it'll take a crew of people to do it.
+[43:40 -> 43:42] And so I could very well see a situation
+[43:42 -> 43:43] where we've successfully uploaded a person.
+[43:43 -> 43:45] We know for sure that it works,
+[43:45 -> 43:47] but it's still another 30 years before
+[43:47 -> 43:50] that's generally accessible or affordable to anybody.
+[43:50 -> 43:51] Just like you can't go to the moon,
+[43:51 -> 43:54] but nobody questions whether you can go to the moon or not.
+[43:54 -> 43:57] So then at that point, it's definitely a very interesting
+[43:57 -> 43:57] question.
+[43:57 -> 44:00] I gotta go because I know that my child care's running out.
+[44:00 -> 44:02] Matt, is there anything else you wanted to cover
+[44:02 -> 44:03] with me before I hop off?
+[44:03 -> 44:05] Maybe just one more comment,
+[44:05 -> 44:07] which is we're making the perfect transition
+[44:07 -> 44:09] into the next segment, which is,
+[44:09 -> 44:12] we've been talking about this as like, okay,
+[44:12 -> 44:15] like how do we think about the brain preservation
+[44:15 -> 44:18] if we know that at some point in the future,
+[44:18 -> 44:19] it can happen.
+[44:19 -> 44:20] But how do we think about this,
+[44:20 -> 44:24] especially because you can only get good fixation
+[44:24 -> 44:27] if you essentially like anyone who's done animal work knows
+[44:27 -> 44:30] you gotta do a live perfusion to get a good fixation.
+[44:30 -> 44:33] So we've been calling this, you know,
+[44:33 -> 44:36] euthanasia, but it's like you have to pump fixative
+[44:36 -> 44:39] through an alive brain to get a good fixation.
+[44:39 -> 44:41] So we have people who are alive
+[44:41 -> 44:44] becoming by what we consider now not alive.
+[44:44 -> 44:45] And that's the only way to do it.
+[44:45 -> 44:48] And we have no idea if they'll be able to be revived.
+[44:48 -> 44:51] Like how do we, maybe if you could just give us a closing thought
+[44:51 -> 44:53] in the face of such uncertainty,
+[44:53 -> 44:57] like how should we think about the ethics
+[44:57 -> 44:59] of allowing people to do this?
+[44:59 -> 45:01] So I mean, I think you've gotta break it down
+[45:01 -> 45:02] between a few different parties.
+[45:02 -> 45:05] One is the person who opts into it,
+[45:05 -> 45:07] should they have a right to opt into it, right?
+[45:07 -> 45:09] So that is a person who's alive,
+[45:09 -> 45:12] do they have a right to essentially commit suicide?
+[45:12 -> 45:14] And we've had that debate for a very long time, right?
+[45:14 -> 45:16] Is there a right to suicide?
+[45:16 -> 45:17] There are even, you know,
+[45:17 -> 45:20] hat there are states that have suicide as a criminal thing.
+[45:20 -> 45:23] There are religions that believe that it is, you know,
+[45:23 -> 45:25] a sent commit suicide.
+[45:25 -> 45:28] That's kind of an age old debate
+[45:28 -> 45:29] that we're not gonna solve here today, right?
+[45:29 -> 45:31] But it's a first is does a person have a right
+[45:31 -> 45:33] to commit suicide for any reason,
+[45:33 -> 45:36] even if the reason that they are offering is
+[45:36 -> 45:37] because I wanna come back in the future
+[45:37 -> 45:39] in some different form or in some better world
+[45:39 -> 45:42] or in some better condition.
+[45:42 -> 45:45] The second is the person who's doing it, right?
+[45:45 -> 45:49] So what is the duty of the person who's doing it?
+[45:49 -> 45:52] And do they have a right to do it?
+[45:52 -> 45:56] And right now it would be the equivalent of committing murder.
+[45:56 -> 45:58] And so the person who is doing it,
+[45:58 -> 46:00] even if you can't consent to murder,
+[46:00 -> 46:03] there is no such thing as consenting murder within.
+[46:03 -> 46:05] But I mean, this is that people have written
+[46:05 -> 46:07] larvie articles about this.
+[46:07 -> 46:09] They've talked about like could you have a world
+[46:09 -> 46:10] in which you consent to murder?
+[46:10 -> 46:12] And the answer is no, we don't currently allow that.
+[46:12 -> 46:14] So we'd have to create an exception
+[46:14 -> 46:17] and say that this is more like active use in Asia
+[46:17 -> 46:19] and that there's some humane basis for doing so
+[46:19 -> 46:21] and some rational basis for doing so.
+[46:21 -> 46:23] And then the question is are only certain people,
+[46:23 -> 46:25] do only certain people qualify?
+[46:25 -> 46:26] Is it only somebody who's terminally ill?
+[46:26 -> 46:28] Is it somebody who's young and healthy?
+[46:28 -> 46:30] Can anybody do it?
+[46:30 -> 46:31] And what are the limitations?
+[46:31 -> 46:33] And then the last piece of that would be
+[46:33 -> 46:35] assume we get through all of those hurdles
+[46:35 -> 46:38] and we decide that it is both permissible
+[46:38 -> 46:41] for a person to commit suicide for this reason
+[46:41 -> 46:43] or for any other reason, that it is permissible
+[46:43 -> 46:47] for a person to be the person who is doing the preservation.
+[46:47 -> 46:49] Then the question is how do you do it ethically?
+[46:49 -> 46:50] Right?
+[46:50 -> 46:52] Because if a person has to be alive in order
+[46:52 -> 46:55] to have the profusely pumped through their body,
+[46:55 -> 46:59] we have debates all the time about the death penalty
+[46:59 -> 47:01] and how inhumane it is because people suffer
+[47:01 -> 47:04] and the kind of fixatives that you have to put into stop
+[47:04 -> 47:05] their heart, et cetera, et cetera.
+[47:05 -> 47:07] How do you do it in a way that's humane?
+[47:07 -> 47:10] Can you do it with just the person being fully anesthetized?
+[47:10 -> 47:15] Is there, can you induce a coma such that the person is unaware
+[47:15 -> 47:17] and that they don't, if they ever do come back,
+[47:17 -> 47:20] there isn't PTSD and trauma of actually being preserved.
+[47:21 -> 47:23] These are questions about,
+[47:23 -> 47:24] these are both questions of science,
+[47:24 -> 47:26] but also questions of morality and philosophy
+[47:26 -> 47:28] and ethics of how you would do it ethically
+[47:28 -> 47:30] if you actually got to that point.
+[47:30 -> 47:34] And then who is, what are the ongoing duties
+[47:34 -> 47:37] of the company that is doing the preservation?
+[47:37 -> 47:38] These are issues as well.
+[47:38 -> 47:41] So, suppose Robert has a shop that he opens
+[47:41 -> 47:44] that actually allows people to be preserved
+[47:44 -> 47:46] and then he declares bankruptcy.
+[47:46 -> 47:49] Is there an ongoing duty and obligation
+[47:49 -> 47:52] to continue to preserve those bodies?
+[47:52 -> 47:54] What does that look like over time?
+[47:54 -> 47:57] What if Robert is dead and the future company
+[47:57 -> 47:59] and the future shareholders decide they want to pivot
+[47:59 -> 48:01] into a different direction?
+[48:01 -> 48:03] Do they have an ongoing duty and obligation
+[48:03 -> 48:05] to continue preservation for how long?
+[48:05 -> 48:08] And at what point do they decide that, you know,
+[48:08 -> 48:09] this body is degraded enough
+[48:09 -> 48:11] or the technology is bad enough
+[48:11 -> 48:13] or the first few people that we brought back
+[48:13 -> 48:16] or zombie-like enough that it's more humane
+[48:16 -> 48:17] to disconnect these people?
+[48:17 -> 48:19] There are all kinds of ongoing issues
+[48:19 -> 48:22] that will remain if we ever get to that future
+[48:22 -> 48:25] about the ongoing obligations after we get
+[48:25 -> 48:26] to the point of preservation.
+[48:26 -> 48:27] So, there are gonna be a host of issues
+[48:27 -> 48:28] that we're gonna have to deal with
+[48:28 -> 48:30] if we ever get to that future
+[48:30 -> 48:32] and the immediate ones that we'll have to deal with
+[48:32 -> 48:35] are to have very tough commit suicide.
+[48:35 -> 48:36] What is the obligation of right
+[48:36 -> 48:38] if the person who's doing it?
+[48:38 -> 48:40] What is the humane way to do so?
+[48:40 -> 48:43] And what are the ongoing duties and obligations of
+[48:43 -> 48:45] whoever it is that has done the preservation
+[48:45 -> 48:48] and is the fiduciary who's responsible
+[48:48 -> 48:49] for those bodies?
+[48:49 -> 48:50] Awesome, thank you so much.
+[48:50 -> 48:52] Thank you guys, I look forward to hearing the episode
+[48:52 -> 48:54] and I hope to be in touch with all of you in the future.
+[48:54 -> 48:55] Bye.
+[48:55 -> 48:56] Absolutely.
+
+================================================================================
+CLEAN TRANSCRIPT (no timestamps):
+
+Welcome back to NurtikPub. Today we're going to be talking about connectomics and the science and ethics of brain preservation. Connectomics has a broad definition, but when we use the word we're going to be specifically referring to the study of the wiring diagrams of the neurons in the brain. And we're going to be talking about electron microscopy as a tool to reconstruct the wiring between all of the different neurons in the human brain, which is sometimes called the connectome. We recorded this episode in two parts. In the first episode we're going to discuss the ethics of brain preservation and make some assumptions about the quality of brain preservation that's available now or will be available in the future. And also make some assumptions about the types of technologies that might be available to recover a connectome or maybe even recover a stored personality or consciousness from a preserved brain. In the second episode we're going to discuss some of the assumptions that we made in the first episode and we're going to talk about the state of brain preservation technology and the outlook for recovering connectomes from human brains. And the tests in this first episode include Nita Farani, a law professor and bioethicist at Duke University, Kenneth Hayworth, a scientist at the Howard Hughes Medical Institute, Genelia Farm Research Campus, and Robert McIntyre, the CEO of Nectome. As a warning to listeners, this episode discusses human brain preservation and contains a brief mention of assisted suicide in a medical setting. And if you're listening to this episode as a podcast, be sure to check out the Neurotech Pub website where you can find show notes and references from the episode. And if you're looking for coming, I'm really excited to be talking about connectomics and brain preservation and what this means in the context of not only understanding the brain but also some people's interest in whether they can preserve their own memories and their own thoughts for the future. They're often tied together, the uploading in the preservation, but technically they're not like the real question. Does the preservation lose something that like matters, right? And I would argue Neuroscience says it doesn't. So Neuroscience is either wrong about that or works. And then there's a question of, okay, like 80 years from now, what would you actually do to recreate someone? And by preservation, I mean freezing the brain, like the cryo preservation of the brain, which doesn't necessarily allow you to reboot EEG neural connections, et cetera. So by preservation, I'm talking about aldehyde stabilized car preservation, which is gluing all the proteins together with gluter aldehyde and then vitrification. So you've got like a gel network of proteins and then you turn that whole gel into a glass. And then when you look at it under an electron microscope, it's like nano anatomically complete. And you could trace everything. And from a chemical point of view, essentially all of the proteins in essentially the same place they were when the animals alive are still retained in place because of the fixing. Because we don't know that it'll reboot. It definitely won't reboot because it's glued with fixatives. There's a 100% no reboot on this. Yeah, short of like some ridiculous nanotechnology or some nonsense, like you're not getting that back. It's glued shut. I mean, I know, I know about Robert's company. And kind of they know about the foundation. Do you guys work together at all? I mean, we're connected on brain preservation, but there is a firewall between, you know, the brain preservation foundation is a nonprofit foundation. That does science advocacy. So I'm not exactly sure what goes on day to day with Robert besides what he's willing to tell me. How are the two connected the brain preservation foundation and necktome? Well, I mean, the brain preservation foundation put forward a this is probably something you should ask me on the call as well. I put forward a brain preservation prize that was a challenge to the chronic's community and the general scientific community that went on for several years. Robert won that prize and that was that's how we met. And then he took that winning technique and started a company research company as far as I understand. And full disclosure, I actually volunteered for the brain preservation foundation like forever ago when I was in grad school. But then I quit because I thought I could just win the competition instead. And since then we've been separate. I mean, like, there's not that many people in the space. So, you know, we appear together a lot. The necktome is just research, but does is not actually offering. The necktome is a for profit company that's ultimate goal is to develop this into something that would be applicable to humans. And I did not get a new that's right. We're not yet doing on humans pure research. And I tend to follow. Hey, worse. Hey, worse written up this document that says like what are the standards that are reasonable actual legitimate offering to people should meet. And I follow those. That's kind of my guiding light on this stuff. Eventually the brain preservation foundation might judge these things, but that's still be decided. Yeah, Nita, can you quickly introduce yourself? So I'm Nita. And I'm a professor of law and philosophy at Duke, where I focus on neuroethics. And I my research focuses on neur ethics. I was the immediate past president of the international neuroethics society. I do bioethics, neuroethics of emerging technology. Also from a legal perspective to think about the legal and regulatory and practical issues that arise from it. So I'd say I'm kind of a pragmatic philosopher and ethicist who looks at how do we enable the responsible progress of technology. I say my bent is generally on technology is coming. And the question is how do we enable the responsible progress of it, not the kind of precautionary. Yeah, don't allow it to come forward kind of. So maybe Ken, could you kick things off by quickly telling us a little bit about the state of connectomics today. And also how people envision that some of this science could be used for preserving people's memories. Sure. So the state of connectomics today, we should start by saying there's several different definitions of connectomics. The connectomics that we're talking about today, I believe, is the really mostly electron microscopy at a resolution that is able to see every single synapse and trace those synapses back to the to their neurons, the pre and post synaptic neurons. And so that technology has been the technology to do that level of resolution has existed since the 1950s and 60s. But the level of automation really took off about 15 years ago, and it's been a whole bunch of different techniques. But it is still very, very daunting. So the idea is that some of the large scale things that have been done, large scale is in quote. So there is the largest that anybody has imaged to date is a cubic millimeter. So that mouse cortex that puts it in perspective. So that was a incredibly difficult project. Alan Institute did that recently. And to my knowledge, they are still probably a few years away from tracing all of that. Maybe Jeremy can say more about that. But there are smaller scale projects that are getting real data, real biologically interesting stuff. One of the ones that I have had a little tiny involvement in is a, a kind of atomic reconstruction of the central complex of the fruit flybrain. This is also relatively small, probably 300 by 300 by 300 micron type of a scale. Again, this is a many, many, many year effort. So, and, and even though the data is there, and the neurons and connectivity has been traced out in these small systems, the neuroscience understanding of how to read off that data is incredibly lacking. So, so the, the best summary is that connectomics, EM scale connectomics synapse level connectomics is a relatively new technique that neuroscience that allows neuroscientists to look at the, at the synaptic connectivity of small pieces of brain. But it is, it is in its infancy in terms of being able to get to larger volumes. And it's actually the data is, it has a tremendous amount of promise. But it really takes the rest of neuroscience just as a whole, all the optical techniques and, and electrophysiology and genetic techniques, all of that come together with the connectomics to actually understand how individual circuits work. So, if I may, could I add a timeline here real fast just to give some perspective so, so, so the, the very first like whole connect home was the CLEAN connect home in the 80s. And that's about 300 neurons total. And then kind of the next complete animal that I know of is the fruit fly that's got about 40,000 neurons total and it has ish about a cubic millimeter. And there's about a million cubic millimeters in a human brain. And the next biggest project that's, and, and to do a cubic millimeter takes about a year and about a million dollars last time I checked just to do the scanning. And so the next big project is to do an entire mouse connect home mouse has about a hundred million neurons. And it's entire volume is about a third of a cubic centimeter. And so, you know, that's about a thousand fold more would be what you need to get to a human brain. And it's thought that the mouse connect home will be completed in five to 10 years at a cost of about maybe $200 million. So that's kind of where we're where we're right now. Suppose you had everything you wanted. Suppose you had a human level connect home reconstruction with the same granularity that you have. And then we have a cluster of the other fruit fly today. What happens. Explain to us why, you know, some, you know, for people who don't work in dense electron microscopy and kind of neural circuit reconstruction. and it may seem to have no immediate connection to immortality or living in a simulation. And yet there's a lot of interest even within the kind of Thomas community about the possibility of turning this sort of data into something really transhumanist. Can you explain what that ambition is? Well, I mean, I think we need to right up front make it clear that there is synapse level kind of Tomics that is very interesting from a neuroscience perspective. And then there is some level of detail that may be 200 years from now. Okay, if I had to put a timeline, it would be 100 to 200 years. Okay, that's my rough estimate that we might be able to read off a whole human brain at the level that would be required for for a whole brain simulation that could bring back memories and personality and consciousness, et cetera. Okay, so does that technology require 200 years from now technology? Does that require only mapping the connectome? The vast majority of neuroscientists would say no, it would require much more than the connectome. I think that the verdict is still out on that, but even if I had to guess, I would say yes, it would probably require more. The connectome is more thought of as a bare minimum. There is no way without the connectome, without knowing what cells connect to what other cells through synapses that you're ever going to get memories and function of the brain. But once you have that, you probably need much more. And we can go into great detail on what might be more, in general, we're talking about a, you know, there are certain molecules that would probably also need to be imaged at the same time. So I just want to make sure that, you know, because it is very easy to have somebody run off with a, oh, connectomics is promising mind uploading tomorrow. And that's nothing could be farther from the truth. What connectomics is, is it's a really, really cool new technique in neuroscience that is really showing, it's another level on a path toward what could in, you know, a few hundred years amount to mind uploading, which I think is the end goal of neuroscience. But today people are signing up to have their brains frozen with the promise that the science that you've just described. So we have to be very careful with language, okay? First of all, first of all, frozen, frozen is, you know, the neuroscience community preserves brains, fent of animals, fantastically well. And they don't use, they don't freeze the brains, okay? Would you be? Yeah, let me be clear, I think. For the conceptual purposes, like al-da-hot, gluter al-da-hot, or per from al-da-hot based fixation, and freezing the brain, or not like that conceptually different. I mean, what I'm trying to get at is the idea that there are currently people signing up, you know, four services right now to have their brain preserved. On the idea that it would be preserved for a timeline of a hundred to 200 years. Okay, so let's, so I know that there are chronics organizations where people sign up for chronics. I don't, first of all, I don't think they promise anything. Okay, I used to be, I used to be signed up for chronics with the company Alcourt, and I was so frustrated that they could not show the minimum preservation that I put forward this brain preservation prize and challenge them to show that their methods preserve at least the bare minimum, which is the connectivity of the brain. And they failed at that. Maybe they will succeed at some point in the future, but they failed at that. And so therefore, I withdrew my membership because I didn't know what the heck that they were selling in the first place. But even them, they were not promising anything. They were basically saying, look, this is the best we can do, and it ain't so great, and we don't even know how good it is, but what else is there? There's the grave and this. So I take issue if you're saying that somebody is promising that this new technique and selling it to people because I don't think that that's true. I don't think that, Robert, are you selling this to anybody? No, are you promising that they're going to be uploaded in the future? No. No, exactly. So let's be very careful. Because look, I get hit all the time on this. I want to have a very serious scientific discussion about what is possible. I mean, the fact of the matter is, look, we are all going to, modern medicine is not saving any of us. We are all on a slow decline to death. And there is no solution out there. And what is being proposed here is the saying, look, neuroscience thinks that the best hypothesis of neuroscience is that we are the sum total of the computations in our brain. That's encoded in the synaptic conductivity of the brain in our memories and our techniques are really good at preserving brains nowadays. And we should definitely go into great detail. And our techniques of imaging brains at the kind of atomic level, but also at the molecular level are getting very, very good. And so if you look at the, we're all going to die, what is a slim hope at avoiding that fate? The only slim hope of avoiding that fate is, is taking the best brain preservation we have today and hoping that neuroscience eventually succeeds in the future and can bring people back. That's my opinion on it. I'd like to bring you in here for a minute. What happens, let's think from a legal perspective, what happens if you have a brain that is fixed with chemical fixatives embedded in epoxy? And we all believe, let's just say from a starting point, that we all believe that the fixation, the preservation and the storage are done correctly, so that in fact, all of the information is preserved in this brain that would be required at a later date to turn a person back on. How do we treat that kind of data? Like how do we even think about that? And for just to avoid a common problem here, let's assume it's the entire body of the person and not just a brain sitting around it. Why do we need to assume that, Robert? Because that's what it would practically be. And it's just, there's some non-interesting things here talking about the peripheral nervous system that is a distraction. Well, it's genuinely a waste of time. I think I'll answer how I want to answer it, but I will take that as a friendly suggestion that you want to think about, whole body preservation. Let me say, Matt, that because, you know, as can and Robert, what all could be the possibility of full reanimation of a person, right? Full restoration of consciousness is a really long way off into the future. I would say a lot of the ethical study of what the implications would be are also just emerging. And my own thinking on this is evolving as well. And so I would say, I'm kind of in the early stages myself of trying to think about all of the possibilities, both legally as well as ethically as to what it would mean. A starting place is just kind of an interesting question for me is I'm currently serving as a reporter on something called the Uniform Law Commission, which proposes in the US uniform model legislation where uniformity would be valuable. In one area, where uniformity is quite valuable, is in the definition of death. And the UDDA, the Uniform Declaration of Death Act, is being revisited to try to determine in light of both changes in medicine and changes in law and changes in neuroscience. Do we need to update what the definition of death is? In one way in which we determine death is by brain death, death by neurologic criteria and death by neurologic criteria, presumes the irreversible loss of essential functions of the brain that's a kind of summary of what the UDDA currently requires. And how irreversible does it need to be? How permanent does it need to be if it is something that could come back 100 years from now or 200 years from now is the person not legally dead? Or do we say, you're good enough dead for legal purposes? And it turns out that whether or not you are declared dead based on neurological criteria, is really important for a whole host of things that we make choices about. Like obviously if you're choosing to be somebody who has your brain preserved, you're probably not an organ donor. But can you be an organ donor if there is the possibility of reversing the loss of consciousness or the irreversible loss of brain functions? Can you restate pass to other people? Can we consider all of the things that we kind of fix in law based on your passing and death? Are all of those things kind of up for grabs and in suspended animation as we think about it? And I think that there is a finality and a certainty to death that we need in law to make a whole host of choices. And this would throw those into question. So that's just one small area, right? It also raises all kinds of questions about the possibilities of asking a person after death what their wishes were. Right, so imagine we're 200 years into the future where you actually could have a restoration of consciousness or even some synthetic version of consciousness, right? So suppose what you have is you're able to through the fact that memories are fixed, you could reconstitute what the person was like in the past and using AI that might help you predict how they would respond to novel situations. And they didn't leave a will. And you want to know, like do you really want to cut off your third kid from your will because they're not written into your will? And so do you query and ask the kind of synthetic consciousness or brain? Because or do you do what we currently do which is we try to make inferences, we try to decide what the person would have thought? Or do you make a much more direct inquiry? Like hey, what is it that you actually wanted to do? Does you really want to cut Billy out of your will or did you really want to leave everything to your new girlfriend that you just met two weeks before you died? Is that really what you hoped for? All kinds of things that we currently can't do would be open possibilities. And so, you know, this is just a starting place we could keep going, but as we imagine what the implications are, it throws into question a whole bunch of assumptions we have in law, assumptions we have about how we interact with people. And you know, raises all kinds of equity questions can only rich people do it. I mean, Altered Carbon was a great series. I'm sure you guys all watched it. I loved it. And you know, that really poses this future in which, you know, right now, the only people who could afford the brain preservation or whole body preservation to Robert's point would be people who could afford it, who have luxury of excess finances. And so, you know, do we end up with this like huge gap in the future that's even wider than today that only people with intergenerational wealth are really the people who many years into the future, you know, continue to have that wealth preservation through this kind of technology. So, that's a starting place, Matt, we can go in any direction. You know, I love this thread. And, you know, another aspect of this, I think is very interesting is obviously if someone goes to sleep and you kill them in your sleep, you've committed murder. If someone's brain dead and you unplug them, you haven't. But it would seem, I think we'd all kind of agree right now when it's sort of a long shot, that if someone signs up to have their brain preserved and put on a shelf and then like, you know, some drunk driver like crashes into Robert's shop and like destroys like a bunch of preserved brains, we would probably say that person did not commit like multiple homicides. Well, I mean, maybe Matt, there's this whole doctrine of loss of chance. Do you know about that? No, no, I'd be curious to hear about it. Okay, so, you know, what you've just described, which is like the person for all intents and purposes is dead, right? And then, but they've preserved the possibility of being undead will just be really unscientific about it here, right? So, I mean, like we're gonna call them legally dead, but there's possibility of reversing that in the future where they're restored to life. And maybe we have to come up with some new legal category as to what that is. And what they have, like the interests that they have once they are cryopreserved or I don't know what exact terminology for me want to use here, but let's assume they're preserved. Can we just use that and it's everybody happy with your suggestion? Yeah, okay. So, they're preserved and they have a chance of restoration or revival or whatever we want to call it. And the person who crashed into Robert's shop took away that chance. By the way, Robert, we know you don't have a shop and we know you're not like, we're imagining it. But we're just making a problem. We're not gonna have a hypothetical thing. So, in Robert's shop and kind of crashes into Robert's shop and he, you know, and as a result, all of the bodies are unable to be preserved any longer. Like any chance that they have is destroyed. There's a doctrine in US law called loss of chance doctrine. And it solves what the problem that you highlighted that is, which is, it solves the causation problem. Your conduct has to cause the person's death. Well, obviously your conduct didn't cause the person's death. You can't prove that beyond a reasonable doubt. But you could prove beyond a reasonable doubt that you took away, there are, it's a loss of chance. It's a hundred percent loss of chance of future survival. And that might not be murder, but it is nevertheless, you might have a tortuit, like a civil damages suit because you had some interest in future revival. And how we're gonna quantify that and what we're gonna figure out the damages are for your loss of chance of life. Maybe we would look to, this happens in IVF cases where clinics, they, you know, so embryos are preserved and then they totally mess it up. So they haven't frozen the embryo properly. The equipment fails. And so then several years later, you know, past the time at which the partners could, you know, meaningfully get eggs out of the female partner. They go back in to do a frozen embryo transfer and the embryo doesn't thaw because of a mishandling of it. And the claim there is a loss of chance, right? Of the possibility of having this child and denial of that loss of chance has led to millions of dollars and damages and suits that have happened when, you know, the freezers, whatever the cryopreserved tanks have malfunctioned or the embryologist has done something wrong or the equipment's like the tube that they put it in his, has malfunctioned. So there's a precedent for this. And I wonder if that precedent would be used in the case where it kind of crashed into Robert's shop. And what happens over time as the probability of revival goes from, I think we'd all admit small to like everybody's getting revived. Like, so you know, they are again, the IVF analogies are pretty good one, which is if you have a frozen embryo that has not been genetically tested, for example. And it's from, you know, when the person was 45 years old that they froze the eggs and so the likelihood of success is less than 15% because of the likelihood of genetic abnormality and failure to implant is quite high. The damages are quite, are much lower than, a genetically tested PGTA Upload Embryo, which has a, you know, 75% chance likelihood of having a, you know, successful implantation and live birth. And the result is quite different. I would think the same would be true here, which is the closer we get to the possibility of revival, the greater the damages are. Maybe your damages for crashing into the shop are, you know, low when we're 100 to 200 years off and the possibility of like fully restoring a body and brain and consciousness is really a remote possibility. But closer we get to that, the higher likelihood, I think, that kind of is in a lot of trouble for crashing into Robert shop. And, you know, we decided that like the lost society was quite profound because of the inventions and the scientific progress that you might have, you know, brought to society. Maybe we're able to bring a criminal suit against you. And the criminal suit standing applies when you're talking about a civil suit, a private party suing, right? So maybe you don't get like a wrongful death or in this instance, a wrongful failure to revive suit as the person because their dad, maybe the state has, or the errors have that standing. But criminal law is brought in the name of the public, right? And so it's the state is the one who prosecutes and they prosecute because of the harm to the public. And we could think that there's a harm to the public because of the irresponsible driving, the, you know, laws of lives, has there ever been a situation where someone was not resuscitated in a situation like where they could have been like, they're in a hospital, they don't have a job or... Yeah, that's where, yeah. That's where a loss of chance doctrine comes in, most often, is the medical negligence case where, you know, the failure to have done something by a doctor who had a duty to have done so, you know, their medical negligence can't be said to be the butt-four cause of the person's death, but they, the medical negligence was the loss of chance of survival that they had. And so, you know, they likely would have died anyway. Their chance of survival was quite low, but that chance of survival was lost because of the medical negligence of the party. Another way to think about this is the information that's contained in a preserved brain is itself of historical significance and valuable. And the destruction of that is somewhat to the laws that we have for destruction of historical artifacts or destruction of information. So, for example, if I own property, right? And I'd discover, let's say, some ancient Indian artifacts on the property, I can't just like smash them and destroy them, I need to, like, I'm actually responsible for the destruction of cultural heritage at that point. So, you could make an argument even if... Well, I mean, I'll just say that you're, you know, you're treating it like property then, right? And that's a question is, you're right, which is we have analogies in the loss of property or in destruction of property. But I think the real question is, you know, is preserved brain tissue and preserved bodies? Do we think of that as property and tissues? Or do we think of that as, you know, the potential living being? And that's why I liken it to an embryo because the question with an embryo is the potential for life. And here, we're looking at the potential for restoration of life. And there was this whole debate as to whether or not embryos are treated as a unique and special class distinct and different from property and regular tissue because of their potential. And I think that's the kind of analysis that we have to do when it comes to something like this, is do we treat it like brain tissue that's preserved, you know, for research purposes, or do we treat it as the potential for restoration of life? Yeah. It's a great way of thinking about it. But I'm just saying currently the law does treat it as property yet because now we would just treat it as tissue, right? But even under the definition of property, the information there is still of relevance. So, you know, you know, you can make out a damage case to say it's not just like it's not just regular brain tissue because of the way it's been preserved, it has preserved a lot more significance than traditional brain tissue. But I think the destruction of property, the destruction of property is kind of the boring issue, right? The more interesting issue is that people, it used to be they stopped breathing and they're dead. Then it was like, no, you should really wait for the heartbeat. And then it was like, no, you should do an EEG. But now we're saying like, you know what, even if the neurons aren't firing anymore, like it's really the data. And so like now it's just a very, like it's a very interesting thing because suddenly, like, yes, it's a good idea. All right, that is a past data matter. Is it also future data, right? That's part of it. And it just past data, I'm less worried about it. And I'm less worried about it from a death perspective. Unfortunately, everybody is talking about a legal question that does not exist. The current legal system is barring anybody that really needs a good preservation. Anybody that really thinks that this is a possibility. I mean, look, I know cancer patients that have been, you know, that they're terminal, they're dying. There is nothing that can be done for them. They want a good preservation and they can't get it because the legal system basically says, this doesn't make any sense whatsoever. This can't be treated as a medical technique until you actually show somebody coming off the table alive. That is the only criteria that they will say. And therefore, if you want a good preservation, if you want any preservation, you have to be legally dead and essentially tissue anyway. And then you can be brain dead. Now, maybe that actually is the problem for you, which is if you had brain death, then you have kind of quick problems with degradation of the brain tissue to begin with. There's also normothermic perfusion, right? That people are doing an organ donation and take it of circulatory death and then reprefusion and still have brain function that could be preserved in those instances. So I think it's a little bit blurrier than you're suggesting. That's what you're saying is like, you can't kill a terminally ill person in order to preserve them. Is that what you mean? Yeah. You're right. You can't engage right now in active euthanasia in order to preserve that is considered hastening their death, which is murder. The other thing though is that the scientific study of this is not considered part of regular medical science. So, I mean, look, my... You connect homeics as a part of... Well, again, again, I mean, all of nervous. Look, connect homeics, I... There is very little relationship to what we're talking about in connect homeics. Okay. Well, let's back up for minutes. You actually raised something really interesting, which is you can't get what you said as a good preservation because you can't... You can't engage in active euthanasia in the US and in most jurisdictions, right? So, there is some top of dignity movement in the US for terminally ill patients, but certainly moving up to well before you get to the point where you've had organ failure and everything else, like you have the diagnosis, that's the point at which you want to enter into preservation, because that's the point at which you're most likely to have a successful revival in the future. You can't do that. And, you know, active euthanasia, past euthanasia have been debated for a very long time, but there are a lot of really good reasons that we're worried about active euthanasia and that we haven't adopted active euthanasia because of the slippery slope, because who do we trust to actually perform that? Because what's the line between murder and active euthanasia? Like, how do we actually regulate that system to ensure that it is done in ways that are safeguarded? I'm somebody who strongly believes in death with dignity and strongly believes in the right to a person to die with dignity and to choose to die through active euthanasia, but I recognize that to implement it is incredibly challenging. The practicality of implementing a system like that to ensure that it's not abused and to maintain trust in the medical system is challenging. But that's true across the board. That's not just for preservation, right? This has been a debate that we've had for a very long time. This substantially ups the ante, though, because now you're saying we are not just going to either force you to, yeah, exactly. Yeah, no, I agree, which is like, if you could choose an early point of time, which is like, I shouldn't have to wait until my organs fail in order to choose to make an autonomous choice to have my body preserved, my brain and body preserved, because the best chance I have for revival is if I do that well before the terminal illness ravages my body. In the worst case here is Alzheimer's because you don't qualify for any death dignity if you have Alzheimer's. There's just simply no recourse whatsoever. Yeah, unfortunately, we're in heated agreement over here. This isn't going to be fun, because what, like, you know, but I'll just point out that while I agree it is problematic, I also, from a legal perspective, just understand how incredibly complex it is to implement a system that safeguards against abuse and misuse of active use in Asia. And so it's not anything that's going to be that to implement. Yeah, although you surely don't mean that as an actual argument for it, because anything that's important is often difficult to implement legally, like, League of Life in marijuana or any slavery or any of these things, like, our complex things to do. Yeah, this is a little more complex, which is what's the line between murder and, you know, active use in Asia, and then where would you draw it? Right? I mean, do I have to just, do I have to be terminally ill or can it be that I just, I'm just done. And I recognize that 18 years old, like my body is going to be as healthy and vigorous as it's going to get. And I'd rather come back, you know, 200 years from now. And I'd rather, I would challenge that. Yeah, I would challenge that. Why can't you just copy paste to the Netherlands laws? Those work and they've already been done for decades and they're fine. What's your moral argument for approaching that, you know, adopting the Netherlands approach versus like, if you believe that when you have your best chance at preservation, you ought to have the opportunity to do so, and you believe that you have an autonomous reason to be able to make those choices. So you're really favoring individual autonomy. Why wouldn't you allow the 18 year old, who is a legal adult, who has decided that like, they're in the best shape they're ever going to be in, their body is, you know, most likely to succeed for, you know, the 200 year preservation. And they'd rather live in that future because, you know, they want to come back if we have solved climate change, but they're not interested in living in this world. If we have in solved climate change, and you know, if climate change is such that, you know, the world isn't going to exist in 200 years. They're not going to worry about it. They're not going to be back, but like, they're just done. They're done with this world. They're done with this world. That doesn't care about climate change. They're done with like the Trump era. They're just done. And they want to come back in 200 years. So like, why can't, why can't they? It's a really interesting question. You know, the, the, it's one intuitive idea about this is, like originally, where I was hoping preservation might work is, it just be a thing you could jump in. And you'd go, like, let's say you were 60, okay? And you thought that the uploading technology would happen in 80 years, okay? And you're obviously not going to live long enough to make it. Okay. So you'd have this thing that you'd have to make it. And you know, you're going to have to live long enough to make it. Okay. So you'd have this thing that you jumped into. And you'd go in it for five weeks. And you come out for one week. Okay. And it would be robust and, and the Netherlands enough. And you know, the nine enough that you could just do that over and over again. That would be the ideal because then you could still be part of society. You could still vote. You could still manage your affairs. It's your grandkids. You know, and you're not around that often. But now suddenly the 20 years you have left between 60 and 80 has been multiplied to 100 years. And then you're fine. So I do think that. If we had a fully reversible technology that. It seems really clear that you can. Just do that. I mean, morally, at least to me, it seems, it seems fairly uncomplicated. Now. And who are you going to do anybody? I mean, so it. Again, like what if it really worked and if it was, you know, it was really on the horizon. Like, why do I have to wait until my, I have my 60 year old postman, a puzzle body. As opposed to like my vigorous 18 year old body. Yeah, it seems tough to say, you know, if it's really genuinely reversible, it feels like it's, you know, it's less one thing that is, is important is we're going to have to deal with this. Maybe a bit sooner than everyone realizes. Because in the next, say, you know, 20, 30 years or so, you know, essentially every decade neuroscience is progressing at a vast rate, right? So like right now, the evidence is. And then you know, like, I don't think I'm going to get to them because I think they're a little bit. So I think I'm working with the vast rate, right? So like right now, the evidence is clear to people like, Hey, worth me that you can do the presentations. But let's say 20 years from now, we've got an entire mouse brain. We're actually simulating parts. They're working really well. We've extracted like 500 bits of memory from various animal models, right? Like, well, then it's more likely. I think that. Even in the case where you have the first human upload. You know, and it's going to cost billions of dollars, it'll take 10 years, it'll take a crew of people to do it. And so I could very well see a situation where we've successfully uploaded a person. We know for sure that it works, but it's still another 30 years before that's generally accessible or affordable to anybody. Just like you can't go to the moon, but nobody questions whether you can go to the moon or not. So then at that point, it's definitely a very interesting question. I gotta go because I know that my child care's running out. Matt, is there anything else you wanted to cover with me before I hop off? Maybe just one more comment, which is we're making the perfect transition into the next segment, which is, we've been talking about this as like, okay, like how do we think about the brain preservation if we know that at some point in the future, it can happen. But how do we think about this, especially because you can only get good fixation if you essentially like anyone who's done animal work knows you gotta do a live perfusion to get a good fixation. So we've been calling this, you know, euthanasia, but it's like you have to pump fixative through an alive brain to get a good fixation. So we have people who are alive becoming by what we consider now not alive. And that's the only way to do it. And we have no idea if they'll be able to be revived. Like how do we, maybe if you could just give us a closing thought in the face of such uncertainty, like how should we think about the ethics of allowing people to do this? So I mean, I think you've gotta break it down between a few different parties. One is the person who opts into it, should they have a right to opt into it, right? So that is a person who's alive, do they have a right to essentially commit suicide? And we've had that debate for a very long time, right? Is there a right to suicide? There are even, you know, hat there are states that have suicide as a criminal thing. There are religions that believe that it is, you know, a sent commit suicide. That's kind of an age old debate that we're not gonna solve here today, right? But it's a first is does a person have a right to commit suicide for any reason, even if the reason that they are offering is because I wanna come back in the future in some different form or in some better world or in some better condition. The second is the person who's doing it, right? So what is the duty of the person who's doing it? And do they have a right to do it? And right now it would be the equivalent of committing murder. And so the person who is doing it, even if you can't consent to murder, there is no such thing as consenting murder within. But I mean, this is that people have written larvie articles about this. They've talked about like could you have a world in which you consent to murder? And the answer is no, we don't currently allow that. So we'd have to create an exception and say that this is more like active use in Asia and that there's some humane basis for doing so and some rational basis for doing so. And then the question is are only certain people, do only certain people qualify? Is it only somebody who's terminally ill? Is it somebody who's young and healthy? Can anybody do it? And what are the limitations? And then the last piece of that would be assume we get through all of those hurdles and we decide that it is both permissible for a person to commit suicide for this reason or for any other reason, that it is permissible for a person to be the person who is doing the preservation. Then the question is how do you do it ethically? Right? Because if a person has to be alive in order to have the profusely pumped through their body, we have debates all the time about the death penalty and how inhumane it is because people suffer and the kind of fixatives that you have to put into stop their heart, et cetera, et cetera. How do you do it in a way that's humane? Can you do it with just the person being fully anesthetized? Is there, can you induce a coma such that the person is unaware and that they don't, if they ever do come back, there isn't PTSD and trauma of actually being preserved. These are questions about, these are both questions of science, but also questions of morality and philosophy and ethics of how you would do it ethically if you actually got to that point. And then who is, what are the ongoing duties of the company that is doing the preservation? These are issues as well. So, suppose Robert has a shop that he opens that actually allows people to be preserved and then he declares bankruptcy. Is there an ongoing duty and obligation to continue to preserve those bodies? What does that look like over time? What if Robert is dead and the future company and the future shareholders decide they want to pivot into a different direction? Do they have an ongoing duty and obligation to continue preservation for how long? And at what point do they decide that, you know, this body is degraded enough or the technology is bad enough or the first few people that we brought back or zombie-like enough that it's more humane to disconnect these people? There are all kinds of ongoing issues that will remain if we ever get to that future about the ongoing obligations after we get to the point of preservation. So, there are gonna be a host of issues that we're gonna have to deal with if we ever get to that future and the immediate ones that we'll have to deal with are to have very tough commit suicide. What is the obligation of right if the person who's doing it? What is the humane way to do so? And what are the ongoing duties and obligations of whoever it is that has done the preservation and is the fiduciary who's responsible for those bodies? Awesome, thank you so much. Thank you guys, I look forward to hearing the episode and I hope to be in touch with all of you in the future. Bye. Absolutely.

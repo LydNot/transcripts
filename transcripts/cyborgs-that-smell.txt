@@ -1,0 +1,1289 @@
+Transcript: cyborgs-that-smell.mp3
+Generated: 2025-11-04 00:38:37
+================================================================================
+
+[00:00 -> 00:03] I wanted to start off by giving everyone a chance to introduce themselves.
+[00:03 -> 00:06] Then we always like to have an icebreaker question in the beginning.
+[00:06 -> 00:12] Today's is, what did you want to be when you were eight years old?
+[00:12 -> 00:16] If you could tell us a little bit about what you're doing right now,
+[00:16 -> 00:17] what your affiliation is,
+[00:17 -> 00:20] and what you wanted to do when you're eight years old, that would be great.
+[00:20 -> 00:22] My name is Gabriel Lavela,
+[00:22 -> 00:25] the CEO of Common Sense.
+[00:25 -> 00:29] What we're doing is we're building neural interfaces
+[00:29 -> 00:31] to the old factory pole.
+[00:31 -> 00:32] What led me here?
+[00:32 -> 00:35] I did my PhD in the Maharbit Slat.
+[00:35 -> 00:43] I never worked in a neuro technology before going to DARPA about two years ago.
+[00:43 -> 00:48] So I've never done, I did probably six months of a benchmark in the area.
+[00:48 -> 00:52] In the beginning of my PhD, I put it down.
+[00:52 -> 00:56] I did my PhD in molecular nanotechnology,
+[00:56 -> 01:00] doing self-assembled structures for diagnostics.
+[01:00 -> 01:03] Then I worked in Silicon Valley for a while, designing the Macbook.
+[01:03 -> 01:08] The iPhone, a bunch of other tech products, went to DARPA,
+[01:08 -> 01:12] was an integral part of the NesD program,
+[01:12 -> 01:18] N3, as well as a few others in the neural interface space.
+[01:18 -> 01:22] Then I got a call through Philip Elvela,
+[01:22 -> 01:24] who is one of the program managers at DARPA.
+[01:24 -> 01:32] Philip had taken a role as chief technical officer of a moonshot factory in Barcelona.
+[01:32 -> 01:39] So the idea was this company would provide huge amounts of capital
+[01:39 -> 01:42] and launch one moonshot technology per year.
+[01:42 -> 01:46] The idea was the technology had to generate a billion euros in revenue
+[01:46 -> 01:49] and have a positive societal impact.
+[01:49 -> 01:52] So I went out there to work with Philip
+[01:52 -> 01:55] and started putting together this company.
+[01:55 -> 01:57] We got to a very late stage.
+[01:57 -> 02:02] They closed down Elfa and came back to the States.
+[02:02 -> 02:06] John Vaventi, who everybody probably knows,
+[02:06 -> 02:08] he introduced me along the way to Dima.
+[02:08 -> 02:11] He said, Dima's been working on this.
+[02:11 -> 02:16] And he has some fantastic pioneering work in the area.
+[02:16 -> 02:19] So we came back to the States, it incorporated.
+[02:19 -> 02:20] And here we are.
+[02:21 -> 02:25] So we're launching now with the support of Indy Bio
+[02:25 -> 02:27] in San Francisco.
+[02:27 -> 02:29] And we're building the company from the ground up.
+[02:29 -> 02:32] And is that what you wanted to do when you were eight years old?
+[02:32 -> 02:34] You know, when I was eight years old,
+[02:34 -> 02:39] I wanted to work a Disney world in any capacity.
+[02:39 -> 02:41] Right?
+[02:41 -> 02:43] So I could have been a character.
+[02:43 -> 02:45] I could have been operating right there.
+[02:45 -> 02:48] But I wanted to work a Disney world.
+[02:48 -> 02:49] Thanks, good.
+[02:49 -> 02:50] Sure.
+[02:50 -> 02:51] I'm Andreas Schaefer.
+[02:51 -> 02:53] I'm a neuroscientist.
+[02:53 -> 02:55] I work at the Francis Crick Institute in London,
+[02:55 -> 02:57] at University College London.
+[02:57 -> 02:59] I'm having a research group that's
+[02:59 -> 03:02] called sensory circuits and neuro technology lab.
+[03:02 -> 03:03] It's a small lab.
+[03:03 -> 03:06] We are largely working on researching
+[03:06 -> 03:09] how the olfactory system works, working on mice.
+[03:09 -> 03:14] Using a variety of techniques from X-ray imaging,
+[03:14 -> 03:18] electron microscopy, B-bo imaging, view of physiology,
+[03:18 -> 03:21] more and more computational work, behavior.
+[03:21 -> 03:23] And part of my lab has been developing
+[03:23 -> 03:25] a neuro technology over the last years.
+[03:25 -> 03:28] That's where Matt and I have been working together
+[03:28 -> 03:31] a long time ago now.
+[03:31 -> 03:33] I'm originally a physicist by training.
+[03:33 -> 03:36] And I kind of lost all my physics knowledge
+[03:36 -> 03:39] and kept all the arrogance.
+[03:39 -> 03:40] So whether that's helpful or not,
+[03:40 -> 03:43] I leave for others to judge.
+[03:43 -> 03:47] But we now kind of just brought neuroscience lab.
+[03:47 -> 03:49] What did I want to do when I was eight years old?
+[03:49 -> 03:53] I think generally I've been relatively boring and straightforward.
+[03:53 -> 03:54] I wanted to be a scientist already.
+[03:54 -> 03:56] At somebody I want to remember, I wanted to wrote in my,
+[03:56 -> 03:59] I think, first year book I want to be an archaeologist,
+[03:59 -> 04:01] not really knowing what that was.
+[04:01 -> 04:05] And then I've been always between physics and neuroscience.
+[04:05 -> 04:08] I studied physics because I thought that would be really exciting
+[04:08 -> 04:10] to learn more and more about.
+[04:10 -> 04:14] And then parallel drifted into neuroscience to my PhD
+[04:14 -> 04:15] and then stopped to work.
+[04:15 -> 04:18] You ever look back at your decision
+[04:18 -> 04:20] not to be an archaeologist?
+[04:20 -> 04:24] No, no, I don't like Harrison Ford enough.
+[04:24 -> 04:26] I'm DiMarie Burke.
+[04:26 -> 04:30] I'm a professor of neuroscience and physics
+[04:30 -> 04:33] at NYU at New York University.
+[04:33 -> 04:35] My lab is studying the sense of smell,
+[04:35 -> 04:39] how function, doing a lot of research with animals
+[04:39 -> 04:43] trying to understand how what the nose does the brain
+[04:43 -> 04:46] and how the alphabetical disorganized
+[04:46 -> 04:49] what can we understand the very basic of that.
+[04:49 -> 04:52] Because in parallel we're trying to do some applied.
+[04:52 -> 04:54] For a few years we try to do some applied work.
+[04:54 -> 04:58] In the lab trying to use our knowledge
+[04:58 -> 05:01] about how our function works to make the best chemical
+[05:01 -> 05:03] detected in the world.
+[05:03 -> 05:06] This project has been going on in four few years.
+[05:06 -> 05:12] It was up and down and I'd feel I got a call from Gabe.
+[05:12 -> 05:16] And he said, hey, how about joining courses?
+[05:16 -> 05:17] After the first conversation I understood that we're
+[05:17 -> 05:20] taking the same language and it's super cool.
+[05:20 -> 05:22] That actually can be done on a much larger scale.
+[05:22 -> 05:26] Looking to Gabe kind of, the trick was to learning
+[05:26 -> 05:29] about the much broader partwinking neurodecology.
+[05:29 -> 05:31] I was always attentive to neurodecology,
+[05:31 -> 05:34] but I'll honestly be building there first
+[05:34 -> 05:38] phylectronic nose I kind of did that see the pass
+[05:38 -> 05:42] and Gabe showed the pass and we turned courses.
+[05:42 -> 05:44] Actually we apart all the big,
+[05:44 -> 05:49] our public consortium with the eight labs tried to crack
+[05:49 -> 05:53] our faculty called the name of the consortium was Bosmonauts.
+[05:53 -> 05:57] And it's a fascinating work and both kind of on the
+[05:57 -> 06:00] mental staff with Bosmonauts and then applied staff
+[06:00 -> 06:03] with the company with Gabe.
+[06:03 -> 06:07] I'm a physicist by education and I would once a physicist
+[06:07 -> 06:10] always a physicist.
+[06:10 -> 06:12] I grew up in Russia and got my physics education first
+[06:12 -> 06:15] of Russia and the grad that came to my students
+[06:15 -> 06:20] from get my PhD in physics in low-perpetitive fluid dynamics.
+[06:20 -> 06:24] And then I switched to neuroscience and to the
+[06:24 -> 06:27] torches pass and all into my second postdoc I started
+[06:27 -> 06:32] doing a function as a faculty coding since 2002.
+[06:32 -> 06:37] When I was a kid, there's many kids in back in Russia
+[06:37 -> 06:41] with science kind of twist.
+[06:41 -> 06:45] I dreamed to become an astronaut of course.
+[06:45 -> 06:50] I wanted to fly and it was a big disappointment
+[06:50 -> 06:54] because I learned that having glasses and being astronaut
+[06:54 -> 06:59] is a top part about what was my first depression.
+[06:59 -> 07:02] That's a little antiquated now doesn't it?
+[07:02 -> 07:04] I mean I know they still have some restrictions I think
+[07:04 -> 07:06] in the Air Force that you have to have.
+[07:06 -> 07:07] Yes.
+[07:07 -> 07:11] So when I get my glasses and they're so great,
+[07:11 -> 07:14] it was a big disappointment.
+[07:14 -> 07:20] But I started thinking many books about flights
+[07:20 -> 07:23] or space that brought me to physics and then
+[07:23 -> 07:24] we can't do this.
+[07:24 -> 07:29] So that's my story.
+[07:29 -> 07:31] Dima, the last time we talked you were looking
+[07:31 -> 07:33] to fill a postdoc position in your lab,
+[07:33 -> 07:34] do you still have that posted?
+[07:34 -> 07:35] Yes, yes.
+[07:35 -> 07:38] For the project related to bielectronic models,
+[07:38 -> 07:41] I'm actively looking for people and in general post
+[07:41 -> 07:46] for the bielectronic models at what faculty coding,
+[07:46 -> 07:47] we have a few positions in the lab,
+[07:47 -> 07:49] some of them are funded by NIH,
+[07:49 -> 07:51] Osmonauts consortium, some of them
+[07:51 -> 07:54] from the new adventure with bielectronic models.
+[07:54 -> 07:57] So thank you for reminding this.
+[07:57 -> 08:00] Yeah, we'll place a link to the job effort on the project.
+[08:00 -> 08:02] It was awesome and out your idea to call it
+[08:02 -> 08:04] Osmonaut considering you wanted to be a cosmonaut
+[08:04 -> 08:05] to start with.
+[08:05 -> 08:06] Yeah, that's kind of a question.
+[08:06 -> 08:08] Oh, we know.
+[08:08 -> 08:10] Oh, all kind of energy.
+[08:10 -> 08:10] Always wanted.
+[08:10 -> 08:13] Yeah.
+[08:13 -> 08:15] Dima, we're on the same page.
+[08:15 -> 08:19] After I got over the idea of working at Disney,
+[08:19 -> 08:22] my next dream was to be an astronaut as well.
+[08:22 -> 08:23] Yes.
+[08:23 -> 08:24] That's the kind of thing.
+[08:24 -> 08:28] For the next six years, that consumed me.
+[08:28 -> 08:31] And then you turned 35, no?
+[08:31 -> 08:32] Yeah.
+[08:36 -> 08:38] I'm going to ask a provocative question.
+[08:38 -> 08:41] Let's assume that the listeners don't care about how we smell.
+[08:41 -> 08:43] Why should they still be interested,
+[08:43 -> 08:45] either from an intellectual standpoint
+[08:45 -> 08:47] or like a functional standpoint,
+[08:47 -> 08:50] in the way that all faction works?
+[08:50 -> 08:52] Do people who study all factions study all faction
+[08:52 -> 08:54] because they want to understand smell
+[08:54 -> 08:57] or are there other things that are interesting about it?
+[08:57 -> 08:58] I think that varies a lot.
+[08:58 -> 09:00] I think some do understand it simply
+[09:00 -> 09:02] because they're fascinated by smell itself.
+[09:02 -> 09:05] And for me, certainly, the attraction of studying smell
+[09:05 -> 09:07] is that if you, you know, we all want
+[09:07 -> 09:09] to assume understand how the human brain works.
+[09:09 -> 09:12] So if you want to do, if understand
+[09:12 -> 09:14] means sort of a mechanistic understanding,
+[09:14 -> 09:16] like I want to generally understand things,
+[09:16 -> 09:17] you want to manipulate, you want to measure
+[09:17 -> 09:20] in all detail the sector anatomy, physiology,
+[09:20 -> 09:22] activity structure.
+[09:22 -> 09:24] And then, you know, the mouse or the rat
+[09:24 -> 09:26] is a very good model system.
+[09:26 -> 09:28] Now, if you look at mice and rats,
+[09:28 -> 09:31] they're sort of primary way they're exploring the world
+[09:31 -> 09:32] around them is the sense of smell.
+[09:32 -> 09:35] So it's a very good gateway into figuring out
+[09:35 -> 09:36] what their brain works.
+[09:36 -> 09:38] If you then look into the brain structure,
+[09:38 -> 09:42] you have a anatomy that allows you
+[09:42 -> 09:45] to really understand better what's going on.
+[09:45 -> 09:47] There are much fewer brain regions
+[09:47 -> 09:50] that interact to process smells.
+[09:50 -> 09:52] They are anatomically compact.
+[09:52 -> 09:56] So I think for me, it's in the intellectual appellus
+[09:56 -> 09:59] that we have a quite confined structure
+[09:59 -> 10:03] where we have a realistic path towards understanding
+[10:03 -> 10:05] how the brain computes, how the external world,
+[10:05 -> 10:07] the representation of the external world
+[10:07 -> 10:08] gets into the brain.
+[10:08 -> 10:10] So I don't care about smells that much.
+[10:10 -> 10:14] I actually, I would say I have three reasons.
+[10:14 -> 10:17] And the first reason actually the same, like this,
+[10:17 -> 10:20] because for me, the sense of smell
+[10:20 -> 10:22] is that we do to the consciousness to the brain.
+[10:22 -> 10:25] And it's a very transparent window.
+[10:25 -> 10:27] Basically, we are very close.
+[10:27 -> 10:32] The apathy system has much less computation
+[10:32 -> 10:35] and much less processing before getting to the cortex
+[10:35 -> 10:37] and create objects.
+[10:37 -> 10:39] So we manipulate these objects, apathy objects.
+[10:39 -> 10:41] And it's easy to work with the system.
+[10:41 -> 10:45] It's easy to entice just what I don't want to repeat
+[10:45 -> 10:47] what I've said.
+[10:47 -> 10:49] But at the same time, have two more reasons.
+[10:49 -> 10:52] First of all, it's fascinating system.
+[10:52 -> 10:55] It is, let's say, the glass tranquilo-senses.
+[10:55 -> 10:59] And we know how color vision works.
+[10:59 -> 11:03] We invested so much in understanding vision and hearing.
+[11:03 -> 11:05] And our function is a big mystery.
+[11:05 -> 11:09] And it is, I do care about our function deeply.
+[11:09 -> 11:13] I do care how our path through all this field, how we smell.
+[11:13 -> 11:17] What actually, what happens to the brain,
+[11:17 -> 11:20] what does the other roles, or what does the other core
+[11:20 -> 11:24] of how we discriminate others, what actually the other spaces
+[11:24 -> 11:27] can be manipulated, can alter mixing.
+[11:27 -> 11:29] And it's a lot of a solved problem.
+[11:29 -> 11:32] It's a huge intellectual challenge.
+[11:32 -> 11:35] And I'm happy to be part of that.
+[11:35 -> 11:38] And the third reason actually come to me,
+[11:38 -> 11:40] obviously, speaking, I didn't start stepping on function for them.
+[11:40 -> 11:44] But more think about it is that we're
+[11:44 -> 11:46] moving to a very new era this time.
+[11:46 -> 11:50] Because we're all surrounded by organic molecules.
+[11:50 -> 11:52] We're all smelling all the time.
+[11:52 -> 11:53] We don't have sensors.
+[11:53 -> 11:54] We don't have receptors.
+[11:54 -> 11:56] We don't take advantage of that.
+[11:56 -> 11:59] And all the evolution, this is probably a unique system
+[11:59 -> 12:03] that allows me, maybe, us to have a look at this world
+[12:03 -> 12:06] of molecules, or of chemistry.
+[12:06 -> 12:12] That it's not yet here, under our, you know,
+[12:12 -> 12:13] we don't have access.
+[12:13 -> 12:18] We do the very complicated devices, like gastroenteritis,
+[12:18 -> 12:21] gastroenteritis, gastroenteritis, gastroenteritis,
+[12:21 -> 12:25] but the nose does it for us.
+[12:25 -> 12:31] And we kind of, before any model, all life,
+[12:31 -> 12:35] you know, fully integrated with the chemistry,
+[12:35 -> 12:37] we know much more about genetics,
+[12:37 -> 12:39] we know much more about cellar processing,
+[12:39 -> 12:43] but we don't know much about the others around us.
+[12:43 -> 12:45] And nature does not.
+[12:45 -> 12:47] Nature takes care of that.
+[12:47 -> 12:51] And we actually have now access to actually
+[12:51 -> 12:55] understand how that, the nose, the device, deals with that.
+[12:55 -> 12:57] And this is a fascinating subject.
+[12:57 -> 12:59] You can start reading how we can smell disease,
+[12:59 -> 13:03] how we can smell, you know, other stuff, what actually,
+[13:03 -> 13:05] because animal can do this.
+[13:05 -> 13:07] And that's fascinating to me, you know,
+[13:07 -> 13:10] to the same level as we create objects in the brain.
+[13:10 -> 13:12] What you're saying is actually the most
+[13:12 -> 13:15] that we have microphones that are significantly better
+[13:15 -> 13:18] than, you know, anything we can say here,
+[13:18 -> 13:20] we have speakers that can reproduce, we say much better.
+[13:20 -> 13:23] We have cameras that are much better than our eyes,
+[13:23 -> 13:26] but you know, if we, there's no chemical detectors
+[13:26 -> 13:28] that are anywhere near the complexity,
+[13:28 -> 13:33] even of our human quite underutilized and undertrained noses,
+[13:33 -> 13:34] right?
+[13:34 -> 13:37] And if you go through our trained animal...
+[13:37 -> 13:40] on that road, this is completely on that road.
+[13:40 -> 13:42] And I think that it's, it's, it's,
+[13:42 -> 13:47] it's million discoveries will be if we have a right detection.
+[13:48 -> 13:52] For me, for somebody who's a systems engineer like myself
+[13:52 -> 13:56] and coming from the Berkeley Center, an actuator center,
+[13:56 -> 13:59] B-SAC, I'm better than who came up with that acronym,
+[13:59 -> 14:03] but that's the name of the center.
+[14:03 -> 14:06] It's one of the most phenomenal sensors out there
+[14:06 -> 14:11] in terms of its, the versatility of things that it can pick up.
+[14:11 -> 14:15] You have a natural world, and one of the primary communication
+[14:15 -> 14:20] networks in that natural world are molecular signals,
+[14:20 -> 14:23] whether they're airborne or they're, they're soluble.
+[14:23 -> 14:27] And olfaction is one piece of that.
+[14:27 -> 14:32] So for me, coming from a detection and diagnostics background,
+[14:32 -> 14:35] and somebody who's innately interested in those things,
+[14:35 -> 14:38] olfaction is just a fantastic world.
+[14:38 -> 14:40] That's, that's really interesting.
+[14:40 -> 14:43] So many things are communicated across that channel.
+[14:43 -> 14:47] And it's hidden, it's hidden from everybody.
+[14:47 -> 14:49] And to me, that makes it more interesting.
+[14:49 -> 14:51] And what makes it kind of intriguing in some ways is that,
+[14:51 -> 14:54] you know, we have a relatively poor language,
+[14:54 -> 14:58] relatively poor intuition for what one can do with smells.
+[14:58 -> 15:01] But if you look at what, what obviously many animals are doing
+[15:01 -> 15:03] with the in terms of navigating, detecting,
+[15:03 -> 15:05] figuring out where they are, where they have to go,
+[15:05 -> 15:09] what they're, what the, in the olfactory environment is,
+[15:09 -> 15:13] seems like the complexity that they can extract from the environment
+[15:13 -> 15:15] is very similar to the complexity that we can extract
+[15:15 -> 15:18] from our environment with vision, let's say.
+[15:18 -> 15:21] And I think probably humans are much better with olfaction
+[15:21 -> 15:24] than they like to admit to themselves.
+[15:24 -> 15:26] But this, I think this discrepancy between our intuition
+[15:26 -> 15:30] and what actually, what the processing power of the system has,
+[15:30 -> 15:32] it's quite, sometimes difficult actually for studying,
+[15:32 -> 15:34] but quite what it reads.
+[15:34 -> 15:36] FEMA, you brought up the idea of odor space.
+[15:37 -> 15:40] I think people would be interested to hear about
+[15:40 -> 15:44] how you think of odor space, because it's not a three-dimensional space.
+[15:45 -> 15:48] Can you, you know, particularly you and Andreas,
+[15:48 -> 15:50] can you kind of unpack that for us a little bit?
+[15:50 -> 15:51] I love this question.
+[15:51 -> 15:54] Thank you, you can bring it up.
+[15:54 -> 15:57] Let's start with that kind of color space.
+[15:57 -> 16:02] We have three receptors and we know that color space
+[16:02 -> 16:04] can be represented by two-dimensional diagram.
+[16:04 -> 16:09] Many of you guys saw that, you know, the color, the diagram,
+[16:09 -> 16:12] that you can draw all the colors and show how each,
+[16:12 -> 16:15] some different colors close to each other.
+[16:15 -> 16:16] You can draw the pictures of that.
+[16:16 -> 16:21] You can kind of create mixed colors on this diagram.
+[16:21 -> 16:25] If you have two sources, everything in between can be mixed
+[16:25 -> 16:26] and created colors in between.
+[16:26 -> 16:29] What about odors?
+[16:29 -> 16:35] With odors, let's do the very simple mental experiment.
+[16:35 -> 16:40] I give you to smell and orange, and I give you to smell and apple.
+[16:40 -> 16:44] And there's two independent objects you kind of both
+[16:44 -> 16:46] well-recognized or well-known.
+[16:46 -> 16:49] Now give you to smell and imagine you never smell the lemon
+[16:49 -> 16:51] and you give you first time in your life to smell lemon.
+[16:51 -> 16:54] You immediately tell me that lemon will be closer
+[16:54 -> 16:56] to the orange than to the apple.
+[16:56 -> 17:00] So what does it tell us that we have internal metric
+[17:00 -> 17:01] between odors?
+[17:01 -> 17:05] We can show the similarity with distances between odors.
+[17:05 -> 17:08] Now we can add other odors there.
+[17:08 -> 17:16] We can add in a graham food or banana or a coffee or rose.
+[17:16 -> 17:19] No, no, no, no, stop measuring distances.
+[17:19 -> 17:22] I need to be mention, I need to be mention.
+[17:22 -> 17:25] So initial idea, I would just,
+[17:25 -> 17:27] well now what we see after has been discovered,
+[17:27 -> 17:31] that it is a huge number of dimensions.
+[17:31 -> 17:34] And basically the analogy was taken
+[17:34 -> 17:37] that if color space have three receptors,
+[17:37 -> 17:41] which not is totally human 300 cups of receptors,
+[17:41 -> 17:43] that maybe dimensional can be kind.
+[17:43 -> 17:47] But I believe, and there's a lot of evidence
+[17:47 -> 17:50] that the dimension of the space is much smaller.
+[17:50 -> 17:54] I don't want to say how small it is.
+[17:54 -> 17:57] It's 5, 10, 15, but definitely not the other.
+[17:57 -> 17:59] But why this is important?
+[17:59 -> 18:04] Because a, this space of the external stimuli exists,
+[18:05 -> 18:08] you can create any odors by chemistry,
+[18:08 -> 18:12] but that space is projected to the cortex, to the urinary.
+[18:12 -> 18:13] And when you smell something,
+[18:13 -> 18:17] you actually immediately kind of can establish the distances.
+[18:17 -> 18:20] So this is a kind of, you can make this measurement
+[18:20 -> 18:24] and you can perceptual judgment.
+[18:24 -> 18:28] And that means that that projection,
+[18:28 -> 18:30] the understanding how this project,
+[18:30 -> 18:32] and how we make these judgments super important
+[18:32 -> 18:35] for neuroscience, for computation.
+[18:35 -> 18:37] And knowing the space of this hearing,
+[18:37 -> 18:40] and start to the space is important
+[18:40 -> 18:42] for neuro-presentation.
+[18:42 -> 18:45] And that part of the big, big, big effort
+[18:45 -> 18:47] that my love, if you try to achieve it.
+[18:47 -> 18:49] I'm going to press you on this first second demo,
+[18:49 -> 18:52] because we just had a podcast on dimensionality reduction.
+[18:52 -> 18:58] And what do you think the kind of latent space of olfaction is?
+[18:58 -> 19:01] Do you think it's 299 dimensions?
+[19:01 -> 19:02] Or do you think it's five?
+[19:02 -> 19:06] I think it's 10, maybe 10, something I don't know.
+[19:07 -> 19:10] I don't want to give exact numbers,
+[19:10 -> 19:13] but it definitely way, way, way smaller than number,
+[19:13 -> 19:17] total number of receptors, but it probably more than two.
+[19:17 -> 19:21] If it would be two, we would already have been discovered this.
+[19:23 -> 19:25] And I would probably overdoing something else.
+[19:25 -> 19:29] If it were 300, I also start doing something else.
+[19:29 -> 19:30] What do we know from psychophysics?
+[19:30 -> 19:35] You know, when the wine casters and the perfume smellers
+[19:35 -> 19:37] try to establish categorical labels like that?
+[19:37 -> 19:41] Do we have a sense of what do people think the dimensionality is?
+[19:41 -> 19:45] So probably asking why it smells about the dimensionality
+[19:45 -> 19:48] of the space, it wouldn't lead us to far.
+[19:49 -> 19:52] But there was a few studies about that.
+[19:52 -> 19:57] And trying to kind of present the dimensionality reduction
+[20:00 -> 20:04] in other space by asking subjects to characterize
+[20:04 -> 20:07] the order of multiple descriptors.
+[20:07 -> 20:09] And then many orders with many descriptors
+[20:09 -> 20:11] and many subjects, and then trying to find
+[20:11 -> 20:15] a law-demonstrated representation of this space.
+[20:15 -> 20:17] In some work with a limited studies,
+[20:17 -> 20:21] this actually turns out that this work has been done
+[20:21 -> 20:24] by a former collaborator, Alex Polakov,
+[20:24 -> 20:26] and I've participated in this work.
+[20:26 -> 20:30] This work shows that the perceptual space
+[20:30 -> 20:34] can be very well-apprissimated by some nonlinear
+[20:34 -> 20:36] to-dimensional manifold.
+[20:36 -> 20:39] It has a potato chip shape.
+[20:39 -> 20:43] But I think that the dimensionality is higher,
+[20:43 -> 20:45] and the study was definitely a little bit
+[20:45 -> 20:48] through the small number of orders.
+[20:48 -> 20:51] But what we learned from there, that it is small.
+[20:51 -> 20:55] We don't know if it's will be two or three, maybe it will be seven,
+[20:55 -> 20:58] but it's much smaller than what is expected
+[20:58 -> 21:00] from the number of the centers.
+[21:00 -> 21:03] Known sort of a professor at Wightstone Institute
+[21:03 -> 21:05] has a lot of effort.
+[21:06 -> 21:08] There's no still exact numbers,
+[21:08 -> 21:11] but he kind of converging to say my DS.
+[21:11 -> 21:15] I wanted to kind of talk about,
+[21:15 -> 21:18] mention this one of the remarkable work
+[21:18 -> 21:21] that has been published in nature about this.
+[21:21 -> 21:23] You would don't necessarily jump into the space.
+[21:23 -> 21:26] We make a position that we make up to the same spot
+[21:26 -> 21:30] by different mixtures, by creating different passes.
+[21:30 -> 21:34] The same thing like in color, we can create the green order
+[21:34 -> 21:36] by mixing low and yellow,
+[21:36 -> 21:39] so that there have been down and up functioned in systematic way.
+[21:39 -> 21:42] And there was recently paper by Dom Svalde-Laub
+[21:42 -> 21:44] when he was able to create absolutely
+[21:44 -> 21:49] undiscribable order process by mixing very different mixtures.
+[21:49 -> 21:51] That tells us the dimensionality probably small,
+[21:51 -> 21:54] otherwise it would be very difficult to do this.
+[21:54 -> 21:59] What sort of data would you need to be able to solve that problem?
+[21:59 -> 22:00] That's a hard question.
+[22:00 -> 22:02] That's a hard question.
+[22:02 -> 22:05] You had access to an intran amount of data.
+[22:05 -> 22:07] Well, we need to ask many, many people
+[22:07 -> 22:08] about many, many orders,
+[22:08 -> 22:11] and ask them to discriminate them,
+[22:11 -> 22:12] or to characterize them.
+[22:12 -> 22:15] And many people that have good verbal descriptors
+[22:15 -> 22:17] for their own reliable verbal descriptors,
+[22:17 -> 22:18] which I think is one of the issues
+[22:18 -> 22:21] with many of those kind of exceptions,
+[22:21 -> 22:22] like the physics studies,
+[22:22 -> 22:27] that people are just not very good in finding the right words as well.
+[22:27 -> 22:30] Now, there have been a lot of studies in the sensory world
+[22:30 -> 22:32] where people record brain activity,
+[22:32 -> 22:36] and then they compare their ability to decode
+[22:36 -> 22:38] with the animal's behavioral output.
+[22:38 -> 22:39] And sometimes they finally think
+[22:39 -> 22:40] it'd do better than the animal.
+[22:40 -> 22:43] Sometimes the animal appears to be doing better than them,
+[22:43 -> 22:45] but not as much.
+[22:45 -> 22:50] I'm curious, do you think if you went into the olfactory bulb
+[22:50 -> 22:53] and did a large recording, and then you trained on that,
+[22:53 -> 22:57] and then you compare that to people's subjective descriptions,
+[22:57 -> 22:59] do you think there'd be a discrepancy?
+[22:59 -> 23:02] Do you think that it gets went down later in the pipeline,
+[23:02 -> 23:04] or do you think you find the same thing?
+[23:04 -> 23:06] I think it's certainly maybe stepping back a bit.
+[23:06 -> 23:09] There are different ways to look at older space.
+[23:09 -> 23:11] One is the chemical space.
+[23:11 -> 23:12] Just the chemicals that are out there,
+[23:12 -> 23:14] you can find chemical descriptors,
+[23:14 -> 23:17] and then you can sort of look at the dimension out of that.
+[23:17 -> 23:19] The other is the one that maybe is the most relevant one,
+[23:19 -> 23:23] the perceptual older space that Dima mentioned.
+[23:23 -> 23:24] And then there would be the dimensionality
+[23:24 -> 23:26] of older representations.
+[23:26 -> 23:28] So all possible neural activities
+[23:28 -> 23:32] that are evoked by all possible chemicals.
+[23:32 -> 23:36] And certainly that be more complex than what humans or animals
+[23:36 -> 23:38] would be reporting behaviorally.
+[23:38 -> 23:40] When you, specifically with your question,
+[23:40 -> 23:42] what would I expect in the olfactory bulb?
+[23:42 -> 23:44] I mean, the great thing about olfaction
+[23:44 -> 23:46] is that essentially all the furniture
+[23:46 -> 23:47] goes through the olfactory bulb,
+[23:47 -> 23:49] is processed there and then distributed
+[23:49 -> 23:51] to all kinds of other places in the brain.
+[23:51 -> 23:55] So any information that human animal receives
+[23:55 -> 23:57] about the external chemical world
+[23:57 -> 23:58] will be represented effectively.
+[23:58 -> 24:01] So if we can record activity from all neurons
+[24:01 -> 24:02] or all projection neurons,
+[24:02 -> 24:05] all those neurons that lead from the effect of all some wells,
+[24:05 -> 24:08] then we will have a representation that is better
+[24:08 -> 24:11] than what higher dimensional than what anyone would report.
+[24:11 -> 24:14] Practically, I think anyone who has started
+[24:14 -> 24:18] recording from a few hundred cells in the olfactory bulb
+[24:18 -> 24:22] will always find decoding that is at least as good
+[24:22 -> 24:25] as what the animals would at the animal's behavior reports.
+[24:25 -> 24:28] Andreas, can you tell us a little bit
+[24:28 -> 24:32] about the overall architecture of the olfactory system,
+[24:32 -> 24:34] especially the bulb and then going to piriform cortex
+[24:34 -> 24:37] just so people can think about how does information flow
+[24:37 -> 24:39] when it after it hits their nose?
+[24:39 -> 24:42] Older, so essentially any chemical that's volatile,
+[24:42 -> 24:45] that's an air, talking about mammals, it's inhaled,
+[24:45 -> 24:48] it hits receptors in the nose,
+[24:48 -> 24:50] that's the receptor molecule,
+[24:50 -> 24:52] it's sit on receptor neurons,
+[24:52 -> 24:55] there are a few hundred different types of those receptors,
+[24:55 -> 25:00] approximately 300, 400 in humans, maybe about 1000 in mice,
+[25:00 -> 25:02] but on the order of a few hundred in most mammals,
+[25:02 -> 25:05] and then these receptor neurons, they send their axons
+[25:05 -> 25:08] or their processes that realize information.
+[25:08 -> 25:09] Further down the line, they sent these processes
+[25:09 -> 25:11] into the structure we've been talking about,
+[25:11 -> 25:12] the olfactory bulb,
+[25:12 -> 25:14] and there are all those receptor neurons
+[25:14 -> 25:16] that have the same receptor,
+[25:16 -> 25:19] so you can think of that code for the same kind
+[25:19 -> 25:21] of chemical feature,
+[25:21 -> 25:22] if you're into chemistry,
+[25:22 -> 25:26] maybe it's an aldehyde group or particular aspect
+[25:26 -> 25:28] of a benzene ring or something like that,
+[25:28 -> 25:30] or you can think of maybe slightly simplifying off,
+[25:30 -> 25:34] they code for frutinous or some aspiracal flora,
+[25:34 -> 25:37] and all these receptors, receptor neurons,
+[25:37 -> 25:39] they sent their axons into one
+[25:39 -> 25:42] or a few small distinct structures in the olfactory bulb.
+[25:42 -> 25:45] And there they make connections, they make synopsis
+[25:45 -> 25:47] with a couple of different types of neurons,
+[25:47 -> 25:48] but interestingly enough,
+[25:48 -> 25:51] already makes synopsis directly with those neurons
+[25:51 -> 25:54] that send information to other brain regions,
+[25:54 -> 25:56] other protection neurons, might run up to itself.
+[25:56 -> 26:00] And so they sent on information to, for example,
+[26:00 -> 26:02] the puriform cortex, which is the structure,
+[26:02 -> 26:04] the structure of the mammalian brain
+[26:04 -> 26:07] that's thought to be involved in categorizing
+[26:07 -> 26:10] or memorizing or recalling older memories,
+[26:10 -> 26:11] but they also sent their axons
+[26:11 -> 26:13] into different other structures,
+[26:13 -> 26:15] like part of the corticlamic dealer,
+[26:15 -> 26:16] so the region dealing with,
+[26:17 -> 26:19] emotion, anxiety, things like that,
+[26:19 -> 26:22] they sent direct connections into part of the puriform
+[26:22 -> 26:23] information into rhino cortex,
+[26:23 -> 26:25] possibly to do with some kind,
+[26:25 -> 26:28] some other aspects of memory and categorization,
+[26:28 -> 26:32] but also in a few other smaller, smaller substructures.
+[26:32 -> 26:33] And within the olfactory bulb,
+[26:33 -> 26:35] so this is only two steps down from the nerves,
+[26:35 -> 26:36] but within the olfactory bulb,
+[26:36 -> 26:39] there are approximately a million neurons in a mouse,
+[26:39 -> 26:41] and I think probably roughly the same in humans.
+[26:41 -> 26:44] And these million neurons do some kind of computation,
+[26:44 -> 26:46] they implement some kind of algorithms
+[26:46 -> 26:49] that allows animals to extract specific type
+[26:49 -> 26:51] of information from this round.
+[26:51 -> 26:53] And I think it's fair to say,
+[26:53 -> 26:55] we've spent probably about 20 years or so working
+[26:55 -> 26:58] on a variety of those local processing the olfactory bulb,
+[26:58 -> 27:00] and it's fair to say that we don't really understand
+[27:00 -> 27:03] what kind of information they are extracting,
+[27:03 -> 27:06] how they allow animals to get a better picture
+[27:06 -> 27:07] of what the world is.
+[27:08 -> 27:09] At the general architecture,
+[27:09 -> 27:10] you have the nose, receptors,
+[27:10 -> 27:12] the nose, send information to the olfactory bulb,
+[27:12 -> 27:14] from there it gets processing somewhere
+[27:14 -> 27:18] and sends information to a variety of downstream areas
+[27:18 -> 27:19] across the brain.
+[27:19 -> 27:21] Do you miss anything you'd wanna add to that?
+[27:21 -> 27:24] All information, obviously, is on the receptor type,
+[27:24 -> 27:26] and you ask, what we should learn
+[27:26 -> 27:28] if we record from the receptors.
+[27:28 -> 27:32] I think it's a similar, again, the analogy,
+[27:32 -> 27:36] if we would be able to make a transformation
+[27:36 -> 27:38] from the receptors to the perception,
+[27:38 -> 27:41] it's the same thing, like we would be able to do
+[27:41 -> 27:44] to predict the colors from the spectrum.
+[27:44 -> 27:46] You will know the spectrum property
+[27:46 -> 27:47] of individual color receptors,
+[27:47 -> 27:50] and from there we can predict the color.
+[27:50 -> 27:53] Color is the perceptual variable
+[27:53 -> 27:56] and spectrum of the physical variable.
+[27:56 -> 27:58] The same thing here, we have the orders,
+[27:58 -> 28:00] there's the physical variables,
+[28:00 -> 28:02] different orders, concentrations,
+[28:02 -> 28:06] and if we know the property of the all receptors,
+[28:06 -> 28:08] then maybe that would be enough
+[28:08 -> 28:11] to build the transformation to the perception
+[28:11 -> 28:14] in ideal situation, we can build a big table,
+[28:14 -> 28:18] which is boring, but maybe we'll be able to make a theory
+[28:18 -> 28:20] like a color, and the color thing,
+[28:20 -> 28:22] that we can predict perception
+[28:22 -> 28:25] during having the receptor property.
+[28:25 -> 28:28] And in this case, according from many, many orders,
+[28:28 -> 28:31] from many receptors, is what actually also
+[28:31 -> 28:33] is how our culture works.
+[28:33 -> 28:38] And one of my excitement about the new adventure
+[28:38 -> 28:40] with the bielectronic roles,
+[28:40 -> 28:44] and is that the technologies that we develop,
+[28:44 -> 28:49] will allow us to record not from just small number of receptors,
+[28:49 -> 28:52] but a huge number of receptors.
+[28:52 -> 28:55] Maybe I don't want to get into say the exact number,
+[28:55 -> 28:59] but to carve out the problem-grade machine interface
+[28:59 -> 29:03] to connect to much larger number of receptors,
+[29:03 -> 29:06] and that will give us a unique information
+[29:06 -> 29:09] that will help us not only to solve practical questions
+[29:09 -> 29:10] but if I specifically call others,
+[29:10 -> 29:13] and talk to others, and how much else?
+[29:13 -> 29:19] And if I smell like my beer or a lemon or some normal smell,
+[29:19 -> 29:22] is there usually one receptor in the nose
+[29:22 -> 29:25] that's picking that up, or does it activate all of them,
+[29:25 -> 29:26] or like what's generally happening
+[29:26 -> 29:28] when you smell a natural odor?
+[29:28 -> 29:30] I usually give my students kind of an example
+[29:30 -> 29:34] of one odor that activates one specific receptor,
+[29:34 -> 29:36] and if that receptor in a human has changed,
+[29:36 -> 29:38] people smell, perceive that odor is different,
+[29:38 -> 29:40] they understand all this one example.
+[29:40 -> 29:43] For some people, it smells beautiful, floral,
+[29:43 -> 29:46] others don't smell it, other things that smells like urine.
+[29:46 -> 29:49] Beautiful example, really not typical.
+[29:49 -> 29:54] Most odors engage with, even single types of molecules,
+[29:55 -> 29:59] engage tens to hundreds of receptors to varying degrees,
+[29:59 -> 30:01] only the combination of these activity patterns
+[30:01 -> 30:04] actually encodes for a specific odor.
+[30:04 -> 30:06] But even more complicated, any, you know, your beer,
+[30:06 -> 30:09] you might have Belgian beer, I assume,
+[30:09 -> 30:14] that probably has a rich number of different flavors
+[30:14 -> 30:16] that come in it, so hundreds of different flavors.
+[30:16 -> 30:17] Exactly, whereas as termine beer would be,
+[30:17 -> 30:19] I guess what you'd call a monobolecular odor.
+[30:21 -> 30:23] Beautiful in its purity, exactly.
+[30:24 -> 30:28] So yeah, but even as any normal natural smell
+[30:28 -> 30:31] will have tens, hundreds, sometimes thousands
+[30:31 -> 30:32] of different components, which makes actually
+[30:32 -> 30:35] the job of a perfume is also very tricky.
+[30:35 -> 30:36] You know, you put together mixtures of odors
+[30:36 -> 30:38] and they start smelling completely different
+[30:38 -> 30:41] in a still very poorly predictable or applicable.
+[30:41 -> 30:44] Gabe, that sounds very different than a man-made sensor array,
+[30:44 -> 30:46] usually an engineered sensor array
+[30:46 -> 30:50] has individual sensors with high specificity, high affinity.
+[30:51 -> 30:53] I'm curious, yeah, how do you think about that
+[30:53 -> 30:56] when you're using the olfactory system
+[30:56 -> 30:58] in an engineering context?
+[30:58 -> 31:00] It's really a shift in mind sense, right?
+[31:00 -> 31:04] I mean, it's different from creating like an assay-type sensor
+[31:04 -> 31:07] where you're looking at a specific binding pattern, right?
+[31:07 -> 31:12] Molecule A binds to molecule B or surface A binds to surface B,
+[31:13 -> 31:15] and you get some sort of signal out, right?
+[31:15 -> 31:18] It's a definitive molecule that you're detecting
+[31:18 -> 31:22] or different techniques like I'm ability spectroscopy
+[31:22 -> 31:25] or other forms of spectroscopy.
+[31:25 -> 31:28] You're looking at individual molecules, right?
+[31:28 -> 31:31] And discerning the individual molecule.
+[31:31 -> 31:33] When you migrate to the olfactory bowl
+[31:33 -> 31:37] and you have this sort of binding affinity
+[31:37 -> 31:40] where an individual molecule combines, you know,
+[31:40 -> 31:45] as under I said to, scores of different receptors
+[31:45 -> 31:47] with a different binding affinity,
+[31:47 -> 31:51] with a different pay-on and pay-off rate, right?
+[31:51 -> 31:55] That really distinguishes what that code is, right?
+[31:55 -> 31:58] So it's a huge shift in mindset
+[31:58 -> 32:01] and I think there's something more elegant about it
+[32:01 -> 32:06] in the sense that with this set of receptors
+[32:08 -> 32:10] that have been engineered by evolution
+[32:10 -> 32:13] over the course of tens of millions, hundreds of millions
+[32:13 -> 32:18] of years, you're able to detect a wealth of different molecules
+[32:18 -> 32:22] by not having this high specificity for one molecule.
+[32:22 -> 32:24] I think that's really remarkable
+[32:24 -> 32:26] and I think it's a huge shift in mindset
+[32:26 -> 32:29] and it's been something that's been extremely difficult
+[32:29 -> 32:30] to reproduce.
+[32:30 -> 32:32] So even finding a surface,
+[32:32 -> 32:34] finding a surface that can possess
+[32:34 -> 32:38] those different affinities has been an extremely tall water.
+[32:38 -> 32:41] They call it the field of machinal faction.
+[32:41 -> 32:44] And machinal faction has been around for, you know,
+[32:44 -> 32:45] 30 years or so.
+[32:45 -> 32:49] It's made progress, but it hasn't come anywhere close
+[32:49 -> 32:51] to doing what the nose can do.
+[32:51 -> 32:53] I'm curious, Indima.
+[32:53 -> 32:56] What's the most controversial discussion right now
+[32:56 -> 32:58] going on in olfactory physiology?
+[32:58 -> 33:00] What's the most heated topic?
+[33:00 -> 33:02] I primacy coding is wrong, no?
+[33:02 -> 33:04] Ha ha ha ha.
+[33:04 -> 33:07] Well, let me challenge Andreas who said
+[33:07 -> 33:12] that you need a hundred or hundreds of receptors
+[33:12 -> 33:16] to smell the beer and I'm saying that maybe 20 would be enough.
+[33:16 -> 33:18] I didn't say you need hundreds.
+[33:18 -> 33:20] I just say beer will activate hundreds,
+[33:20 -> 33:24] probably three or four receptors are enough to distinguish.
+[33:24 -> 33:27] I mean, to me, I think it's certainly my,
+[33:27 -> 33:31] my specific, to me, the most controversial thing is that,
+[33:31 -> 33:33] you know, lots of people study kind of,
+[33:33 -> 33:34] you know, what's happening in cortex?
+[33:34 -> 33:37] Lots of people study what's happening in the effect of golf.
+[33:37 -> 33:39] But the sort of elephant in the room
+[33:39 -> 33:41] is that we have a million neurons
+[33:41 -> 33:43] that do some kind of computation.
+[33:43 -> 33:45] And they must be there for a purpose,
+[33:45 -> 33:49] but actually all behavioral tasks people give animals
+[33:49 -> 33:53] or humans could be solved without any of all these computations.
+[33:53 -> 33:56] So I think we as a field are just tackling,
+[33:56 -> 33:58] tackling how all the faction works
+[33:58 -> 34:03] without really, really acknowledging the complexity
+[34:03 -> 34:06] of the challenges the system is able to solve.
+[34:06 -> 34:10] I like to think it's a bit like studying the visual system
+[34:10 -> 34:12] and you say, well, what the visual system does is,
+[34:12 -> 34:14] it distinguishes colors.
+[34:14 -> 34:16] Let's you know it's a small aspect of what it is,
+[34:16 -> 34:17] but it does shape, so it's depth perception,
+[34:17 -> 34:19] recognizes faces, all that.
+[34:19 -> 34:21] And I think all these are like, how do you navigate?
+[34:21 -> 34:25] How do you find the distance of an outer source?
+[34:25 -> 34:27] How do you figure out which parts of the stimulus
+[34:27 -> 34:30] belong to a given source, all that?
+[34:30 -> 34:32] From my view, there's a lot of information
+[34:32 -> 34:36] beyond just the chemical, just which odor molecule
+[34:36 -> 34:38] or which composite odor it is.
+[34:38 -> 34:39] It's like what's the structure,
+[34:39 -> 34:43] or it's the temple structure of the widths of an odor
+[34:43 -> 34:45] that go to, what can you extract from all this information?
+[34:45 -> 34:48] That's what actually requires a lot of computation.
+[34:48 -> 34:50] So I think maybe the contours from my perspective
+[34:50 -> 34:53] is the elephant in the room that we have a million neurons
+[34:53 -> 34:55] and no one knows what they're really doing.
+[34:55 -> 34:57] Do you agree with that statement, Tim?
+[34:57 -> 35:00] I kind of agree with this, and I would like to add something
+[35:00 -> 35:03] else that is a cultural starting kind of a function
+[35:03 -> 35:07] that when we observe the, let's say, response of the glomerular
+[35:07 -> 35:09] glomerular response or receptor response
+[35:09 -> 35:13] to an odor, everybody thinks that every response
+[35:13 -> 35:17] is somehow necessary for something.
+[35:17 -> 35:22] But maybe in reality, Brian needs to read this information,
+[35:22 -> 35:25] Brian needs only small portion of this information.
+[35:25 -> 35:29] And how this is sorted is actually fascinating question
+[35:29 -> 35:31] and not clear what is actually useful,
+[35:31 -> 35:34] what is not useful, because when you,
+[35:34 -> 35:37] let me give you an again analogy with the vision.
+[35:37 -> 35:41] Our brain is very good at mechanizing paces,
+[35:41 -> 35:45] but it's much more important to look at the person
+[35:45 -> 35:48] to the eyes and see the features on the,
+[35:48 -> 35:51] near the eyes and how the shape of the eyes
+[35:51 -> 35:55] and let's say the ears or the ears can be changed.
+[35:55 -> 35:58] Somebody don't have ears or something like that.
+[35:58 -> 36:01] So different features have different weight.
+[36:01 -> 36:04] And how this is processed, how the relevance is processed
+[36:04 -> 36:06] and what is the relevance enough of this system
+[36:06 -> 36:10] is unexplored territory partially
+[36:10 -> 36:13] because we didn't have tools, we didn't have approaches.
+[36:13 -> 36:18] And maybe the complexity of the computational in that,
+[36:18 -> 36:21] I'll talk about the cortex came with the judging
+[36:21 -> 36:23] and manipulating the cell levels.
+[36:23 -> 36:26] For example, when anyone needs to mitigate,
+[36:26 -> 36:29] it needs to first understand this is odor
+[36:29 -> 36:31] and then where it is and then act on it.
+[36:31 -> 36:35] But this may say something else on that regard.
+[36:35 -> 36:38] I thought you were going to understand what is actually,
+[36:38 -> 36:40] what is it that what are the stimuli,
+[36:40 -> 36:43] what are the tasks that animals need are interested in
+[36:43 -> 36:46] in order to figure out then how information is encoded
+[36:46 -> 36:47] and processed.
+[36:47 -> 36:49] And I think the hints can come from very different,
+[36:49 -> 36:51] can come from looking at the ethylogy
+[36:51 -> 36:55] of when animals are doing can be kind of bottom up,
+[36:55 -> 36:57] looking at the circuitry and what the circuitry actually
+[36:57 -> 36:58] actually does.
+[36:58 -> 37:02] And certainly the tools of like Dimas work selectively
+[37:02 -> 37:06] actually manipulating the representation of a stimulus
+[37:06 -> 37:09] and see how do you change the representation of the stimulus
+[37:09 -> 37:10] to the point that the animal perceives
+[37:10 -> 37:14] that being still the same or different are the kind of tools
+[37:14 -> 37:16] that allow us to understand what's represented.
+[37:16 -> 37:20] Still think the complexity of stimuli we've been giving
+[37:20 -> 37:24] is just completely under challenging the system.
+[37:24 -> 37:28] Just a small snippet of what animals are normally dealing with.
+[37:28 -> 37:30] I'm really glad that you talked about tools
+[37:30 -> 37:32] because that was the next thing I wanted to ask you about.
+[37:32 -> 37:36] What is the state of the art in recording,
+[37:36 -> 37:38] the neural activity associated with smell
+[37:38 -> 37:41] and decoding those recordings?
+[37:41 -> 37:44] What are the modalities for getting the data,
+[37:44 -> 37:49] how well can we do reconstructing one animal smelling?
+[37:49 -> 37:50] I mean, I'm happy to start.
+[37:50 -> 37:54] And then Dimas earlier continue.
+[37:54 -> 37:59] So the tools that we use to study neural activity
+[37:59 -> 38:02] in the mouse brain, let's say, to study smell
+[38:02 -> 38:06] is not so different than for other systems neuroscience
+[38:06 -> 38:07] questions we can use.
+[38:07 -> 38:09] Imaging tools to look at individual neurons.
+[38:09 -> 38:12] We can look at we can use electrophysiological recordings.
+[38:12 -> 38:16] So the differences are a little bit probably on the subtle side.
+[38:16 -> 38:18] Imaging we have the advantage that the main structure
+[38:18 -> 38:20] interested in is actually superficial.
+[38:20 -> 38:23] We don't have to go through large parts of the brain
+[38:23 -> 38:25] to actually access those neurons,
+[38:25 -> 38:26] which also means we cannot only record,
+[38:26 -> 38:30] but we can also stimulate selectively individual regions
+[38:30 -> 38:33] or even down to individual cells quite effectively.
+[38:33 -> 38:37] On the electrophysiological side, maybe from using
+[38:37 -> 38:40] traditional electrical recording techniques,
+[38:40 -> 38:42] patch recordings, so very targeted recordings
+[38:42 -> 38:43] for individual cells quite well,
+[38:43 -> 38:46] because the structure is quite superficial.
+[38:46 -> 38:49] Doing extracellular recordings is maybe a bit more tricky
+[38:49 -> 38:52] in the olfactory to do on a large scale
+[38:52 -> 38:53] than it is in other regions,
+[38:53 -> 38:58] because traditional high channeled count recording techniques,
+[38:58 -> 39:01] rely on silicon probes where most of the recording sites
+[39:01 -> 39:05] sit along one or a few linear axes,
+[39:05 -> 39:07] whereas most of our cells we are interested in,
+[39:07 -> 39:09] studying the population of the output,
+[39:09 -> 39:11] shit, sit in a sheath.
+[39:11 -> 39:14] So recording techniques like the ones developed by programmers
+[39:14 -> 39:16] or what my lab has been, they were working for a while,
+[39:16 -> 39:19] where your bundles of wires are more effective
+[39:19 -> 39:23] to capture a large number of those out of the neurons.
+[39:23 -> 39:25] I think what we are lacking in terms of ability
+[39:25 -> 39:29] to understand recordings compared to other brain regions
+[39:29 -> 39:33] is probably a good understanding of the composition
+[39:33 -> 39:34] of different neurons.
+[39:34 -> 39:38] In most neocortical areas, people understand quite well.
+[39:38 -> 39:40] They are, so might have satin positive,
+[39:40 -> 39:42] interneurons, that have a volume in neurons,
+[39:42 -> 39:45] they are different types of pyramidal neurons.
+[39:45 -> 39:48] And we don't have very good genetic markers
+[39:48 -> 39:51] or understanding what these different cell types are doing.
+[39:51 -> 39:53] So we generally tend to record,
+[39:53 -> 39:55] we tend to lump together different cell types,
+[39:55 -> 39:57] the different cells that probably correspond
+[39:57 -> 40:00] to different cell types and possibly different roles
+[40:00 -> 40:01] at this point.
+[40:01 -> 40:04] It's only slowly that we start getting a handle
+[40:04 -> 40:05] on what types of cells are there,
+[40:05 -> 40:07] which will help us to mechanistically understand
+[40:07 -> 40:09] what's going on.
+[40:10 -> 40:14] I'm very much looking for the big screen
+[40:14 -> 40:18] of large number of receptors for many others.
+[40:18 -> 40:22] And here I actually would like to let Gabe talk about,
+[40:22 -> 40:24] always that may be developed for that,
+[40:24 -> 40:27] because it's a new alternative to ecology,
+[40:27 -> 40:29] that is when we're doing imaging,
+[40:29 -> 40:33] we limiting ourselves to the superficial part of the file,
+[40:33 -> 40:35] and we can record a key bit of the top layer
+[40:35 -> 40:39] that is actually a general layer that is receptor layer
+[40:39 -> 40:42] or the very first processing layer.
+[40:42 -> 40:46] But Gabe is proposing what we kind of developed
+[40:46 -> 40:50] through the company and together we developed
+[40:50 -> 40:52] the alternative way to measure
+[40:52 -> 40:54] a large number of receptor activity.
+[40:54 -> 40:56] We're basically taking an electrode-based approach
+[40:56 -> 41:00] where we're using an electrode array
+[41:00 -> 41:02] to measure local field potentials.
+[41:02 -> 41:05] So we have a grid of electrodes,
+[41:05 -> 41:09] we're trying to get the pitch of those electrodes
+[41:09 -> 41:12] to a point where we're able to have
+[41:12 -> 41:15] a singular, a gamma-larall-ly resolution,
+[41:15 -> 41:19] and we can watch, you know, spatially and temporally,
+[41:19 -> 41:22] this signal's coming in into the olfactory bulb, right?
+[41:22 -> 41:26] So we're intercepting it at a point
+[41:26 -> 41:29] before a lot of this processing takes place
+[41:29 -> 41:33] and the signals get filtered and sent to the brain.
+[41:33 -> 41:37] So it's a way of looking at the outside of the olfactory bulb.
+[41:37 -> 41:39] We're doing it electrically,
+[41:39 -> 41:42] but, you know, there's optical techniques as well,
+[41:42 -> 41:45] well-known techniques, calcium imaging,
+[41:45 -> 41:49] which gives you fantastic spatial resolution
+[41:49 -> 41:50] to record those signals.
+[41:50 -> 41:54] From our perspective, the two most important tools
+[41:54 -> 41:57] that we're using are calcium imaging
+[41:57 -> 42:01] and doing electrode recording, seizing rays,
+[42:01 -> 42:03] micro-b-cog type rays.
+[42:03 -> 42:07] Just to add to give, so the very interesting aspect
+[42:07 -> 42:09] of the grids that we're almost hoping
+[42:09 -> 42:12] at one moment to wrap almost all the bulb,
+[42:12 -> 42:14] I don't think we can wrap all the whole bulb,
+[42:14 -> 42:17] but almost all the bulb in these grids
+[42:17 -> 42:19] and collect the information that would be extremely hard
+[42:19 -> 42:22] to get to any imaging recording.
+[42:23 -> 42:26] This is why I'm so excited about these technologies
+[42:26 -> 42:27] that we developed in the industry.
+[42:27 -> 42:30] I wanted to ask in terms of the coverage of the bulb
+[42:30 -> 42:33] and outer space that we're talking about earlier,
+[42:33 -> 42:36] what do you feel like you can cover all of outer space
+[42:36 -> 42:38] and do you think you have to?
+[42:38 -> 42:41] Dima, we've had a lot of conversations about those
+[42:41 -> 42:43] and, you know, it's very key
+[42:43 -> 42:45] to how we're going to develop our technology.
+[42:45 -> 42:47] Dima, do you wanna tackle it?
+[42:47 -> 42:50] So we started with the 64 electrodes on the surface
+[42:50 -> 42:53] of the bulb, we were able to detect some others,
+[42:53 -> 42:55] describe some others, but it's definitely not sufficient
+[42:55 -> 42:59] to get a comprehensive picture of the outer space.
+[42:59 -> 43:03] So imagine if you can get an electrode,
+[43:03 -> 43:08] surface electrode that wrap all the bulb, maybe 60% of the bulb,
+[43:08 -> 43:11] we can put it on the lighter side, on the darker side,
+[43:11 -> 43:15] it really will require a fantastic surgical skills,
+[43:15 -> 43:18] but it did an realm of possibilities.
+[43:18 -> 43:20] Now the technology became available
+[43:20 -> 43:23] to collect so much electrical data
+[43:23 -> 43:27] and we probably would reach full coverage
+[43:27 -> 43:29] for a completely whole bulb,
+[43:29 -> 43:34] but to access a large portion of the bulb would be quite possible.
+[43:34 -> 43:39] Now if we can do it, we can also start paying different things.
+[43:39 -> 43:42] For example, if we're missing some specific receptors
+[43:42 -> 43:47] under our electrode, our genetic tools allow us
+[43:47 -> 43:52] to move receptors under the electrode.
+[43:52 -> 43:56] And the work of my colleagues who are fact-regidates
+[43:56 -> 43:59] has already proved its ability.
+[43:59 -> 44:02] It's working together with laboratory of Tom Bozer,
+[44:02 -> 44:05] who overexpress specifically sapling
+[44:05 -> 44:07] on the torso part of the bulb,
+[44:07 -> 44:11] move one receptor to different locus
+[44:11 -> 44:14] and combination genetic manipulation
+[44:15 -> 44:22] and novel technology is just amazing.
+[44:22 -> 44:26] It's not inconceivable to even reach the ventral side
+[44:26 -> 44:28] of the olfactory bulb,
+[44:28 -> 44:32] the output neurons with three photon imaging
+[44:32 -> 44:35] or a combination of ultrasound, imaging, etc.
+[44:35 -> 44:37] Not for a BCI or BMI,
+[44:37 -> 44:40] but from a research perspective.
+[44:40 -> 44:43] It's the advantages, the structure we're looking at is indeed
+[44:43 -> 44:45] really directly under the skull,
+[44:45 -> 44:48] under the size is on the order of maybe two millimeters.
+[44:48 -> 44:51] So we would have to go to two and a half millimeters.
+[44:51 -> 44:53] So it's still difficult,
+[44:53 -> 44:55] but the next couple of years might make it possible
+[44:55 -> 44:59] to access the entire olfactory bulb.
+[44:59 -> 45:02] If there's good scientific driving questions to do.
+[45:02 -> 45:06] If we had a micro-wire technique or nanowire technique
+[45:06 -> 45:08] where we could use something penetrating,
+[45:08 -> 45:10] that was of sufficient scale,
+[45:10 -> 45:13] we might be able to get access to those
+[45:13 -> 45:15] glomular-like complexes on the ventral side.
+[45:15 -> 45:18] But with the technology that we're developing,
+[45:18 -> 45:21] we don't plan to get access because of that
+[45:21 -> 45:24] innovation that's coming through the appropriate form plate
+[45:24 -> 45:28] up into the bottom to the ventral side of the bulb.
+[45:28 -> 45:31] If we try to cover anything around it,
+[45:31 -> 45:33] we would sever those connections.
+[45:33 -> 45:36] So we're trying to get as much of the bulb covered as possible
+[45:36 -> 45:38] using an electrical technique.
+[45:38 -> 45:41] What about expanding the receptor repertoire?
+[45:42 -> 45:44] Any interest in expressing exogenous receptors?
+[45:44 -> 45:47] I don't know, gun-thumb receptor,
+[45:47 -> 45:50] or whatever it is that the military is interested in?
+[45:50 -> 45:54] Has there been examples of dropping in engineered receptors
+[45:54 -> 45:56] into the olfactory system?
+[45:56 -> 45:59] There have been early on also in demonstrating that
+[45:59 -> 46:01] these sort of G-protein coupled receptors,
+[46:01 -> 46:04] these sort of general class of receptors called
+[46:04 -> 46:07] can actually be used to instruct,
+[46:07 -> 46:09] instruct formation of glomular-like.
+[46:09 -> 46:13] Don't think in a mouse there has been much drive so far
+[46:13 -> 46:17] to put in different receptors in order to detect new things
+[46:17 -> 46:20] simply because the repertoire of a thousand receptors
+[46:20 -> 46:24] is already capable of detecting a very large fraction
+[46:24 -> 46:26] of all chemical bulletiles.
+[46:26 -> 46:28] I give you one interesting example,
+[46:28 -> 46:32] and that work has been done recently in collaboration
+[46:32 -> 46:34] with Tom Bozzelab.
+[46:35 -> 46:38] He takes a one specific receptor and overexpress
+[46:38 -> 46:39] it significantly.
+[46:39 -> 46:41] Kind of the number of glomular instead of two
+[46:41 -> 46:44] on the same of a trivavus 80.
+[46:44 -> 46:49] And he measured the B-Hero-3-Short to that specific ligand,
+[46:49 -> 46:51] which is most as a kind of threshold,
+[46:51 -> 46:52] which can change.
+[46:53 -> 46:56] Adding more glomular does not make you more sensitive.
+[46:57 -> 46:59] It's kind of contour intuitive,
+[46:59 -> 47:01] but that means what that means
+[47:01 -> 47:06] that our practice system is actually so well debugged
+[47:06 -> 47:08] and working at his best performance.
+[47:08 -> 47:10] So it's very hard to improve it.
+[47:10 -> 47:13] Unfortunately, I can't smell carbon monoxide.
+[47:13 -> 47:16] I wish I had a receptor for carbon monoxide,
+[47:18 -> 47:21] especially now that everyone's houses are shutting down
+[47:21 -> 47:26] and we're heating our houses by the fireplace.
+[47:27 -> 47:30] Over space doesn't encompass every molecule.
+[47:30 -> 47:35] I think it's well possible that for certain things
+[47:35 -> 47:37] that indeed do not carry any smell.
+[47:37 -> 47:43] On the other hand, I think it will be a stretch to at this point
+[47:43 -> 47:46] to think of many molecules that are beyond the detectability
+[47:46 -> 47:49] of a mouse or factory receptor repertoire.
+[47:49 -> 47:53] So if you think of BCIs for mouse or faction
+[47:53 -> 47:57] in order to detect specific patterns of volatile chemicals
+[47:57 -> 48:00] that might be associated with specific disease
+[48:00 -> 48:04] or a specific explosive or something,
+[48:06 -> 48:10] my sense at this point would be that all these carry enough information
+[48:10 -> 48:13] across these repertoire of a thousand existing receptors
+[48:13 -> 48:16] that the challenge will not be engineering a new receptor
+[48:16 -> 48:18] to plug it in and allow for detection,
+[48:18 -> 48:21] but actually to stably and robustly acquire the data
+[48:21 -> 48:24] along the spirit of what Gabe and Dima are working on
+[48:24 -> 48:27] in order to then robustly decode information from that.
+[48:27 -> 48:30] But it's certainly well-conceivable, like the examples that Dima gave.
+[48:30 -> 48:33] I mean, I think for the last 25 years,
+[48:33 -> 48:36] people have been working on engineering specific receptors
+[48:36 -> 48:39] in the mouse, moving Lomarali a little bit,
+[48:39 -> 48:43] replacing receptors, studying the difference in point mutations
+[48:43 -> 48:45] and receptors.
+[48:45 -> 48:48] That is a relatively tangible challenge
+[48:48 -> 48:52] to then replace individual receptors, create new Lomarali
+[48:52 -> 48:54] so create new receptors.
+[48:54 -> 48:57] So if one had a good reason, that would probably be a relatively
+[48:57 -> 48:59] simple problem compared to some others.
+[48:59 -> 49:02] Yeah, there was a paper out not too long ago
+[49:02 -> 49:05] the McGahn paper and he was he was talking about some of the
+[49:05 -> 49:10] Pacific and Asmias carbon monoxide is one oxygen you can't smell, of course.
+[49:10 -> 49:12] As Andreas mentioned, there's very few of these
+[49:12 -> 49:16] that are molecules that are bigger than one or two atoms.
+[49:16 -> 49:20] Once you start crossing that threshold of two atoms,
+[49:20 -> 49:24] there is usually a receptor that's capable of picking it up
+[49:24 -> 49:27] and the olfactory system is capable of recognizing it.
+[49:27 -> 49:30] Certainly the flip side of the fact that
+[49:32 -> 49:37] mammals don't get about mice again, that mice can detect almost any volatile
+[49:37 -> 49:41] is that it makes behavioral experiments with these little chaps,
+[49:41 -> 49:45] extremely challenging. You really have to think of all the possible controls
+[49:45 -> 49:48] to make sure that they're not able to detect
+[49:48 -> 49:50] whatever a spurious odor there might be.
+[49:50 -> 49:53] Remember, I think one of my first extensive behavioral experiments,
+[49:53 -> 49:58] I spent a work through the night to learn that a mouse that I was training,
+[49:58 -> 50:02] it could smell whether I had touched a tubing from the outside or not.
+[50:03 -> 50:07] The subtle differences of having touched one tubing and not the other
+[50:07 -> 50:10] were something the animal readily learned within a few tens of minutes.
+[50:10 -> 50:14] You always need to really make sure you do the right kind of controls.
+[50:14 -> 50:18] The great thing about that notion is of course that any set of volatile chemicals
+[50:18 -> 50:22] that differs from any other set of volatile chemicals.
+[50:22 -> 50:28] For example, you know, a cancer, one sort of a different sort and the breadth of people.
+[50:28 -> 50:33] In principle, that's that's that's difference in smells of a difference.
+[50:33 -> 50:37] If there is a difference in in those volatile chemicals as they will be for many of those
+[50:37 -> 50:42] disease, that's something that mice should be able to learn to detect or even more simply if
+[50:42 -> 50:46] you're able to record directly, you should be able to record decode reliably.
+[50:46 -> 50:49] So I think that's quite an exciting perspective.
+[50:49 -> 50:56] What would the implications be if we had a high data rate BCI in the olfactory bulb
+[50:57 -> 51:01] of a mammal that we could take around wherever we want?
+[51:01 -> 51:06] One of the things that it would enable us to do is to detect the hidden fingerprints of
+[51:06 -> 51:12] all sorts of things that aren't apparent with optical systems.
+[51:12 -> 51:17] So let me give an example. It's kind of like the advent of machine vision.
+[51:17 -> 51:22] If you have machine vision and you look in the back of a truck, you could see in the back of
+[51:22 -> 51:28] that truck, okay, there's 10 boxes back here. There's three pallets. These are the sizes of the
+[51:28 -> 51:37] boxes. If you had a system that was capable of this broad diversity and sensitivity for
+[51:38 -> 51:43] molecular airborne molecular detection, you would be able to tell things like there's an
+[51:43 -> 51:48] orange in that box. You might be able to tell things like it's not just an orange in that box,
+[51:48 -> 51:54] but the orange in the box is from Valencia. So different oranges have different scents.
+[51:54 -> 52:00] You'll be able to tell, is there an invasive species on board? Are there infetimines present?
+[52:00 -> 52:06] Where was the truck previously at? So it's picking up all these scents that drive it. All of these
+[52:06 -> 52:13] chemical signals are contained within that sense base. What the sensor like this would be
+[52:13 -> 52:17] phenomenally incredible. It would impact a lot of different industries. You would impact the
+[52:17 -> 52:23] food and beverage industry certainly, human safety and health. It would impact medical diagnostics.
+[52:23 -> 52:29] We know that a lot of different diseases have unique scents. We know, while COVID, you know,
+[52:29 -> 52:33] you've seen all the papers that have come out on COVID detection with dogs, detect me with
+[52:33 -> 52:39] extremely high fidelity and reliability. And they're picking up the volatile organic compounds
+[52:39 -> 52:46] of those diseases. So all of these things in the world, but man made a natural, a huge number,
+[52:46 -> 52:52] if not the majority of them, have a unique fingerprint. And that's becoming really critical
+[52:53 -> 52:59] in the world, right? It's becoming critical because we have the massive movements of people
+[52:59 -> 53:05] in goods across borders. And as a result of this, that leaves a lot of vulnerability.
+[53:05 -> 53:11] But we also have material goods that are coming across borders that are dangerous in a lot of way.
+[53:11 -> 53:18] We introduced invasive species here in Pennsylvania. We have nightmare scenarios right now because of
+[53:18 -> 53:23] all the different invasive species that have come over from Asia are destroying the wildlife here
+[53:23 -> 53:29] and crops and things like that. So there's really no detector that's good enough to do that.
+[53:29 -> 53:34] A system like this could potentially pick up those things and get a lot of market value and
+[53:34 -> 53:40] impact a lot of industries. Kind of a long-winded answer, but I think it could be extremely
+[53:40 -> 53:44] impactful to the world. I think at this point, there are actually a third number of investors that
+[53:44 -> 53:50] tune in. And I think many of them would be really interested to hear what is the first thing?
+[53:50 -> 53:56] What's the killer app? What's the big market that's accessible to a factory beast?
+[53:57 -> 54:03] I think the first market is one that is low-firection. A market where animals are already used.
+[54:04 -> 54:10] In Fortin border inspections, cargo container inspections, domestic policing, domestic security.
+[54:10 -> 54:15] Those are areas where they're already using a host of different animals. They understand the
+[54:15 -> 54:23] technology and I think they would be early adopters and willing to use it and greatly benefit from it.
+[54:23 -> 54:28] Do you have a sense of what the market size for that is? It's huge and it's deceptively huge.
+[54:28 -> 54:36] In the United States, there's about 50,000 or so detection dogs that are deployed. That doesn't
+[54:36 -> 54:42] include the private space for private sector use worldwide. It's probably around 150,000. That's
+[54:42 -> 54:47] the number of units that are out there, animal units that are used in detection. The market size
+[54:48 -> 54:53] is in the billions, it's easily in the billions. What would it mean for the people who are at the border
+[54:53 -> 54:59] using dogs right now if they could read their dogs mind or rat's mind or rabbit's mind or whatever
+[54:59 -> 55:06] animals? It significantly helps their ability to prevent illicit materials and contraband from
+[55:06 -> 55:11] entering the country. Illicit materials could be things of agricultural importance. It could be a
+[55:11 -> 55:17] new invasive species. It could be meat products that should not be entering the country. It could be
+[55:17 -> 55:22] a new form of explosives. In our meetings with different security forces in the EU,
+[55:22 -> 55:27] head and furnace that a lot of different terrorist organizations switch up the chemical compounds
+[55:28 -> 55:34] because they know existing ones might be detected. They're clever enough to re-engineer the
+[55:34 -> 55:41] explosives to get them through. It might be narcotics, different forms of drugs, cash, electronics,
+[55:41 -> 55:47] all sorts of things. In the analogy to a discussion we had on the podcast earlier about
+[55:47 -> 55:52] speaking decoding in some of the work by Princess Eddie Chang's lab, we talked about the difference
+[55:52 -> 56:00] between kind of an open set and closed set and the difference between trying to read, you know,
+[56:00 -> 56:05] speech in the most general terms where someone can think any words they want and continuously
+[56:05 -> 56:11] decode the brain activity associated with thinking about words versus training a classifier to
+[56:11 -> 56:16] tell the difference between cat and dog. I'm curious when you think about what it'll find
+[56:17 -> 56:22] BCI would look like. Do you think that it's going to be more the case that you're training on
+[56:22 -> 56:28] specific compounds or training specific classification tasks, or do you think you're going to be able
+[56:28 -> 56:35] to have a catalog and just go that's anti, that's spoiled meat, that's an invasive beetle.
+[56:36 -> 56:42] More specifically to got the underlying odorist. One of the things that we can do and they do
+[56:42 -> 56:48] right now with detection dogs is they'll train on a group of element and they'll put them all together.
+[56:48 -> 56:55] We can do that. So with explosives, you know, there's 19,000 different types of known explosives
+[56:55 -> 57:00] that are used and things that are used to make the explosive that could be separated,
+[57:00 -> 57:06] event-shaped. So it's an extremely large number. Being able to detect each one specifically
+[57:06 -> 57:13] informing a catalog is one of our goals. We want to be able to have that sort of resolution to
+[57:13 -> 57:19] say specifically what it is. We're using a technique called federated learning. The idea is that
+[57:20 -> 57:26] training does not need to take place in one area. Animals all over the world can be trained on a
+[57:26 -> 57:33] scent and then every other animal will be able to then detect that scent. That's one of our goals.
+[57:33 -> 57:37] So the area of type, the brain maps across animals of the same species.
+[57:37 -> 57:43] From the engineering perspective, imagine if you have a set of identical receptors,
+[57:44 -> 57:51] let's say, and each you detect a signature of one odor and another, on one detector,
+[57:51 -> 57:57] you can transfer the signature to different detectors and detect it with different instruments.
+[57:57 -> 58:04] Let's say all gas chromatographer can be synchronized. You can record that the profile
+[58:04 -> 58:10] very complex one or one gc machine and another, no more or less the same. With animals is hard
+[58:10 -> 58:19] that. But we do believe that, you know, by calibrating and kind of synchronizing two different
+[58:20 -> 58:27] brain machine interfaces or one and another animal using some sets of orders as the
+[58:27 -> 58:34] fiducius or anchors, we can align each other noses and make them all as working in sync. So when
+[58:34 -> 58:39] a new odor will be detected by one machine, you can detect the signature by another machine.
+[58:39 -> 58:47] By another animal. But that's to be discovered, to be done. From a biological perspective, you know,
+[58:47 -> 58:55] we all can be trained to discriminate kevernasvenion versus pinonore. And we can do it more
+[58:55 -> 59:01] as the same way. And we have our actual slightly different, but overall it's the same.
+[59:02 -> 59:06] Because we grow up in the same environment, we know the same orders, we've been told that this
+[59:06 -> 59:12] is ample and this is orange. So your impression when you smell a new odor, a positioning
+[59:12 -> 59:18] disorder in space for other orders to be very more or less the same like mine, because we've been
+[59:18 -> 59:24] trained on the same central order initially. And that's actually give me a lot of hope that we can
+[59:24 -> 59:30] reproduce it with my machine interface to be determined. And I will add this quickly, in terms of
+[59:30 -> 59:36] building that catalog, it's something that's continually expanding. Every time we upload the profile
+[59:36 -> 59:42] for a new detected scent, that's permanently there. This sensor is continually learning, you know,
+[59:42 -> 59:47] it's speculated that animals can detect up to billions of scents. I'm not going to say
+[59:47 -> 59:53] billions, but billions of different scents. So given an infinite amount of time, that catalog can
+[59:53 -> 59:58] keep growing and growing. You're referencing a paper by Leslie Vossal, right? Yes. I think that Rick
+[59:58 -> 01:00:05] Girk and actually wrote a response to that paper pointing out perhaps some deficits with it.
+[01:00:05 -> 01:00:11] Do we think that there are trillions of utterance, or do we think that it's potentially a smaller number?
+[01:00:11 -> 01:00:16] Matt, I know you like controversy and I'm happy to step in here. I think it's a brilliant paper
+[01:00:16 -> 01:00:24] from Andreas Keller and Leslie Vossal and several others at Rockefeller. It's a beautiful paper
+[01:00:24 -> 01:00:30] with a very systematic psychophysics in humans about their human ability to discriminate
+[01:00:30 -> 01:00:35] between different mixtures. On some level, that sort of maybe the broader, I think it's quite a
+[01:00:35 -> 01:00:39] technicality because what's I think really also very interesting what the paper is, scientific
+[01:00:39 -> 01:00:45] discourse, because they did the amazing thing and actually immediately publishing the entire data set,
+[01:00:45 -> 01:00:51] they collected every single bit of raw data together with that paper. So everyone could look at it
+[01:00:51 -> 01:00:57] and try to understand exactly how did they come to their conclusion. And they were quite quickly
+[01:00:57 -> 01:01:02] afterwards. Two very interesting discussions emerging from that paper. One was along the line of
+[01:01:02 -> 01:01:07] discussing the specific statistics in the paper, which was a very useful thing. That was one
+[01:01:08 -> 01:01:14] Mr. Castro and Rick Girk and you mentioned the other paper that discussed the results of this
+[01:01:14 -> 01:01:19] of this manuscript and the data interpretations by Marcus Meister who have looked at what are the
+[01:01:19 -> 01:01:26] underlying assumptions? And I think that turned out to me being the most dramatic conclusion of that
+[01:01:26 -> 01:01:31] paper and the following discussion that comes back to the discussion we had here a little
+[01:01:31 -> 01:01:37] bit ago about the dimensionality of odors space because the conclusions that
+[01:01:37 -> 01:01:42] I've also called our colleagues drew from it their sort of very clean data set. The conclusion they
+[01:01:42 -> 01:01:48] drew was based on the underlying assumption that audit dimensionality is relatively high. It's
+[01:01:48 -> 01:01:54] sort of tens of dimensions, which I think everyone probably at that point in time with a study
+[01:01:55 -> 01:01:59] sure that's the way hundreds of thousands of receptors would probably will be that without having
+[01:01:59 -> 01:02:04] thought about it in great time. Making this assumption they concluded that they could derive
+[01:02:04 -> 01:02:08] from the data well that means our data means that humans should be able to discover to discriminate
+[01:02:08 -> 01:02:15] trillions of odors. Turns out that to date even no one has really figured out what that
+[01:02:15 -> 01:02:21] dimensionality of odors space really is. So I think to me that paper I think is a particularly
+[01:02:21 -> 01:02:28] good example that transparently publishing word with data allows you to distinguish between
+[01:02:28 -> 01:02:34] the actual data and its conclusions quite well and maybe derive very new, quite fundamental
+[01:02:34 -> 01:02:38] insights, the fundamental insights coming from that was that we need to understand better
+[01:02:38 -> 01:02:45] dimensionality of odors space. And there's still ongoing discussions about which are the best
+[01:02:45 -> 01:02:49] experiments to actually attack on. So the conclusion certainly from today's perspective as well,
+[01:02:49 -> 01:02:54] we still don't know whether humans can distinguish trillions of odors. So that kind of you could
+[01:02:54 -> 01:02:59] say well on that superficial sense the conclusion of that paper is wrong but I think it's much
+[01:02:59 -> 01:03:04] much deeper and more informative than that. As we fossil is very active on Twitter and now you just
+[01:03:04 -> 01:03:09] said the conclusion with long, you're going to get skewered under his. That's fine, that's fine,
+[01:03:09 -> 01:03:15] I guess. I think she agrees that that that that's superficial that's completely wrong.
+[01:03:15 -> 01:03:23] I would add even a little bit more, I very much agree with Andreas take of this paper because
+[01:03:23 -> 01:03:28] it's a fantastic data center. But you know this brings us again to the dimensionality and the
+[01:03:28 -> 01:03:35] fact of the dimensionality actually affect the exponent there. So the estimate was humans can
+[01:03:35 -> 01:03:42] just make 10 to the power of 12 odors but this number 12 depending on dimensionality can vary
+[01:03:42 -> 01:03:48] from 22 to 22. So that actually worries him because if you don't know dimensionality this
+[01:03:48 -> 01:03:55] exponent is not very very precise. So I'm very happy for that paper because it provokes so much
+[01:03:55 -> 01:04:02] thinking but I'm not very happy about this paper because I started in the books already that humans
+[01:04:02 -> 01:04:09] can discriminate trillions of odors and that's propagating of the meme that probably not yet
+[01:04:09 -> 01:04:17] scientifically established. So for the editing my conclusion should actually be the conclusion of
+[01:04:17 -> 01:04:21] the paper at this point is still unclear whether it's trillions or not. Not necessarily the
+[01:04:21 -> 01:04:28] conclusion is wrong, I mean no one has shown that it's not trillions. It's like a club that doesn't
+[01:04:28 -> 01:04:32] work shown twice in day at the same time. The funny anecdote with respect to the trillions
+[01:04:32 -> 01:04:38] notice, two three years ago so my lab and a couple of neighboring labs went for a kind of a small
+[01:04:38 -> 01:04:43] day out and one thing we did we went to the indoor mini golf place and it was one of those where at
+[01:04:43 -> 01:04:48] every stage of the mini golf you had the option to answer question on the screen if you got the answer
+[01:04:48 -> 01:04:52] right you could go a simpler course if you got it wrong you had to go the more difficult course.
+[01:04:52 -> 01:04:56] So we went and you got all kind of answer who was which actor and east anders and what's the
+[01:04:56 -> 01:05:03] capital of Idaho or whatever and one and we went to one stage and we looked up at the question was
+[01:05:03 -> 01:05:09] humans can discriminate trillion odors true or false. Added indoor mini golf court some when
+[01:05:09 -> 01:05:14] near white city London. So you know we said you know that's not necessarily true so we went there
+[01:05:14 -> 01:05:18] we were told it was correct we went to the manager and started having a discussion about that
+[01:05:18 -> 01:05:24] monitor didn't help us but it was certainly quite a fun event for everybody. But we actually
+[01:05:25 -> 01:05:30] observe the verse of a new meme that's actually fascinating phenomena.
+[01:05:31 -> 01:05:38] I think some people will be very interested in learning more about affection. Are there references or
+[01:05:38 -> 01:05:44] there places you would want to point them like a review or textbook or a blog where should they
+[01:05:44 -> 01:05:48] go if they want to learn more about affection. That's been sort of a recent issue of
+[01:05:48 -> 01:05:53] sanitation research general with the dozens of different reviews of the state of the art of
+[01:05:53 -> 01:05:59] affection. It's very up to date it sort of came out I think January, February 2021 so just now or
+[01:05:59 -> 01:06:06] a few weeks ago which might be a good darting point but I would say it's a good and fun introduction
+[01:06:06 -> 01:06:11] into a little bit some people that deal affection and the history of olfactory research as this book
+[01:06:11 -> 01:06:17] from Ansofi Barrett about the philosophy of olfaction and semelossathy what the knowns tells the mind.
+[01:06:17 -> 01:06:23] If you're looking for an extremely comprehensive book on odors the Springer handbook of odors
+[01:06:23 -> 01:06:32] 2017 edition if you want to meet a 1500-page paper that categorizes every type of odor out there
+[01:06:32 -> 01:06:36] it's a good reference I wouldn't I wouldn't read it like a novel but okay.
+[01:06:36 -> 01:06:44] Alfaction is exciting very exciting area and all fun and appreciated basically people much more
+[01:06:44 -> 01:06:50] attracted to vision to audition in neuroscience I think we can address the fundamental question
+[01:06:50 -> 01:06:57] neuroscience and the simple in relatively simple neural system we can tidy everything from stimulus
+[01:06:57 -> 01:07:04] to behavior it's a fascinating system and really underappreciated so you know expect more people
+[01:07:04 -> 01:07:09] to enjoy the pools the more the may be it's very interesting. I think I think it's better say that if
+[01:07:09 -> 01:07:14] someone's really keen on understanding how the mammalian brain does something and wants to get
+[01:07:14 -> 01:07:19] a really mechanistic understanding figure out how cells direct how some things encoded and not
+[01:07:20 -> 01:07:26] predominantly described that I think of faction gives you that compactness gives you accessibility
+[01:07:26 -> 01:07:33] small volume small number of neurons yet doing the most complex tasks. I would even kind of
+[01:07:33 -> 01:07:39] challenge people the following ways even understanding how brain works can really produce the
+[01:07:39 -> 01:07:46] percept can be one step closer to the metrics movie can we create a percept in our brain and if
+[01:07:47 -> 01:07:54] you ask me which system you can recreate the percept I will bet on our faction but maybe I will be
+[01:07:54 -> 01:07:59] wrong so this is things to pass so we're working on this it's exciting field.
+[01:08:00 -> 01:08:05] If there are any investors on the call who are really interested in this idea of getting a
+[01:08:05 -> 01:08:10] digital figure print of Alfaction how would they get in touch with you? They could reach out to
+[01:08:10 -> 01:08:16] me through my LinkedIn or they could get in touch with me at Gabriel at commonsense.co.
+[01:08:16 -> 01:08:21] Perfect or they could reach out to the Indie by a programmer for me directly. We're probably
+[01:08:21 -> 01:08:26] going to be hiring later this year people who are interested in this technology and interested in
+[01:08:26 -> 01:08:33] some of the impacts the scientific side of things the technological development things feel free to
+[01:08:33 -> 01:08:40] reach out early and get in touch and learn more about us. There's a lot of interesting problems to
+[01:08:40 -> 01:08:45] be solved here because this technology has never been released in the world nobody's ever had a
+[01:08:45 -> 01:08:53] real-time portable sensor out there pulling down this massive quantity of molecular data and I
+[01:08:53 -> 01:08:58] think we're going to start to uncover some really interesting things about the world from that
+[01:08:58 -> 01:09:02] across different industries from pollutants in the environment and how they affect all sorts
+[01:09:02 -> 01:09:07] of different things we feel it's very meaningful and ever and feel it's going to be a profitable
+[01:09:08 -> 01:09:13] I would add something that we're planning to do some scientific development in the very basic
+[01:09:13 -> 01:09:21] stuff in at NYU in my lab and then expand knowledge to the company outside of the lab so if people
+[01:09:21 -> 01:09:27] interested in the first stage of all this technology please also just contact me look at my webpage
+[01:09:27 -> 01:09:33] in the club.com this specifically is by this project is by electronic knows and if you want one
+[01:09:33 -> 01:09:40] controversial statement Matt which I would love yes my wager is going to be that in the long term
+[01:09:40 -> 01:09:46] using a BMI we're going to be able to detect things better than a trained animal the reason for
+[01:09:46 -> 01:09:52] this doesn't have to do with the filtering meal factory poll it has to do with the kinetics of
+[01:09:52 -> 01:10:00] gas flow detect things that are at great distance by having an apiary understanding of the
+[01:10:00 -> 01:10:05] speed at which those molecules arrive so the pattern might not exist there in the dog's mind to be
+[01:10:05 -> 01:10:12] able to pick up it might not have a holistic pattern that it's detecting in one sniff
+[01:10:13 -> 01:10:18] but that signature might be stretched out in time and we might be able to pick that up.
+[01:10:18 -> 01:10:23] That's interesting Andreus I think you've done a little bit about odor localization in your lab.
+[01:10:23 -> 01:10:29] We're looking at odor plumes so not only the chemical structure of odors but actually they're
+[01:10:29 -> 01:10:34] the temple structures how concentrations change rapidly over time and we find that
+[01:10:34 -> 01:10:40] mice can actually detect these very rapid fluctuations at times scales of tens of milliseconds
+[01:10:40 -> 01:10:45] or faster and there's a lot of information that which we know from the difficult study of
+[01:10:45 -> 01:10:52] turbulence turbulent airflow but if we then for do some kind of population recordings and the
+[01:10:52 -> 01:10:57] olfactory belt be it with the electromylic means or imaging or so we can quite easily pick up
+[01:10:57 -> 01:11:02] signatures about the temple structures of odors with very very high precision much more easily
+[01:11:02 -> 01:11:07] than we've been training animals and forming the same kind of discrimination so my sense from all
+[01:11:07 -> 01:11:13] those combination of complex behavioral experiments and different physiological experiments and a
+[01:11:13 -> 01:11:20] variety of linear and non-linear classifiers thrown at data certainly that as soon as you start having
+[01:11:20 -> 01:11:27] say a tens or at least 100 recording sites you almost inevitably are much better in
+[01:11:27 -> 01:11:33] in decoding the specific type of effectory stimulus than animals show in trained behavior if we
+[01:11:33 -> 01:11:38] train them over periods of days or weeks so I'd be very much with you guys and saying that you
+[01:11:38 -> 01:11:44] can extract much more from the from the actual activity pattern that you'll be able to record
+[01:11:44 -> 01:11:51] then you can train animals to report behavior. Gabe that must feel good because your bet turned out
+[01:11:51 -> 01:11:59] to be right within about five minutes of making it. I'm glad you consider my statement to be a final
+[01:11:59 -> 01:12:05] judge on the game bet but you know I was really kind of referring to things that and I think
+[01:12:05 -> 01:12:10] that they're definitely out to it but you know things that are very far off in the distance like if
+[01:12:10 -> 01:12:17] you have a dog that's trying to detect the scat of a whale two kilometers offshore and the
+[01:12:18 -> 01:12:26] identifying pattern which represents that scat is coming in very slowly right like two minutes later
+[01:12:26 -> 01:12:32] you know 50 seconds later right not something that's in at the small temporal fluctuation but
+[01:12:32 -> 01:12:38] something that's spread out time. So gas chromatography where the medium for chromatography is the air
+[01:12:38 -> 01:12:43] and the distance is very long and you can computationally integrate over much longer time skills
+[01:12:43 -> 01:12:51] that animals would typically integrate. I guess we'd expect that for normal behavior you need to
+[01:12:51 -> 01:12:57] integrate over maybe a few seconds but not tens of seconds a minute. I would say that the
+[01:12:57 -> 01:13:04] challenge here to my opinion I think that you can train animal specifically to detect one specific
+[01:13:04 -> 01:13:11] feature of the signal and if the task will be to integrate or just opposite to take a very brief
+[01:13:11 -> 01:13:17] clue you can train an animal. The advantage of having brain-management interface that we don't
+[01:13:17 -> 01:13:23] need to train you can collect all information and then post-facto extract whatever we want whenever
+[01:13:23 -> 01:13:30] we want and as much as physical limits allows. And those models are transferable between animals too
+[01:13:30 -> 01:13:37] as long as you have as you're saying the future. Yes the physical limit probably an
+[01:13:37 -> 01:13:43] specific detection task can be achieved by the animal as good as with their mind but flexibility
+[01:13:43 -> 01:13:48] between the tasks and flexibility between the targets is what is very hard but you would be
+[01:13:48 -> 01:13:55] here and get multi-dimensional report. One very very interesting aspect of the digitized sense
+[01:13:56 -> 01:14:02] is that once you have it digitized you have the ability to go back in time and parse that data
+[01:14:02 -> 01:14:07] for signatures which you did currently have at the time of recording the data. So if you're looking
+[01:14:07 -> 01:14:13] for when did a new virus cross through this airport and you're looking for the fingerprint of that
+[01:14:13 -> 01:14:19] virus you can go back, parse the data and see if there's any recording of that virus and when it
+[01:14:19 -> 01:14:25] happened and where it happened that's a really really useful feature digitizing the sense-based.
+[01:14:26 -> 01:14:30] Well thank you for taking the time with me today I think people are going to really find this
+[01:14:30 -> 01:14:33] interesting. Thank you all. Thank you Matt. Thanks. Thanks.
+[01:14:38 -> 01:14:46] As well as the historical perspective of the some ideas in the field of function. There are a few
+[01:14:47 -> 01:14:52] popular books recently been published not neuroscience but general about function. So a
+[01:14:52 -> 01:14:57] function actually often attracts people with a role of function every day lives, how we perceive
+[01:14:57 -> 01:15:05] borders, how we discriminate wise. There's a lot about that. There's a lot of literature like that
+[01:15:05 -> 01:15:13] but scientific.
+
+================================================================================
+CLEAN TRANSCRIPT (no timestamps):
+
+I wanted to start off by giving everyone a chance to introduce themselves. Then we always like to have an icebreaker question in the beginning. Today's is, what did you want to be when you were eight years old? If you could tell us a little bit about what you're doing right now, what your affiliation is, and what you wanted to do when you're eight years old, that would be great. My name is Gabriel Lavela, the CEO of Common Sense. What we're doing is we're building neural interfaces to the old factory pole. What led me here? I did my PhD in the Maharbit Slat. I never worked in a neuro technology before going to DARPA about two years ago. So I've never done, I did probably six months of a benchmark in the area. In the beginning of my PhD, I put it down. I did my PhD in molecular nanotechnology, doing self-assembled structures for diagnostics. Then I worked in Silicon Valley for a while, designing the Macbook. The iPhone, a bunch of other tech products, went to DARPA, was an integral part of the NesD program, N3, as well as a few others in the neural interface space. Then I got a call through Philip Elvela, who is one of the program managers at DARPA. Philip had taken a role as chief technical officer of a moonshot factory in Barcelona. So the idea was this company would provide huge amounts of capital and launch one moonshot technology per year. The idea was the technology had to generate a billion euros in revenue and have a positive societal impact. So I went out there to work with Philip and started putting together this company. We got to a very late stage. They closed down Elfa and came back to the States. John Vaventi, who everybody probably knows, he introduced me along the way to Dima. He said, Dima's been working on this. And he has some fantastic pioneering work in the area. So we came back to the States, it incorporated. And here we are. So we're launching now with the support of Indy Bio in San Francisco. And we're building the company from the ground up. And is that what you wanted to do when you were eight years old? You know, when I was eight years old, I wanted to work a Disney world in any capacity. Right? So I could have been a character. I could have been operating right there. But I wanted to work a Disney world. Thanks, good. Sure. I'm Andreas Schaefer. I'm a neuroscientist. I work at the Francis Crick Institute in London, at University College London. I'm having a research group that's called sensory circuits and neuro technology lab. It's a small lab. We are largely working on researching how the olfactory system works, working on mice. Using a variety of techniques from X-ray imaging, electron microscopy, B-bo imaging, view of physiology, more and more computational work, behavior. And part of my lab has been developing a neuro technology over the last years. That's where Matt and I have been working together a long time ago now. I'm originally a physicist by training. And I kind of lost all my physics knowledge and kept all the arrogance. So whether that's helpful or not, I leave for others to judge. But we now kind of just brought neuroscience lab. What did I want to do when I was eight years old? I think generally I've been relatively boring and straightforward. I wanted to be a scientist already. At somebody I want to remember, I wanted to wrote in my, I think, first year book I want to be an archaeologist, not really knowing what that was. And then I've been always between physics and neuroscience. I studied physics because I thought that would be really exciting to learn more and more about. And then parallel drifted into neuroscience to my PhD and then stopped to work. You ever look back at your decision not to be an archaeologist? No, no, I don't like Harrison Ford enough. I'm DiMarie Burke. I'm a professor of neuroscience and physics at NYU at New York University. My lab is studying the sense of smell, how function, doing a lot of research with animals trying to understand how what the nose does the brain and how the alphabetical disorganized what can we understand the very basic of that. Because in parallel we're trying to do some applied. For a few years we try to do some applied work. In the lab trying to use our knowledge about how our function works to make the best chemical detected in the world. This project has been going on in four few years. It was up and down and I'd feel I got a call from Gabe. And he said, hey, how about joining courses? After the first conversation I understood that we're taking the same language and it's super cool. That actually can be done on a much larger scale. Looking to Gabe kind of, the trick was to learning about the much broader partwinking neurodecology. I was always attentive to neurodecology, but I'll honestly be building there first phylectronic nose I kind of did that see the pass and Gabe showed the pass and we turned courses. Actually we apart all the big, our public consortium with the eight labs tried to crack our faculty called the name of the consortium was Bosmonauts. And it's a fascinating work and both kind of on the mental staff with Bosmonauts and then applied staff with the company with Gabe. I'm a physicist by education and I would once a physicist always a physicist. I grew up in Russia and got my physics education first of Russia and the grad that came to my students from get my PhD in physics in low-perpetitive fluid dynamics. And then I switched to neuroscience and to the torches pass and all into my second postdoc I started doing a function as a faculty coding since 2002. When I was a kid, there's many kids in back in Russia with science kind of twist. I dreamed to become an astronaut of course. I wanted to fly and it was a big disappointment because I learned that having glasses and being astronaut is a top part about what was my first depression. That's a little antiquated now doesn't it? I mean I know they still have some restrictions I think in the Air Force that you have to have. Yes. So when I get my glasses and they're so great, it was a big disappointment. But I started thinking many books about flights or space that brought me to physics and then we can't do this. So that's my story. Dima, the last time we talked you were looking to fill a postdoc position in your lab, do you still have that posted? Yes, yes. For the project related to bielectronic models, I'm actively looking for people and in general post for the bielectronic models at what faculty coding, we have a few positions in the lab, some of them are funded by NIH, Osmonauts consortium, some of them from the new adventure with bielectronic models. So thank you for reminding this. Yeah, we'll place a link to the job effort on the project. It was awesome and out your idea to call it Osmonaut considering you wanted to be a cosmonaut to start with. Yeah, that's kind of a question. Oh, we know. Oh, all kind of energy. Always wanted. Yeah. Dima, we're on the same page. After I got over the idea of working at Disney, my next dream was to be an astronaut as well. Yes. That's the kind of thing. For the next six years, that consumed me. And then you turned 35, no? Yeah. I'm going to ask a provocative question. Let's assume that the listeners don't care about how we smell. Why should they still be interested, either from an intellectual standpoint or like a functional standpoint, in the way that all faction works? Do people who study all factions study all faction because they want to understand smell or are there other things that are interesting about it? I think that varies a lot. I think some do understand it simply because they're fascinated by smell itself. And for me, certainly, the attraction of studying smell is that if you, you know, we all want to assume understand how the human brain works. So if you want to do, if understand means sort of a mechanistic understanding, like I want to generally understand things, you want to manipulate, you want to measure in all detail the sector anatomy, physiology, activity structure. And then, you know, the mouse or the rat is a very good model system. Now, if you look at mice and rats, they're sort of primary way they're exploring the world around them is the sense of smell. So it's a very good gateway into figuring out what their brain works. If you then look into the brain structure, you have a anatomy that allows you to really understand better what's going on. There are much fewer brain regions that interact to process smells. They are anatomically compact. So I think for me, it's in the intellectual appellus that we have a quite confined structure where we have a realistic path towards understanding how the brain computes, how the external world, the representation of the external world gets into the brain. So I don't care about smells that much. I actually, I would say I have three reasons. And the first reason actually the same, like this, because for me, the sense of smell is that we do to the consciousness to the brain. And it's a very transparent window. Basically, we are very close. The apathy system has much less computation and much less processing before getting to the cortex and create objects. So we manipulate these objects, apathy objects. And it's easy to work with the system. It's easy to entice just what I don't want to repeat what I've said. But at the same time, have two more reasons. First of all, it's fascinating system. It is, let's say, the glass tranquilo-senses. And we know how color vision works. We invested so much in understanding vision and hearing. And our function is a big mystery. And it is, I do care about our function deeply. I do care how our path through all this field, how we smell. What actually, what happens to the brain, what does the other roles, or what does the other core of how we discriminate others, what actually the other spaces can be manipulated, can alter mixing. And it's a lot of a solved problem. It's a huge intellectual challenge. And I'm happy to be part of that. And the third reason actually come to me, obviously, speaking, I didn't start stepping on function for them. But more think about it is that we're moving to a very new era this time. Because we're all surrounded by organic molecules. We're all smelling all the time. We don't have sensors. We don't have receptors. We don't take advantage of that. And all the evolution, this is probably a unique system that allows me, maybe, us to have a look at this world of molecules, or of chemistry. That it's not yet here, under our, you know, we don't have access. We do the very complicated devices, like gastroenteritis, gastroenteritis, gastroenteritis, gastroenteritis, but the nose does it for us. And we kind of, before any model, all life, you know, fully integrated with the chemistry, we know much more about genetics, we know much more about cellar processing, but we don't know much about the others around us. And nature does not. Nature takes care of that. And we actually have now access to actually understand how that, the nose, the device, deals with that. And this is a fascinating subject. You can start reading how we can smell disease, how we can smell, you know, other stuff, what actually, because animal can do this. And that's fascinating to me, you know, to the same level as we create objects in the brain. What you're saying is actually the most that we have microphones that are significantly better than, you know, anything we can say here, we have speakers that can reproduce, we say much better. We have cameras that are much better than our eyes, but you know, if we, there's no chemical detectors that are anywhere near the complexity, even of our human quite underutilized and undertrained noses, right? And if you go through our trained animal... on that road, this is completely on that road. And I think that it's, it's, it's, it's million discoveries will be if we have a right detection. For me, for somebody who's a systems engineer like myself and coming from the Berkeley Center, an actuator center, B-SAC, I'm better than who came up with that acronym, but that's the name of the center. It's one of the most phenomenal sensors out there in terms of its, the versatility of things that it can pick up. You have a natural world, and one of the primary communication networks in that natural world are molecular signals, whether they're airborne or they're, they're soluble. And olfaction is one piece of that. So for me, coming from a detection and diagnostics background, and somebody who's innately interested in those things, olfaction is just a fantastic world. That's, that's really interesting. So many things are communicated across that channel. And it's hidden, it's hidden from everybody. And to me, that makes it more interesting. And what makes it kind of intriguing in some ways is that, you know, we have a relatively poor language, relatively poor intuition for what one can do with smells. But if you look at what, what obviously many animals are doing with the in terms of navigating, detecting, figuring out where they are, where they have to go, what they're, what the, in the olfactory environment is, seems like the complexity that they can extract from the environment is very similar to the complexity that we can extract from our environment with vision, let's say. And I think probably humans are much better with olfaction than they like to admit to themselves. But this, I think this discrepancy between our intuition and what actually, what the processing power of the system has, it's quite, sometimes difficult actually for studying, but quite what it reads. FEMA, you brought up the idea of odor space. I think people would be interested to hear about how you think of odor space, because it's not a three-dimensional space. Can you, you know, particularly you and Andreas, can you kind of unpack that for us a little bit? I love this question. Thank you, you can bring it up. Let's start with that kind of color space. We have three receptors and we know that color space can be represented by two-dimensional diagram. Many of you guys saw that, you know, the color, the diagram, that you can draw all the colors and show how each, some different colors close to each other. You can draw the pictures of that. You can kind of create mixed colors on this diagram. If you have two sources, everything in between can be mixed and created colors in between. What about odors? With odors, let's do the very simple mental experiment. I give you to smell and orange, and I give you to smell and apple. And there's two independent objects you kind of both well-recognized or well-known. Now give you to smell and imagine you never smell the lemon and you give you first time in your life to smell lemon. You immediately tell me that lemon will be closer to the orange than to the apple. So what does it tell us that we have internal metric between odors? We can show the similarity with distances between odors. Now we can add other odors there. We can add in a graham food or banana or a coffee or rose. No, no, no, no, stop measuring distances. I need to be mention, I need to be mention. So initial idea, I would just, well now what we see after has been discovered, that it is a huge number of dimensions. And basically the analogy was taken that if color space have three receptors, which not is totally human 300 cups of receptors, that maybe dimensional can be kind. But I believe, and there's a lot of evidence that the dimension of the space is much smaller. I don't want to say how small it is. It's 5, 10, 15, but definitely not the other. But why this is important? Because a, this space of the external stimuli exists, you can create any odors by chemistry, but that space is projected to the cortex, to the urinary. And when you smell something, you actually immediately kind of can establish the distances. So this is a kind of, you can make this measurement and you can perceptual judgment. And that means that that projection, the understanding how this project, and how we make these judgments super important for neuroscience, for computation. And knowing the space of this hearing, and start to the space is important for neuro-presentation. And that part of the big, big, big effort that my love, if you try to achieve it. I'm going to press you on this first second demo, because we just had a podcast on dimensionality reduction. And what do you think the kind of latent space of olfaction is? Do you think it's 299 dimensions? Or do you think it's five? I think it's 10, maybe 10, something I don't know. I don't want to give exact numbers, but it definitely way, way, way smaller than number, total number of receptors, but it probably more than two. If it would be two, we would already have been discovered this. And I would probably overdoing something else. If it were 300, I also start doing something else. What do we know from psychophysics? You know, when the wine casters and the perfume smellers try to establish categorical labels like that? Do we have a sense of what do people think the dimensionality is? So probably asking why it smells about the dimensionality of the space, it wouldn't lead us to far. But there was a few studies about that. And trying to kind of present the dimensionality reduction in other space by asking subjects to characterize the order of multiple descriptors. And then many orders with many descriptors and many subjects, and then trying to find a law-demonstrated representation of this space. In some work with a limited studies, this actually turns out that this work has been done by a former collaborator, Alex Polakov, and I've participated in this work. This work shows that the perceptual space can be very well-apprissimated by some nonlinear to-dimensional manifold. It has a potato chip shape. But I think that the dimensionality is higher, and the study was definitely a little bit through the small number of orders. But what we learned from there, that it is small. We don't know if it's will be two or three, maybe it will be seven, but it's much smaller than what is expected from the number of the centers. Known sort of a professor at Wightstone Institute has a lot of effort. There's no still exact numbers, but he kind of converging to say my DS. I wanted to kind of talk about, mention this one of the remarkable work that has been published in nature about this. You would don't necessarily jump into the space. We make a position that we make up to the same spot by different mixtures, by creating different passes. The same thing like in color, we can create the green order by mixing low and yellow, so that there have been down and up functioned in systematic way. And there was recently paper by Dom Svalde-Laub when he was able to create absolutely undiscribable order process by mixing very different mixtures. That tells us the dimensionality probably small, otherwise it would be very difficult to do this. What sort of data would you need to be able to solve that problem? That's a hard question. That's a hard question. You had access to an intran amount of data. Well, we need to ask many, many people about many, many orders, and ask them to discriminate them, or to characterize them. And many people that have good verbal descriptors for their own reliable verbal descriptors, which I think is one of the issues with many of those kind of exceptions, like the physics studies, that people are just not very good in finding the right words as well. Now, there have been a lot of studies in the sensory world where people record brain activity, and then they compare their ability to decode with the animal's behavioral output. And sometimes they finally think it'd do better than the animal. Sometimes the animal appears to be doing better than them, but not as much. I'm curious, do you think if you went into the olfactory bulb and did a large recording, and then you trained on that, and then you compare that to people's subjective descriptions, do you think there'd be a discrepancy? Do you think that it gets went down later in the pipeline, or do you think you find the same thing? I think it's certainly maybe stepping back a bit. There are different ways to look at older space. One is the chemical space. Just the chemicals that are out there, you can find chemical descriptors, and then you can sort of look at the dimension out of that. The other is the one that maybe is the most relevant one, the perceptual older space that Dima mentioned. And then there would be the dimensionality of older representations. So all possible neural activities that are evoked by all possible chemicals. And certainly that be more complex than what humans or animals would be reporting behaviorally. When you, specifically with your question, what would I expect in the olfactory bulb? I mean, the great thing about olfaction is that essentially all the furniture goes through the olfactory bulb, is processed there and then distributed to all kinds of other places in the brain. So any information that human animal receives about the external chemical world will be represented effectively. So if we can record activity from all neurons or all projection neurons, all those neurons that lead from the effect of all some wells, then we will have a representation that is better than what higher dimensional than what anyone would report. Practically, I think anyone who has started recording from a few hundred cells in the olfactory bulb will always find decoding that is at least as good as what the animals would at the animal's behavior reports. Andreas, can you tell us a little bit about the overall architecture of the olfactory system, especially the bulb and then going to piriform cortex just so people can think about how does information flow when it after it hits their nose? Older, so essentially any chemical that's volatile, that's an air, talking about mammals, it's inhaled, it hits receptors in the nose, that's the receptor molecule, it's sit on receptor neurons, there are a few hundred different types of those receptors, approximately 300, 400 in humans, maybe about 1000 in mice, but on the order of a few hundred in most mammals, and then these receptor neurons, they send their axons or their processes that realize information. Further down the line, they sent these processes into the structure we've been talking about, the olfactory bulb, and there are all those receptor neurons that have the same receptor, so you can think of that code for the same kind of chemical feature, if you're into chemistry, maybe it's an aldehyde group or particular aspect of a benzene ring or something like that, or you can think of maybe slightly simplifying off, they code for frutinous or some aspiracal flora, and all these receptors, receptor neurons, they sent their axons into one or a few small distinct structures in the olfactory bulb. And there they make connections, they make synopsis with a couple of different types of neurons, but interestingly enough, already makes synopsis directly with those neurons that send information to other brain regions, other protection neurons, might run up to itself. And so they sent on information to, for example, the puriform cortex, which is the structure, the structure of the mammalian brain that's thought to be involved in categorizing or memorizing or recalling older memories, but they also sent their axons into different other structures, like part of the corticlamic dealer, so the region dealing with, emotion, anxiety, things like that, they sent direct connections into part of the puriform information into rhino cortex, possibly to do with some kind, some other aspects of memory and categorization, but also in a few other smaller, smaller substructures. And within the olfactory bulb, so this is only two steps down from the nerves, but within the olfactory bulb, there are approximately a million neurons in a mouse, and I think probably roughly the same in humans. And these million neurons do some kind of computation, they implement some kind of algorithms that allows animals to extract specific type of information from this round. And I think it's fair to say, we've spent probably about 20 years or so working on a variety of those local processing the olfactory bulb, and it's fair to say that we don't really understand what kind of information they are extracting, how they allow animals to get a better picture of what the world is. At the general architecture, you have the nose, receptors, the nose, send information to the olfactory bulb, from there it gets processing somewhere and sends information to a variety of downstream areas across the brain. Do you miss anything you'd wanna add to that? All information, obviously, is on the receptor type, and you ask, what we should learn if we record from the receptors. I think it's a similar, again, the analogy, if we would be able to make a transformation from the receptors to the perception, it's the same thing, like we would be able to do to predict the colors from the spectrum. You will know the spectrum property of individual color receptors, and from there we can predict the color. Color is the perceptual variable and spectrum of the physical variable. The same thing here, we have the orders, there's the physical variables, different orders, concentrations, and if we know the property of the all receptors, then maybe that would be enough to build the transformation to the perception in ideal situation, we can build a big table, which is boring, but maybe we'll be able to make a theory like a color, and the color thing, that we can predict perception during having the receptor property. And in this case, according from many, many orders, from many receptors, is what actually also is how our culture works. And one of my excitement about the new adventure with the bielectronic roles, and is that the technologies that we develop, will allow us to record not from just small number of receptors, but a huge number of receptors. Maybe I don't want to get into say the exact number, but to carve out the problem-grade machine interface to connect to much larger number of receptors, and that will give us a unique information that will help us not only to solve practical questions but if I specifically call others, and talk to others, and how much else? And if I smell like my beer or a lemon or some normal smell, is there usually one receptor in the nose that's picking that up, or does it activate all of them, or like what's generally happening when you smell a natural odor? I usually give my students kind of an example of one odor that activates one specific receptor, and if that receptor in a human has changed, people smell, perceive that odor is different, they understand all this one example. For some people, it smells beautiful, floral, others don't smell it, other things that smells like urine. Beautiful example, really not typical. Most odors engage with, even single types of molecules, engage tens to hundreds of receptors to varying degrees, only the combination of these activity patterns actually encodes for a specific odor. But even more complicated, any, you know, your beer, you might have Belgian beer, I assume, that probably has a rich number of different flavors that come in it, so hundreds of different flavors. Exactly, whereas as termine beer would be, I guess what you'd call a monobolecular odor. Beautiful in its purity, exactly. So yeah, but even as any normal natural smell will have tens, hundreds, sometimes thousands of different components, which makes actually the job of a perfume is also very tricky. You know, you put together mixtures of odors and they start smelling completely different in a still very poorly predictable or applicable. Gabe, that sounds very different than a man-made sensor array, usually an engineered sensor array has individual sensors with high specificity, high affinity. I'm curious, yeah, how do you think about that when you're using the olfactory system in an engineering context? It's really a shift in mind sense, right? I mean, it's different from creating like an assay-type sensor where you're looking at a specific binding pattern, right? Molecule A binds to molecule B or surface A binds to surface B, and you get some sort of signal out, right? It's a definitive molecule that you're detecting or different techniques like I'm ability spectroscopy or other forms of spectroscopy. You're looking at individual molecules, right? And discerning the individual molecule. When you migrate to the olfactory bowl and you have this sort of binding affinity where an individual molecule combines, you know, as under I said to, scores of different receptors with a different binding affinity, with a different pay-on and pay-off rate, right? That really distinguishes what that code is, right? So it's a huge shift in mindset and I think there's something more elegant about it in the sense that with this set of receptors that have been engineered by evolution over the course of tens of millions, hundreds of millions of years, you're able to detect a wealth of different molecules by not having this high specificity for one molecule. I think that's really remarkable and I think it's a huge shift in mindset and it's been something that's been extremely difficult to reproduce. So even finding a surface, finding a surface that can possess those different affinities has been an extremely tall water. They call it the field of machinal faction. And machinal faction has been around for, you know, 30 years or so. It's made progress, but it hasn't come anywhere close to doing what the nose can do. I'm curious, Indima. What's the most controversial discussion right now going on in olfactory physiology? What's the most heated topic? I primacy coding is wrong, no? Ha ha ha ha. Well, let me challenge Andreas who said that you need a hundred or hundreds of receptors to smell the beer and I'm saying that maybe 20 would be enough. I didn't say you need hundreds. I just say beer will activate hundreds, probably three or four receptors are enough to distinguish. I mean, to me, I think it's certainly my, my specific, to me, the most controversial thing is that, you know, lots of people study kind of, you know, what's happening in cortex? Lots of people study what's happening in the effect of golf. But the sort of elephant in the room is that we have a million neurons that do some kind of computation. And they must be there for a purpose, but actually all behavioral tasks people give animals or humans could be solved without any of all these computations. So I think we as a field are just tackling, tackling how all the faction works without really, really acknowledging the complexity of the challenges the system is able to solve. I like to think it's a bit like studying the visual system and you say, well, what the visual system does is, it distinguishes colors. Let's you know it's a small aspect of what it is, but it does shape, so it's depth perception, recognizes faces, all that. And I think all these are like, how do you navigate? How do you find the distance of an outer source? How do you figure out which parts of the stimulus belong to a given source, all that? From my view, there's a lot of information beyond just the chemical, just which odor molecule or which composite odor it is. It's like what's the structure, or it's the temple structure of the widths of an odor that go to, what can you extract from all this information? That's what actually requires a lot of computation. So I think maybe the contours from my perspective is the elephant in the room that we have a million neurons and no one knows what they're really doing. Do you agree with that statement, Tim? I kind of agree with this, and I would like to add something else that is a cultural starting kind of a function that when we observe the, let's say, response of the glomerular glomerular response or receptor response to an odor, everybody thinks that every response is somehow necessary for something. But maybe in reality, Brian needs to read this information, Brian needs only small portion of this information. And how this is sorted is actually fascinating question and not clear what is actually useful, what is not useful, because when you, let me give you an again analogy with the vision. Our brain is very good at mechanizing paces, but it's much more important to look at the person to the eyes and see the features on the, near the eyes and how the shape of the eyes and let's say the ears or the ears can be changed. Somebody don't have ears or something like that. So different features have different weight. And how this is processed, how the relevance is processed and what is the relevance enough of this system is unexplored territory partially because we didn't have tools, we didn't have approaches. And maybe the complexity of the computational in that, I'll talk about the cortex came with the judging and manipulating the cell levels. For example, when anyone needs to mitigate, it needs to first understand this is odor and then where it is and then act on it. But this may say something else on that regard. I thought you were going to understand what is actually, what is it that what are the stimuli, what are the tasks that animals need are interested in in order to figure out then how information is encoded and processed. And I think the hints can come from very different, can come from looking at the ethylogy of when animals are doing can be kind of bottom up, looking at the circuitry and what the circuitry actually actually does. And certainly the tools of like Dimas work selectively actually manipulating the representation of a stimulus and see how do you change the representation of the stimulus to the point that the animal perceives that being still the same or different are the kind of tools that allow us to understand what's represented. Still think the complexity of stimuli we've been giving is just completely under challenging the system. Just a small snippet of what animals are normally dealing with. I'm really glad that you talked about tools because that was the next thing I wanted to ask you about. What is the state of the art in recording, the neural activity associated with smell and decoding those recordings? What are the modalities for getting the data, how well can we do reconstructing one animal smelling? I mean, I'm happy to start. And then Dimas earlier continue. So the tools that we use to study neural activity in the mouse brain, let's say, to study smell is not so different than for other systems neuroscience questions we can use. Imaging tools to look at individual neurons. We can look at we can use electrophysiological recordings. So the differences are a little bit probably on the subtle side. Imaging we have the advantage that the main structure interested in is actually superficial. We don't have to go through large parts of the brain to actually access those neurons, which also means we cannot only record, but we can also stimulate selectively individual regions or even down to individual cells quite effectively. On the electrophysiological side, maybe from using traditional electrical recording techniques, patch recordings, so very targeted recordings for individual cells quite well, because the structure is quite superficial. Doing extracellular recordings is maybe a bit more tricky in the olfactory to do on a large scale than it is in other regions, because traditional high channeled count recording techniques, rely on silicon probes where most of the recording sites sit along one or a few linear axes, whereas most of our cells we are interested in, studying the population of the output, shit, sit in a sheath. So recording techniques like the ones developed by programmers or what my lab has been, they were working for a while, where your bundles of wires are more effective to capture a large number of those out of the neurons. I think what we are lacking in terms of ability to understand recordings compared to other brain regions is probably a good understanding of the composition of different neurons. In most neocortical areas, people understand quite well. They are, so might have satin positive, interneurons, that have a volume in neurons, they are different types of pyramidal neurons. And we don't have very good genetic markers or understanding what these different cell types are doing. So we generally tend to record, we tend to lump together different cell types, the different cells that probably correspond to different cell types and possibly different roles at this point. It's only slowly that we start getting a handle on what types of cells are there, which will help us to mechanistically understand what's going on. I'm very much looking for the big screen of large number of receptors for many others. And here I actually would like to let Gabe talk about, always that may be developed for that, because it's a new alternative to ecology, that is when we're doing imaging, we limiting ourselves to the superficial part of the file, and we can record a key bit of the top layer that is actually a general layer that is receptor layer or the very first processing layer. But Gabe is proposing what we kind of developed through the company and together we developed the alternative way to measure a large number of receptor activity. We're basically taking an electrode-based approach where we're using an electrode array to measure local field potentials. So we have a grid of electrodes, we're trying to get the pitch of those electrodes to a point where we're able to have a singular, a gamma-larall-ly resolution, and we can watch, you know, spatially and temporally, this signal's coming in into the olfactory bulb, right? So we're intercepting it at a point before a lot of this processing takes place and the signals get filtered and sent to the brain. So it's a way of looking at the outside of the olfactory bulb. We're doing it electrically, but, you know, there's optical techniques as well, well-known techniques, calcium imaging, which gives you fantastic spatial resolution to record those signals. From our perspective, the two most important tools that we're using are calcium imaging and doing electrode recording, seizing rays, micro-b-cog type rays. Just to add to give, so the very interesting aspect of the grids that we're almost hoping at one moment to wrap almost all the bulb, I don't think we can wrap all the whole bulb, but almost all the bulb in these grids and collect the information that would be extremely hard to get to any imaging recording. This is why I'm so excited about these technologies that we developed in the industry. I wanted to ask in terms of the coverage of the bulb and outer space that we're talking about earlier, what do you feel like you can cover all of outer space and do you think you have to? Dima, we've had a lot of conversations about those and, you know, it's very key to how we're going to develop our technology. Dima, do you wanna tackle it? So we started with the 64 electrodes on the surface of the bulb, we were able to detect some others, describe some others, but it's definitely not sufficient to get a comprehensive picture of the outer space. So imagine if you can get an electrode, surface electrode that wrap all the bulb, maybe 60% of the bulb, we can put it on the lighter side, on the darker side, it really will require a fantastic surgical skills, but it did an realm of possibilities. Now the technology became available to collect so much electrical data and we probably would reach full coverage for a completely whole bulb, but to access a large portion of the bulb would be quite possible. Now if we can do it, we can also start paying different things. For example, if we're missing some specific receptors under our electrode, our genetic tools allow us to move receptors under the electrode. And the work of my colleagues who are fact-regidates has already proved its ability. It's working together with laboratory of Tom Bozer, who overexpress specifically sapling on the torso part of the bulb, move one receptor to different locus and combination genetic manipulation and novel technology is just amazing. It's not inconceivable to even reach the ventral side of the olfactory bulb, the output neurons with three photon imaging or a combination of ultrasound, imaging, etc. Not for a BCI or BMI, but from a research perspective. It's the advantages, the structure we're looking at is indeed really directly under the skull, under the size is on the order of maybe two millimeters. So we would have to go to two and a half millimeters. So it's still difficult, but the next couple of years might make it possible to access the entire olfactory bulb. If there's good scientific driving questions to do. If we had a micro-wire technique or nanowire technique where we could use something penetrating, that was of sufficient scale, we might be able to get access to those glomular-like complexes on the ventral side. But with the technology that we're developing, we don't plan to get access because of that innovation that's coming through the appropriate form plate up into the bottom to the ventral side of the bulb. If we try to cover anything around it, we would sever those connections. So we're trying to get as much of the bulb covered as possible using an electrical technique. What about expanding the receptor repertoire? Any interest in expressing exogenous receptors? I don't know, gun-thumb receptor, or whatever it is that the military is interested in? Has there been examples of dropping in engineered receptors into the olfactory system? There have been early on also in demonstrating that these sort of G-protein coupled receptors, these sort of general class of receptors called can actually be used to instruct, instruct formation of glomular-like. Don't think in a mouse there has been much drive so far to put in different receptors in order to detect new things simply because the repertoire of a thousand receptors is already capable of detecting a very large fraction of all chemical bulletiles. I give you one interesting example, and that work has been done recently in collaboration with Tom Bozzelab. He takes a one specific receptor and overexpress it significantly. Kind of the number of glomular instead of two on the same of a trivavus 80. And he measured the B-Hero-3-Short to that specific ligand, which is most as a kind of threshold, which can change. Adding more glomular does not make you more sensitive. It's kind of contour intuitive, but that means what that means that our practice system is actually so well debugged and working at his best performance. So it's very hard to improve it. Unfortunately, I can't smell carbon monoxide. I wish I had a receptor for carbon monoxide, especially now that everyone's houses are shutting down and we're heating our houses by the fireplace. Over space doesn't encompass every molecule. I think it's well possible that for certain things that indeed do not carry any smell. On the other hand, I think it will be a stretch to at this point to think of many molecules that are beyond the detectability of a mouse or factory receptor repertoire. So if you think of BCIs for mouse or faction in order to detect specific patterns of volatile chemicals that might be associated with specific disease or a specific explosive or something, my sense at this point would be that all these carry enough information across these repertoire of a thousand existing receptors that the challenge will not be engineering a new receptor to plug it in and allow for detection, but actually to stably and robustly acquire the data along the spirit of what Gabe and Dima are working on in order to then robustly decode information from that. But it's certainly well-conceivable, like the examples that Dima gave. I mean, I think for the last 25 years, people have been working on engineering specific receptors in the mouse, moving Lomarali a little bit, replacing receptors, studying the difference in point mutations and receptors. That is a relatively tangible challenge to then replace individual receptors, create new Lomarali so create new receptors. So if one had a good reason, that would probably be a relatively simple problem compared to some others. Yeah, there was a paper out not too long ago the McGahn paper and he was he was talking about some of the Pacific and Asmias carbon monoxide is one oxygen you can't smell, of course. As Andreas mentioned, there's very few of these that are molecules that are bigger than one or two atoms. Once you start crossing that threshold of two atoms, there is usually a receptor that's capable of picking it up and the olfactory system is capable of recognizing it. Certainly the flip side of the fact that mammals don't get about mice again, that mice can detect almost any volatile is that it makes behavioral experiments with these little chaps, extremely challenging. You really have to think of all the possible controls to make sure that they're not able to detect whatever a spurious odor there might be. Remember, I think one of my first extensive behavioral experiments, I spent a work through the night to learn that a mouse that I was training, it could smell whether I had touched a tubing from the outside or not. The subtle differences of having touched one tubing and not the other were something the animal readily learned within a few tens of minutes. You always need to really make sure you do the right kind of controls. The great thing about that notion is of course that any set of volatile chemicals that differs from any other set of volatile chemicals. For example, you know, a cancer, one sort of a different sort and the breadth of people. In principle, that's that's that's difference in smells of a difference. If there is a difference in in those volatile chemicals as they will be for many of those disease, that's something that mice should be able to learn to detect or even more simply if you're able to record directly, you should be able to record decode reliably. So I think that's quite an exciting perspective. What would the implications be if we had a high data rate BCI in the olfactory bulb of a mammal that we could take around wherever we want? One of the things that it would enable us to do is to detect the hidden fingerprints of all sorts of things that aren't apparent with optical systems. So let me give an example. It's kind of like the advent of machine vision. If you have machine vision and you look in the back of a truck, you could see in the back of that truck, okay, there's 10 boxes back here. There's three pallets. These are the sizes of the boxes. If you had a system that was capable of this broad diversity and sensitivity for molecular airborne molecular detection, you would be able to tell things like there's an orange in that box. You might be able to tell things like it's not just an orange in that box, but the orange in the box is from Valencia. So different oranges have different scents. You'll be able to tell, is there an invasive species on board? Are there infetimines present? Where was the truck previously at? So it's picking up all these scents that drive it. All of these chemical signals are contained within that sense base. What the sensor like this would be phenomenally incredible. It would impact a lot of different industries. You would impact the food and beverage industry certainly, human safety and health. It would impact medical diagnostics. We know that a lot of different diseases have unique scents. We know, while COVID, you know, you've seen all the papers that have come out on COVID detection with dogs, detect me with extremely high fidelity and reliability. And they're picking up the volatile organic compounds of those diseases. So all of these things in the world, but man made a natural, a huge number, if not the majority of them, have a unique fingerprint. And that's becoming really critical in the world, right? It's becoming critical because we have the massive movements of people in goods across borders. And as a result of this, that leaves a lot of vulnerability. But we also have material goods that are coming across borders that are dangerous in a lot of way. We introduced invasive species here in Pennsylvania. We have nightmare scenarios right now because of all the different invasive species that have come over from Asia are destroying the wildlife here and crops and things like that. So there's really no detector that's good enough to do that. A system like this could potentially pick up those things and get a lot of market value and impact a lot of industries. Kind of a long-winded answer, but I think it could be extremely impactful to the world. I think at this point, there are actually a third number of investors that tune in. And I think many of them would be really interested to hear what is the first thing? What's the killer app? What's the big market that's accessible to a factory beast? I think the first market is one that is low-firection. A market where animals are already used. In Fortin border inspections, cargo container inspections, domestic policing, domestic security. Those are areas where they're already using a host of different animals. They understand the technology and I think they would be early adopters and willing to use it and greatly benefit from it. Do you have a sense of what the market size for that is? It's huge and it's deceptively huge. In the United States, there's about 50,000 or so detection dogs that are deployed. That doesn't include the private space for private sector use worldwide. It's probably around 150,000. That's the number of units that are out there, animal units that are used in detection. The market size is in the billions, it's easily in the billions. What would it mean for the people who are at the border using dogs right now if they could read their dogs mind or rat's mind or rabbit's mind or whatever animals? It significantly helps their ability to prevent illicit materials and contraband from entering the country. Illicit materials could be things of agricultural importance. It could be a new invasive species. It could be meat products that should not be entering the country. It could be a new form of explosives. In our meetings with different security forces in the EU, head and furnace that a lot of different terrorist organizations switch up the chemical compounds because they know existing ones might be detected. They're clever enough to re-engineer the explosives to get them through. It might be narcotics, different forms of drugs, cash, electronics, all sorts of things. In the analogy to a discussion we had on the podcast earlier about speaking decoding in some of the work by Princess Eddie Chang's lab, we talked about the difference between kind of an open set and closed set and the difference between trying to read, you know, speech in the most general terms where someone can think any words they want and continuously decode the brain activity associated with thinking about words versus training a classifier to tell the difference between cat and dog. I'm curious when you think about what it'll find BCI would look like. Do you think that it's going to be more the case that you're training on specific compounds or training specific classification tasks, or do you think you're going to be able to have a catalog and just go that's anti, that's spoiled meat, that's an invasive beetle. More specifically to got the underlying odorist. One of the things that we can do and they do right now with detection dogs is they'll train on a group of element and they'll put them all together. We can do that. So with explosives, you know, there's 19,000 different types of known explosives that are used and things that are used to make the explosive that could be separated, event-shaped. So it's an extremely large number. Being able to detect each one specifically informing a catalog is one of our goals. We want to be able to have that sort of resolution to say specifically what it is. We're using a technique called federated learning. The idea is that training does not need to take place in one area. Animals all over the world can be trained on a scent and then every other animal will be able to then detect that scent. That's one of our goals. So the area of type, the brain maps across animals of the same species. From the engineering perspective, imagine if you have a set of identical receptors, let's say, and each you detect a signature of one odor and another, on one detector, you can transfer the signature to different detectors and detect it with different instruments. Let's say all gas chromatographer can be synchronized. You can record that the profile very complex one or one gc machine and another, no more or less the same. With animals is hard that. But we do believe that, you know, by calibrating and kind of synchronizing two different brain machine interfaces or one and another animal using some sets of orders as the fiducius or anchors, we can align each other noses and make them all as working in sync. So when a new odor will be detected by one machine, you can detect the signature by another machine. By another animal. But that's to be discovered, to be done. From a biological perspective, you know, we all can be trained to discriminate kevernasvenion versus pinonore. And we can do it more as the same way. And we have our actual slightly different, but overall it's the same. Because we grow up in the same environment, we know the same orders, we've been told that this is ample and this is orange. So your impression when you smell a new odor, a positioning disorder in space for other orders to be very more or less the same like mine, because we've been trained on the same central order initially. And that's actually give me a lot of hope that we can reproduce it with my machine interface to be determined. And I will add this quickly, in terms of building that catalog, it's something that's continually expanding. Every time we upload the profile for a new detected scent, that's permanently there. This sensor is continually learning, you know, it's speculated that animals can detect up to billions of scents. I'm not going to say billions, but billions of different scents. So given an infinite amount of time, that catalog can keep growing and growing. You're referencing a paper by Leslie Vossal, right? Yes. I think that Rick Girk and actually wrote a response to that paper pointing out perhaps some deficits with it. Do we think that there are trillions of utterance, or do we think that it's potentially a smaller number? Matt, I know you like controversy and I'm happy to step in here. I think it's a brilliant paper from Andreas Keller and Leslie Vossal and several others at Rockefeller. It's a beautiful paper with a very systematic psychophysics in humans about their human ability to discriminate between different mixtures. On some level, that sort of maybe the broader, I think it's quite a technicality because what's I think really also very interesting what the paper is, scientific discourse, because they did the amazing thing and actually immediately publishing the entire data set, they collected every single bit of raw data together with that paper. So everyone could look at it and try to understand exactly how did they come to their conclusion. And they were quite quickly afterwards. Two very interesting discussions emerging from that paper. One was along the line of discussing the specific statistics in the paper, which was a very useful thing. That was one Mr. Castro and Rick Girk and you mentioned the other paper that discussed the results of this of this manuscript and the data interpretations by Marcus Meister who have looked at what are the underlying assumptions? And I think that turned out to me being the most dramatic conclusion of that paper and the following discussion that comes back to the discussion we had here a little bit ago about the dimensionality of odors space because the conclusions that I've also called our colleagues drew from it their sort of very clean data set. The conclusion they drew was based on the underlying assumption that audit dimensionality is relatively high. It's sort of tens of dimensions, which I think everyone probably at that point in time with a study sure that's the way hundreds of thousands of receptors would probably will be that without having thought about it in great time. Making this assumption they concluded that they could derive from the data well that means our data means that humans should be able to discover to discriminate trillions of odors. Turns out that to date even no one has really figured out what that dimensionality of odors space really is. So I think to me that paper I think is a particularly good example that transparently publishing word with data allows you to distinguish between the actual data and its conclusions quite well and maybe derive very new, quite fundamental insights, the fundamental insights coming from that was that we need to understand better dimensionality of odors space. And there's still ongoing discussions about which are the best experiments to actually attack on. So the conclusion certainly from today's perspective as well, we still don't know whether humans can distinguish trillions of odors. So that kind of you could say well on that superficial sense the conclusion of that paper is wrong but I think it's much much deeper and more informative than that. As we fossil is very active on Twitter and now you just said the conclusion with long, you're going to get skewered under his. That's fine, that's fine, I guess. I think she agrees that that that that's superficial that's completely wrong. I would add even a little bit more, I very much agree with Andreas take of this paper because it's a fantastic data center. But you know this brings us again to the dimensionality and the fact of the dimensionality actually affect the exponent there. So the estimate was humans can just make 10 to the power of 12 odors but this number 12 depending on dimensionality can vary from 22 to 22. So that actually worries him because if you don't know dimensionality this exponent is not very very precise. So I'm very happy for that paper because it provokes so much thinking but I'm not very happy about this paper because I started in the books already that humans can discriminate trillions of odors and that's propagating of the meme that probably not yet scientifically established. So for the editing my conclusion should actually be the conclusion of the paper at this point is still unclear whether it's trillions or not. Not necessarily the conclusion is wrong, I mean no one has shown that it's not trillions. It's like a club that doesn't work shown twice in day at the same time. The funny anecdote with respect to the trillions notice, two three years ago so my lab and a couple of neighboring labs went for a kind of a small day out and one thing we did we went to the indoor mini golf place and it was one of those where at every stage of the mini golf you had the option to answer question on the screen if you got the answer right you could go a simpler course if you got it wrong you had to go the more difficult course. So we went and you got all kind of answer who was which actor and east anders and what's the capital of Idaho or whatever and one and we went to one stage and we looked up at the question was humans can discriminate trillion odors true or false. Added indoor mini golf court some when near white city London. So you know we said you know that's not necessarily true so we went there we were told it was correct we went to the manager and started having a discussion about that monitor didn't help us but it was certainly quite a fun event for everybody. But we actually observe the verse of a new meme that's actually fascinating phenomena. I think some people will be very interested in learning more about affection. Are there references or there places you would want to point them like a review or textbook or a blog where should they go if they want to learn more about affection. That's been sort of a recent issue of sanitation research general with the dozens of different reviews of the state of the art of affection. It's very up to date it sort of came out I think January, February 2021 so just now or a few weeks ago which might be a good darting point but I would say it's a good and fun introduction into a little bit some people that deal affection and the history of olfactory research as this book from Ansofi Barrett about the philosophy of olfaction and semelossathy what the knowns tells the mind. If you're looking for an extremely comprehensive book on odors the Springer handbook of odors 2017 edition if you want to meet a 1500-page paper that categorizes every type of odor out there it's a good reference I wouldn't I wouldn't read it like a novel but okay. Alfaction is exciting very exciting area and all fun and appreciated basically people much more attracted to vision to audition in neuroscience I think we can address the fundamental question neuroscience and the simple in relatively simple neural system we can tidy everything from stimulus to behavior it's a fascinating system and really underappreciated so you know expect more people to enjoy the pools the more the may be it's very interesting. I think I think it's better say that if someone's really keen on understanding how the mammalian brain does something and wants to get a really mechanistic understanding figure out how cells direct how some things encoded and not predominantly described that I think of faction gives you that compactness gives you accessibility small volume small number of neurons yet doing the most complex tasks. I would even kind of challenge people the following ways even understanding how brain works can really produce the percept can be one step closer to the metrics movie can we create a percept in our brain and if you ask me which system you can recreate the percept I will bet on our faction but maybe I will be wrong so this is things to pass so we're working on this it's exciting field. If there are any investors on the call who are really interested in this idea of getting a digital figure print of Alfaction how would they get in touch with you? They could reach out to me through my LinkedIn or they could get in touch with me at Gabriel at commonsense.co. Perfect or they could reach out to the Indie by a programmer for me directly. We're probably going to be hiring later this year people who are interested in this technology and interested in some of the impacts the scientific side of things the technological development things feel free to reach out early and get in touch and learn more about us. There's a lot of interesting problems to be solved here because this technology has never been released in the world nobody's ever had a real-time portable sensor out there pulling down this massive quantity of molecular data and I think we're going to start to uncover some really interesting things about the world from that across different industries from pollutants in the environment and how they affect all sorts of different things we feel it's very meaningful and ever and feel it's going to be a profitable I would add something that we're planning to do some scientific development in the very basic stuff in at NYU in my lab and then expand knowledge to the company outside of the lab so if people interested in the first stage of all this technology please also just contact me look at my webpage in the club.com this specifically is by this project is by electronic knows and if you want one controversial statement Matt which I would love yes my wager is going to be that in the long term using a BMI we're going to be able to detect things better than a trained animal the reason for this doesn't have to do with the filtering meal factory poll it has to do with the kinetics of gas flow detect things that are at great distance by having an apiary understanding of the speed at which those molecules arrive so the pattern might not exist there in the dog's mind to be able to pick up it might not have a holistic pattern that it's detecting in one sniff but that signature might be stretched out in time and we might be able to pick that up. That's interesting Andreus I think you've done a little bit about odor localization in your lab. We're looking at odor plumes so not only the chemical structure of odors but actually they're the temple structures how concentrations change rapidly over time and we find that mice can actually detect these very rapid fluctuations at times scales of tens of milliseconds or faster and there's a lot of information that which we know from the difficult study of turbulence turbulent airflow but if we then for do some kind of population recordings and the olfactory belt be it with the electromylic means or imaging or so we can quite easily pick up signatures about the temple structures of odors with very very high precision much more easily than we've been training animals and forming the same kind of discrimination so my sense from all those combination of complex behavioral experiments and different physiological experiments and a variety of linear and non-linear classifiers thrown at data certainly that as soon as you start having say a tens or at least 100 recording sites you almost inevitably are much better in in decoding the specific type of effectory stimulus than animals show in trained behavior if we train them over periods of days or weeks so I'd be very much with you guys and saying that you can extract much more from the from the actual activity pattern that you'll be able to record then you can train animals to report behavior. Gabe that must feel good because your bet turned out to be right within about five minutes of making it. I'm glad you consider my statement to be a final judge on the game bet but you know I was really kind of referring to things that and I think that they're definitely out to it but you know things that are very far off in the distance like if you have a dog that's trying to detect the scat of a whale two kilometers offshore and the identifying pattern which represents that scat is coming in very slowly right like two minutes later you know 50 seconds later right not something that's in at the small temporal fluctuation but something that's spread out time. So gas chromatography where the medium for chromatography is the air and the distance is very long and you can computationally integrate over much longer time skills that animals would typically integrate. I guess we'd expect that for normal behavior you need to integrate over maybe a few seconds but not tens of seconds a minute. I would say that the challenge here to my opinion I think that you can train animal specifically to detect one specific feature of the signal and if the task will be to integrate or just opposite to take a very brief clue you can train an animal. The advantage of having brain-management interface that we don't need to train you can collect all information and then post-facto extract whatever we want whenever we want and as much as physical limits allows. And those models are transferable between animals too as long as you have as you're saying the future. Yes the physical limit probably an specific detection task can be achieved by the animal as good as with their mind but flexibility between the tasks and flexibility between the targets is what is very hard but you would be here and get multi-dimensional report. One very very interesting aspect of the digitized sense is that once you have it digitized you have the ability to go back in time and parse that data for signatures which you did currently have at the time of recording the data. So if you're looking for when did a new virus cross through this airport and you're looking for the fingerprint of that virus you can go back, parse the data and see if there's any recording of that virus and when it happened and where it happened that's a really really useful feature digitizing the sense-based. Well thank you for taking the time with me today I think people are going to really find this interesting. Thank you all. Thank you Matt. Thanks. Thanks. As well as the historical perspective of the some ideas in the field of function. There are a few popular books recently been published not neuroscience but general about function. So a function actually often attracts people with a role of function every day lives, how we perceive borders, how we discriminate wise. There's a lot about that. There's a lot of literature like that but scientific.

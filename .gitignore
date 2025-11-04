@@ -34,9 +34,3 @@ wheels/
 .DS_Store
 Thumbs.db
 
-# Project specific
-transcripts/
-*.mp3
-*.wav
-!example/
-
