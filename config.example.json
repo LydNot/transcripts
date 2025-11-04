@@ -1,0 +1,22 @@
+{
+  "model_size": "base",
+  "output_directory": "transcripts",
+  "default_language": null,
+  "output_formats": ["txt", "json"],
+  "include_timestamps": true,
+  "fp16": false,
+  "temperature": 0.0,
+  "best_of": 5,
+  "beam_size": 5,
+  "notes": {
+    "model_size": "Options: tiny, base, small, medium, large",
+    "default_language": "ISO 639-1 language code (e.g., 'en', 'es', 'fr') or null for auto-detect",
+    "output_formats": "Array of: txt, json, srt",
+    "include_timestamps": "Whether to include timestamps in text output",
+    "fp16": "Use half-precision (faster but may not work on all CPUs)",
+    "temperature": "Sampling temperature (0.0 = deterministic)",
+    "best_of": "Number of candidates when sampling",
+    "beam_size": "Beam size for decoding"
+  }
+}
+
